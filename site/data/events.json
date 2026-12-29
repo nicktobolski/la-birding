@@ -63,11 +63,11 @@
   "groups": [
    {
     "title": "Regular ducks and geese",
-    "species": ["Northern Shoveler", "Gadwall", "American Wigeon", "Mallard", "Northern Pintail", "Green-winged Teal", "Cinnamon Teal", "Blue-winged Teal", "Ring-necked Duck", "Lesser Scaup", "Redhead", "Bufflehead", "Ruddy Duck", "Hooded Merganser", "Red-breasted Merganser", "Surf Scoter", "Canada Goose", "Brant"]
+    "species": ["Northern Shoveler", "Gadwall", "American Wigeon", "Mallard", "Northern Pintail", "Green-winged Teal", "Cinnamon Teal", "Blue-winged Teal", "Ring-necked Duck", "Lesser Scaup", "Redhead", "Bufflehead", "Ruddy Duck", "Hooded Merganser", "Red-breasted Merganser", "Surf Scoter", "Canada Goose"]
    },
    {
     "title": "Scarcer ducks",
-    "species": ["Canvasback", "Greater Scaup", "Common Goldeneye", "Common Merganser", "Wood Duck", "Eurasian Wigeon", "White-winged Scoter", "Black Scoter", "Long-tailed Duck"]
+    "species": ["Brant", "Canvasback", "Greater Scaup", "Common Goldeneye", "Common Merganser", "Wood Duck", "White-winged Scoter", "Black Scoter", "Long-tailed Duck"]
    },
    {
     "title": "Grebes and loons",
@@ -93,7 +93,8 @@
   "drive": "About 25 minutes",
   "driveMinutes": 25,
   "places": [
-   { "label": "Santa Monica State Beach", "query": "Santa Monica State Beach, Santa Monica, CA" }
+   { "label": "Santa Monica State Beach", "query": "Santa Monica State Beach, Santa Monica, CA" },
+   { "label": "Malibu Lagoon", "query": "Malibu Lagoon State Beach, Malibu, CA" }
   ],
   "area": { "label": "Santa Monica, on the coast west of Los Angeles", "lat": 34.01, "lon": -118.498, "radiusKm": 5 },
   "seasons": [
@@ -105,11 +106,11 @@
    [10, 12]
   ],
   "about": "Small, pale, threatened shorebirds that rest in dips in the dry sand.",
-  "tip": "Look well above the waterline and keep your distance, since flushing them costs energy.",
+  "tip": "Look well above the waterline and keep your distance, since flushing them costs energy. Malibu Lagoon is the more reliable spot if you miss them here.",
   "groups": [
    {
     "title": "Plovers",
-    "species": ["Snowy Plover", "Black-bellied Plover", "Semipalmated Plover", "Killdeer"]
+    "species": ["Snowy Plover", "Black-bellied Plover", "Killdeer"]
    },
    {
     "title": "Feeding along the same beach",
@@ -186,7 +187,7 @@
    },
    {
     "title": "On boat trips",
-    "species": ["Cassin's Auklet", "Rhinoceros Auklet", "Common Murre", "Brown Booby", "Pomarine Jaeger"]
+    "species": ["Cassin's Auklet", "Rhinoceros Auklet", "Common Murre", "Pomarine Jaeger"]
    }
   ],
   "sources": [
@@ -244,11 +245,11 @@
   "groups": [
    {
     "title": "Tanagers, buntings, grosbeaks and orioles",
-    "species": ["Western Tanager", "Lazuli Bunting", "Black-headed Grosbeak", "Blue Grosbeak", "Bullock's Oriole", "Hooded Oriole", "Scott's Oriole"]
+    "species": ["Western Tanager", "Lazuli Bunting", "Black-headed Grosbeak", "Blue Grosbeak", "Bullock's Oriole", "Hooded Oriole"]
    },
    {
     "title": "Warblers",
-    "species": ["Orange-crowned Warbler", "Nashville Warbler", "Northern Yellow Warbler", "Yellow-rumped Warbler", "Black-throated Gray Warbler", "Townsend's Warbler", "Hermit Warbler", "Wilson's Warbler", "MacGillivray's Warbler", "Common Yellowthroat", "Yellow-breasted Chat"]
+    "species": ["Orange-crowned Warbler", "Nashville Warbler", "Northern Yellow Warbler", "Yellow-rumped Warbler", "Black-throated Gray Warbler", "Townsend's Warbler", "Hermit Warbler", "Wilson's Warbler", "MacGillivray's Warbler", "Common Yellowthroat"]
    },
    {
     "title": "Flycatchers and vireos",
@@ -362,18 +363,18 @@
    },
    {
     "title": "Summer visitors",
-    "species": ["Western Tanager", "Black-throated Gray Warbler", "Olive-sided Flycatcher", "Western Wood-Pewee", "Dusky Flycatcher", "Violet-green Swallow", "Calliope Hummingbird", "Rufous Hummingbird", "Black Swift"]
+    "species": ["Western Tanager", "Black-throated Gray Warbler", "Olive-sided Flycatcher", "Western Wood-Pewee", "Dusky Flycatcher", "Violet-green Swallow", "Rufous Hummingbird"]
    },
    {
     "title": "After dark",
-    "species": ["Flammulated Owl", "Northern Saw-whet Owl", "Spotted Owl", "Northern Pygmy-Owl", "Common Poorwill"]
+    "species": ["Flammulated Owl", "Northern Saw-whet Owl", "Northern Pygmy-Owl", "Common Poorwill"]
    }
   ],
   "sources": []
  },
  {
   "name": "Phalaropes at Mono Lake",
-  "when": "July to August",
+  "when": "July to September",
   "drive": "5 to 6 hours",
   "driveMinutes": 330,
   "places": [
@@ -381,7 +382,7 @@
   ],
   "area": { "label": "Mono Lake, east of Yosemite near the Nevada border", "lat": 38.008, "lon": -118.968, "radiusKm": 12 },
   "seasons": [
-   [6, 8]
+   [6, 9]
   ],
   "best": [
    [6.3, 8]
@@ -391,7 +392,7 @@
   "groups": [
    {
     "title": "Phalaropes",
-    "species": ["Wilson's Phalarope", "Red-necked Phalarope", "Red Phalarope"]
+    "species": ["Wilson's Phalarope", "Red-necked Phalarope"]
    },
    {
     "title": "On and around the lake",
@@ -399,7 +400,7 @@
    },
    {
     "title": "Sagebrush nearby",
-    "species": ["Sage Thrasher", "Brewer's Sparrow", "Green-tailed Towhee", "Violet-green Swallow", "Pinyon Jay", "Greater Sage-Grouse"]
+    "species": ["Sage Thrasher", "Brewer's Sparrow", "Green-tailed Towhee", "Violet-green Swallow", "Pinyon Jay"]
    }
   ],
   "sources": []
@@ -428,7 +429,7 @@
    },
    {
     "title": "Scarcer shorebirds",
-    "species": ["Baird's Sandpiper", "Pectoral Sandpiper", "Semipalmated Sandpiper", "Solitary Sandpiper", "Stilt Sandpiper", "Ruff", "Pacific Golden-Plover", "American Golden-Plover"]
+    "species": ["Baird's Sandpiper", "Pectoral Sandpiper", "Semipalmated Sandpiper", "Solitary Sandpiper", "Stilt Sandpiper", "Ruff"]
    }
   ],
   "sources": []
@@ -486,7 +487,7 @@
    },
    {
     "title": "Other strays",
-    "species": ["Tropical Kingbird", "Rose-breasted Grosbeak", "Indigo Bunting", "Dickcissel", "Bobolink", "Orchard Oriole", "Baltimore Oriole", "Clay-colored Sparrow", "Red-throated Pipit", "Red-eyed Vireo", "Philadelphia Vireo", "Summer Tanager"]
+    "species": ["Tropical Kingbird", "Rose-breasted Grosbeak", "Indigo Bunting", "Dickcissel", "Bobolink", "Orchard Oriole", "Baltimore Oriole", "Clay-colored Sparrow", "Red-throated Pipit", "Red-eyed Vireo", "Summer Tanager"]
    }
   ],
   "sources": []

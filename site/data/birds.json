@@ -135,28 +135,6 @@
   ]
  },
  {
-  "name": "American Golden-Plover",
-  "guide_url": "https://www.allaboutbirds.org/guide/American_Golden-Plover",
-  "ebird_code": "amgplo",
-  "photo_key": "68141939",
-  "photo_url": "https://static.avicommons.org/amgplo-68141939-480.jpg",
-  "photographer": "doug_clarke",
-  "photo": {
-   "file": "amgplo-68141939",
-   "width": 640,
-   "height": 480
-  },
-  "license": {
-   "name": "CC BY-NC 4.0",
-   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
-  },
-  "source_url": "https://www.inaturalist.org/observations/42914905",
-  "changes": [
-   "cropped",
-   "resized"
-  ]
- },
- {
   "name": "American Kestrel",
   "guide_url": "https://www.allaboutbirds.org/guide/American_Kestrel",
   "ebird_code": "amekes",
@@ -543,28 +521,6 @@
   },
   "source_url": "https://www.inaturalist.org/observations/25034322",
   "changes": [
-   "resized"
-  ]
- },
- {
-  "name": "Black Swift",
-  "guide_url": "https://www.allaboutbirds.org/guide/Black_Swift",
-  "ebird_code": "blkswi",
-  "photo_key": "212185126",
-  "photo_url": "https://static.avicommons.org/blkswi-212185126-480.jpg",
-  "photographer": "Frank Lin",
-  "photo": {
-   "file": "blkswi-212185126",
-   "width": 640,
-   "height": 480
-  },
-  "license": {
-   "name": "CC BY-NC 4.0",
-   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
-  },
-  "source_url": "https://www.inaturalist.org/observations/125136000",
-  "changes": [
-   "cropped",
    "resized"
   ]
  },
@@ -1033,29 +989,6 @@
    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
   "source_url": "https://www.inaturalist.org/observations/247411719",
-  "changes": [
-   "cropped",
-   "mirrored",
-   "resized"
-  ]
- },
- {
-  "name": "Brown Booby",
-  "guide_url": "https://www.allaboutbirds.org/guide/Brown_Booby",
-  "ebird_code": "brnboo",
-  "photo_key": "339539236",
-  "photo_url": "https://static.avicommons.org/brnboo-339539236-480.jpg",
-  "photographer": "Adam Jackson",
-  "photo": {
-   "file": "brnboo-339539236",
-   "width": 640,
-   "height": 480
-  },
-  "license": {
-   "name": "CC0 1.0",
-   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
-  },
-  "source_url": "https://www.inaturalist.org/observations/193294083",
   "changes": [
    "cropped",
    "mirrored",
@@ -2137,29 +2070,6 @@
   ]
  },
  {
-  "name": "Eurasian Wigeon",
-  "guide_url": "https://www.allaboutbirds.org/guide/Eurasian_Wigeon",
-  "ebird_code": "eurwig",
-  "photo_key": "14976030",
-  "photo_url": "https://static.avicommons.org/eurwig-14976030-480.jpg",
-  "photographer": "M. Goff",
-  "photo": {
-   "file": "eurwig-14976030",
-   "width": 640,
-   "height": 480
-  },
-  "license": {
-   "name": "CC BY-NC-SA 4.0",
-   "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
-  },
-  "source_url": "https://www.inaturalist.org/observations/10719238",
-  "changes": [
-   "cropped",
-   "mirrored",
-   "resized"
-  ]
- },
- {
   "name": "Ferruginous Hawk",
   "guide_url": "https://www.allaboutbirds.org/guide/Ferruginous_Hawk",
   "ebird_code": "ferhaw",
@@ -2422,28 +2332,6 @@
    "url": "https://creativecommons.org/publicdomain/zero/1.0/"
   },
   "source_url": "https://www.inaturalist.org/observations/193316837",
-  "changes": [
-   "cropped",
-   "resized"
-  ]
- },
- {
-  "name": "Greater Sage-Grouse",
-  "guide_url": "https://www.allaboutbirds.org/guide/Greater_Sage-Grouse",
-  "ebird_code": "saggro",
-  "photo_key": "296901858",
-  "photo_url": "https://static.avicommons.org/saggro-296901858-480.jpg",
-  "photographer": "birder93",
-  "photo": {
-   "file": "saggro-296901858",
-   "width": 640,
-   "height": 480
-  },
-  "license": {
-   "name": "CC BY-NC 4.0",
-   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
-  },
-  "source_url": "https://www.inaturalist.org/observations/171121281",
   "changes": [
    "cropped",
    "resized"
@@ -3739,28 +3627,6 @@
   ]
  },
  {
-  "name": "Pacific Golden-Plover",
-  "guide_url": "https://www.allaboutbirds.org/guide/Pacific_Golden-Plover",
-  "ebird_code": "pagplo",
-  "photo_key": "351705609",
-  "photo_url": "https://static.avicommons.org/pagplo-351705609-480.jpg",
-  "photographer": "Yinan Li",
-  "photo": {
-   "file": "pagplo-351705609",
-   "width": 640,
-   "height": 480
-  },
-  "license": {
-   "name": "CC BY-NC 4.0",
-   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
-  },
-  "source_url": "https://www.inaturalist.org/observations/199433288",
-  "changes": [
-   "cropped",
-   "resized"
-  ]
- },
- {
   "name": "Pacific Loon",
   "guide_url": "https://www.allaboutbirds.org/guide/Pacific_Loon",
   "ebird_code": "pacloo",
@@ -3867,28 +3733,6 @@
    "url": "https://creativecommons.org/publicdomain/zero/1.0/"
   },
   "source_url": "https://www.inaturalist.org/observations/193289599",
-  "changes": [
-   "cropped",
-   "resized"
-  ]
- },
- {
-  "name": "Philadelphia Vireo",
-  "guide_url": "https://www.allaboutbirds.org/guide/Philadelphia_Vireo",
-  "ebird_code": "phivir",
-  "photo_key": "339618663",
-  "photo_url": "https://static.avicommons.org/phivir-339618663-480.jpg",
-  "photographer": "Adam Jackson",
-  "photo": {
-   "file": "phivir-339618663",
-   "width": 640,
-   "height": 480
-  },
-  "license": {
-   "name": "CC0 1.0",
-   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
-  },
-  "source_url": "https://www.inaturalist.org/observations/193337204",
   "changes": [
    "cropped",
    "resized"
@@ -4115,29 +3959,6 @@
    "url": "https://creativecommons.org/licenses/by/4.0/"
   },
   "source_url": "https://www.inaturalist.org/observations/57728230",
-  "changes": [
-   "cropped",
-   "mirrored",
-   "resized"
-  ]
- },
- {
-  "name": "Red Phalarope",
-  "guide_url": "https://www.allaboutbirds.org/guide/Red_Phalarope",
-  "ebird_code": "redpha1",
-  "photo_key": "351680787",
-  "photo_url": "https://static.avicommons.org/redpha1-351680787-480.jpg",
-  "photographer": "Liam Hutcheson",
-  "photo": {
-   "file": "redpha1-351680787",
-   "width": 640,
-   "height": 480
-  },
-  "license": {
-   "name": "CC BY-NC 4.0",
-   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
-  },
-  "source_url": "https://www.inaturalist.org/observations/199423665",
   "changes": [
    "cropped",
    "mirrored",
@@ -5026,28 +4847,6 @@
    "url": "https://creativecommons.org/licenses/by-nc/4.0/"
   },
   "source_url": "https://www.inaturalist.org/observations/129365314",
-  "changes": [
-   "cropped",
-   "resized"
-  ]
- },
- {
-  "name": "Spotted Owl",
-  "guide_url": "https://www.allaboutbirds.org/guide/Spotted_Owl",
-  "ebird_code": "spoowl",
-  "photo_key": "339612871",
-  "photo_url": "https://static.avicommons.org/spoowl-339612871-480.jpg",
-  "photographer": "Adam Jackson",
-  "photo": {
-   "file": "spoowl-339612871",
-   "width": 640,
-   "height": 480
-  },
-  "license": {
-   "name": "CC0 1.0",
-   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
-  },
-  "source_url": "https://www.inaturalist.org/observations/193334387",
   "changes": [
    "cropped",
    "resized"
