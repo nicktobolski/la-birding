@@ -1,5 +1,5 @@
 import { MONTHS, monthFromUrl, urlForMonth, isPast } from './month.js';
-import { californiaMap } from './map.js';
+import { californiaMap, miniMap } from './map.js';
 import { deviceKind, guideLink } from './guide-link.js';
 
 const DISTANCES = ['Any distance', 'About an hour or less', 'Longer drives'];
@@ -60,7 +60,7 @@ const whereLine = e => `<p>Google Maps: ${e.places
 const eventRow = e => {
   const when = e.until && isPast(e.until, today) ? e.whenAfter : e.when;
   const sources = e.sources.map(s => `<a href="${s.url}">${s.label}</a>`).join('; ');
-  return `<details><summary class="row"><span class="name">${e.name}<small>${when} · ${e.drive}</small></span>`
+  return `<details><summary class="row"><span class="name">${e.name}<small>${when} · ${e.drive}</small>${miniMap(e.area)}</span>`
     + `<span class="track" aria-hidden="true">${bars(e.seasons, '')}${bars(e.best, 'p')}</span></summary>`
     + `<div class="body">${californiaMap(e.area)}<div class="intro"><p>${e.about}</p><p>${e.tip}</p>${whereLine(e)}</div><div class="grids"></div>`
     + `${sources ? `<p class="source">Source: ${sources}</p>` : ''}</div></details>`;

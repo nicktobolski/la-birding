@@ -14,3 +14,15 @@ export function californiaMap({ label, lat, lon, radiusKm }) {
     + `<path class="land" d="${OUTLINE}"/><circle class="area" cx="${x}" cy="${y}" r="${r}"/>`
     + `<circle class="city" cx="${laX}" cy="${laY}" r="2"/><text x="${laX - 13}" y="${laY + 17}" text-anchor="end">Los Angeles</text></svg>`;
 }
+
+// A thumbnail of about a quarter of the state: Southern California, or centered on anything further north.
+const WINDOW = 88;
+const SOUTH = [165 - WINDOW, 202 - WINDOW];
+
+export function miniMap(area) {
+  const [x, y] = project(area);
+  const [laX, laY] = project(LOS_ANGELES);
+  const [left, top] = x > SOUTH[0] && y > SOUTH[1] ? SOUTH : [x - WINDOW / 2, y - WINDOW / 2];
+  return `<svg class="mini" viewBox="${left} ${top} ${WINDOW} ${WINDOW}" aria-hidden="true"><path class="land" d="${OUTLINE}"/>`
+    + `<circle class="area" cx="${x}" cy="${y}" r="9"/><circle class="city" cx="${laX}" cy="${laY}" r="2.6"/></svg>`;
+}

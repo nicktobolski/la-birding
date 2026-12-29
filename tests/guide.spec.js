@@ -153,3 +153,14 @@ test('phones get Merlin links on the page', async ({ browser, baseURL }) => {
   await expect(page.locator('.birds a').first()).toHaveAttribute('href', /^https:\/\/merlinbirds\.org\/species\/[a-z0-9]+$/);
   await page.close();
 });
+
+test('closed events show a mini map, open ones the full map', async ({ page }) => {
+  await openAt(page, '2027-01-10T12:00:00-08:00');
+  const row = page.locator('#list details:not([open])').first();
+  const name = await row.locator('.name').textContent();
+  const event = page.locator('#list details', { hasText: name });
+  await expect(event.locator('.mini')).toBeVisible();
+  await event.locator('summary').click();
+  await expect(event.locator('.mini')).toBeHidden();
+  await expect(event.locator('.map')).toBeVisible();
+});
