@@ -16,7 +16,8 @@ Plain HTML, CSS and JavaScript in `site/`, with no build step. Vercel runs the v
 ## Edit it
 
 - `site/data/events.json`: events and their species. `seasons` and `best` are `[start, end]` in months, where 0 is January 1 and 12 is December 31. `until` and `whenAfter` replace the date text once a dated event has passed.
-- In `events.json`, `places` are the Google Maps links: `query` is a search, or use `zoom` to show the whole area. `area` is the circle on the California map.
+- In `events.json`, `drive` is the drive time shown, from downtown Los Angeles without heavy traffic. `driveMinutes` is the same as a number, used to put nearer events first and for the distance filter.
+- `places` are the Google Maps links: `query` is a search, or use `zoom` to show the whole area. `area` is the circle on the California map.
 - `site/data/birds.json`: one entry per species. Every species named in an event needs one.
 
 ## Photos

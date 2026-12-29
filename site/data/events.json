@@ -3,7 +3,7 @@
   "name": "Geese and cranes at the Salton Sea",
   "when": "November to February",
   "drive": "3 to 3.5 hours",
-  "longDrive": true,
+  "driveMinutes": 195,
   "places": [
    { "label": "Sonny Bono Salton Sea National Wildlife Refuge", "query": "Sonny Bono Salton Sea National Wildlife Refuge, CA" }
   ],
@@ -43,8 +43,8 @@
  {
   "name": "Ducks and grebes at Ballona and Malibu Lagoon",
   "when": "October to March",
-  "drive": "Under 45 minutes",
-  "longDrive": false,
+  "drive": "25 to 45 minutes",
+  "driveMinutes": 35,
   "places": [
    { "label": "Ballona Freshwater Marsh", "query": "Ballona Freshwater Marsh, Los Angeles, CA" },
    { "label": "Malibu Lagoon", "query": "Malibu Lagoon State Beach, Malibu, CA" }
@@ -90,8 +90,8 @@
  {
   "name": "Snowy plovers on Santa Monica beach",
   "when": "Fall to early spring",
-  "drive": "Local",
-  "longDrive": false,
+  "drive": "About 25 minutes",
+  "driveMinutes": 25,
   "places": [
    { "label": "Santa Monica State Beach", "query": "Santa Monica State Beach, Santa Monica, CA" }
   ],
@@ -126,7 +126,7 @@
   "name": "Christmas Bird Count",
   "when": "December 14 to January 5",
   "drive": "Local",
-  "longDrive": false,
+  "driveMinutes": 15,
   "places": [
    { "label": "Los Angeles County", "query": "Los Angeles County, CA" }
   ],
@@ -159,8 +159,8 @@
  {
   "name": "San Diego Bird Festival",
   "when": "February 17 to 21, 2027",
-  "drive": "About 2.5 hours",
-  "longDrive": true,
+  "drive": "2 to 2.5 hours",
+  "driveMinutes": 135,
   "places": [
    { "label": "Marina Village, Mission Bay", "query": "Marina Village Conference Center, Mission Bay, San Diego, CA" }
   ],
@@ -198,8 +198,8 @@
  {
   "name": "Swainson's hawks over Borrego Springs",
   "when": "Late February to early April",
-  "drive": "About 3 hours",
-  "longDrive": true,
+  "drive": "2.5 to 3 hours",
+  "driveMinutes": 165,
   "places": [
    { "label": "Borrego Springs", "query": "Borrego Springs, CA" }
   ],
@@ -228,7 +228,7 @@
   "name": "Songbird migration at Bear Divide",
   "when": "Mid-March to mid-June, best April 10 to May 20",
   "drive": "About an hour",
-  "longDrive": false,
+  "driveMinutes": 55,
   "places": [
    { "label": "Bear Divide", "query": "Bear Divide, Santa Clara Truck Trail, Los Angeles County, CA" }
   ],
@@ -272,7 +272,7 @@
   "name": "Desert migrants at Big Morongo Canyon",
   "when": "April to mid-May",
   "drive": "About 2 hours",
-  "longDrive": true,
+  "driveMinutes": 120,
   "places": [
    { "label": "Big Morongo Canyon Preserve", "query": "Big Morongo Canyon Preserve, Morongo Valley, CA" }
   ],
@@ -304,8 +304,8 @@
  {
   "name": "Terns and skimmers at Bolsa Chica",
   "when": "April to August, best May to July",
-  "drive": "About an hour",
-  "longDrive": false,
+  "drive": "About 45 minutes",
+  "driveMinutes": 45,
   "places": [
    { "label": "Bolsa Chica Ecological Reserve", "query": "Bolsa Chica Ecological Reserve, Huntington Beach, CA" }
   ],
@@ -337,8 +337,8 @@
  {
   "name": "Mountain birds in the San Gabriels",
   "when": "June to August",
-  "drive": "1 to 1.5 hours",
-  "longDrive": true,
+  "drive": "About an hour",
+  "driveMinutes": 60,
   "places": [
    { "label": "San Gabriel Mountains", "query": "San Gabriel Mountains National Monument, CA" }
   ],
@@ -375,7 +375,7 @@
   "name": "Phalaropes at Mono Lake",
   "when": "July to August",
   "drive": "5 to 6 hours",
-  "longDrive": true,
+  "driveMinutes": 330,
   "places": [
    { "label": "Mono Lake", "query": "Mono Lake, CA" }
   ],
@@ -407,8 +407,8 @@
  {
   "name": "Shorebirds on the lower LA River",
   "when": "July to October",
-  "drive": "About 45 minutes",
-  "longDrive": false,
+  "drive": "About 30 minutes",
+  "driveMinutes": 30,
   "places": [
    { "label": "LA River at Willow Street, Long Beach", "query": "Los Angeles River at Willow Street, Long Beach, CA" }
   ],
@@ -436,8 +436,8 @@
  {
   "name": "Vaux's swifts at dusk downtown",
   "when": "September",
-  "drive": "About 40 minutes",
-  "longDrive": false,
+  "drive": "Local",
+  "driveMinutes": 10,
   "places": [
    { "label": "Downtown Los Angeles", "query": "Downtown Los Angeles, CA" }
   ],
@@ -465,8 +465,8 @@
  {
   "name": "Coastal rarities",
   "when": "September to October",
-  "drive": "Local and up the coast",
-  "longDrive": false,
+  "drive": "30 minutes to an hour",
+  "driveMinutes": 45,
   "places": [
    { "label": "Los Angeles County coast", "zoom": 10 }
   ],

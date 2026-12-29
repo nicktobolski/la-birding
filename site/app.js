@@ -3,6 +3,8 @@ import { californiaMap, miniMap } from './map.js';
 import { animateAccordion } from './accordion.js';
 import { deviceKind, guideLink } from './guide-link.js';
 
+// Drive times are from downtown Los Angeles.
+const LONG_DRIVE = 75; // minutes
 const DISTANCES = ['Any distance', 'About an hour or less', 'Longer drives'];
 const $ = id => document.getElementById(id);
 const load = async path => {
@@ -81,7 +83,7 @@ function draw() {
   $('m' + month).checked = $('f' + distance).checked = true;
   $('list').style.setProperty('--m', month);
 
-  const shown = events.map(e => !distance || Number(e.longDrive) === distance - 1);
+  const shown = events.map(e => !distance || (e.driveMinutes > LONG_DRIVE) === (distance === 2));
   const on = events.filter((e, i) => shown[i] && inSeason(e, month));
   const best = on.filter(e => atBest(e, month));
 
@@ -89,7 +91,8 @@ function draw() {
     row.hidden = !shown[i];
     row.classList.toggle('on', inSeason(events[i], month));
   });
-  const rank = e => atBest(e, month) ? 0 : inSeason(e, month) ? 1 : 2;
+  // In season first. Events are already in order of distance, and sorting keeps that order.
+  const rank = e => inSeason(e, month) ? 0 : 1;
   $('list').append(...rows.map((row, i) => [row, rank(events[i])]).sort((a, b) => a[1] - b[1]).map(x => x[0]));
 
   $('h').textContent = `${MONTHS[month]}${month === thisMonth ? ', this month' : ''}: ${on.length || 'no'} ${on.length === 1 ? 'event' : 'events'} in season`;
@@ -139,7 +142,7 @@ async function start() {
   retireDatedLinks();
   try {
     const [eventData, birds] = await Promise.all([load('/data/events.json'), load('/data/birds.json')]);
-    events = eventData;
+    events = eventData.sort((a, b) => a.driveMinutes - b.driveMinutes);
     guide = new Map(birds.map(b => [b.name, b]));
     $('list').innerHTML = events.map(e => eventRow(e)).join('');
   } catch (err) {

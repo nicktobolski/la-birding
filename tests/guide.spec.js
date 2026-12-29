@@ -204,3 +204,18 @@ test('reduced motion fades without moving, and the keyboard is instant', async (
   expect(await animated(event)).toEqual([]);
   await expect(event).not.toHaveAttribute('open');
 });
+
+test('nearest events come first, with drive times from Los Angeles', async ({ page }) => {
+  const names = () => page.locator('#list details.on .name').evaluateAll(els => els.map(e => e.firstChild.textContent));
+  await openAt(page, '2027-01-10T12:00:00-08:00');
+  expect(await names()).toEqual(['Christmas Bird Count', 'Snowy plovers on Santa Monica beach',
+    'Ducks and grebes at Ballona and Malibu Lagoon', 'Geese and cranes at the Salton Sea']);
+  await expect(page.locator('footer')).toContainText('from downtown Los Angeles');
+  await page.locator('label:has(#f1)').click();
+  await expect(page.locator('#list details:visible', { hasText: 'Mountain birds in the San Gabriels' })).toHaveCount(1);
+  await expect(page.locator('#list details:visible', { hasText: 'Geese and cranes at the Salton Sea' })).toHaveCount(0);
+  await page.locator('label:has(#f0)').click();
+  await page.locator('label:has(#m7)').click();
+  expect(await names()).toEqual(['Shorebirds on the lower LA River', 'Terns and skimmers at Bolsa Chica',
+    'Mountain birds in the San Gabriels', 'Phalaropes at Mono Lake']);
+});
