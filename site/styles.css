@@ -54,7 +54,6 @@ footer{padding-block:28px 40px;font-size:15px;color:var(--soft)}footer p+p{margi
 .birds span{position:absolute;inset:auto 0 0;padding:28px 10px 7px;font-weight:700;line-height:1.2;background:linear-gradient(transparent,rgb(10 22 28/.74) 28px)}
 .birds a:hover span,.birds a:focus-visible span{text-decoration:underline;text-underline-offset:3px}
 .birds small{font-size:13px;line-height:1.3;color:var(--soft);padding:3px 2px 4px;overflow-wrap:anywhere}
-.birds .lead{grid-column:span 2;grid-row:span 2}.birds .lead a{flex:1}.birds .lead span{font-size:20px}
 @media(min-width:480px){.birds{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(min-width:1000px){.birds{grid-template-columns:repeat(4,minmax(0,1fr))}}
 .grids+p{margin-top:14px}

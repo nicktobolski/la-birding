@@ -15,8 +15,6 @@ let distance = 0;
 let events = [];
 let rows = [];
 let guide = new Map();
-// Temporary, for comparing layouts: ?grid=lead makes the first bird in each group larger.
-const leadTiles = new URLSearchParams(location.search).get('grid') === 'lead';
 
 // Seasons and best windows are [start, end] in months: 0 is January 1, 12 is December 31.
 const covers = (windows, k) => windows.some(([a, b]) => a < k + 1 && b > k);
@@ -31,15 +29,14 @@ const escape = text => text.replace(/[&<>"]/g, c => `&#${c.charCodeAt(0)};`);
 
 // On phones, claim a small size so the 320 px file is used: sharp enough, and a third of the data.
 const SIZES = '(max-width: 479px) 100px, 210px';
-const LEAD_SIZES = '(max-width: 479px) 200px, 430px';
 
-const tile = ({ name, guide_url, photographer, photo }, lead) => `<li${lead ? ' class="lead"' : ''}><a href="${guide_url}">`
+const tile = ({ name, guide_url, photographer, photo }) => `<li><a href="${guide_url}">`
   + `<img src="/photos/${photo.file}-320.webp" srcset="/photos/${photo.file}-320.webp 320w, /photos/${photo.file}-640.webp 640w"`
-  + ` sizes="${lead ? LEAD_SIZES : SIZES}" width="${photo.width}" height="${photo.height}" alt="" loading="lazy" decoding="async">`
+  + ` sizes="${SIZES}" width="${photo.width}" height="${photo.height}" alt="" loading="lazy" decoding="async">`
   + `<span>${name}</span></a><small>Photo: ${escape(photographer)}</small></li>`;
 
 const photoGrid = group => `<h3>${group.title}</h3><ul class="birds">${group.species
-  .map((name, i) => tile(guide.get(name), leadTiles && i === 0)).join('')}</ul>`;
+  .map(name => tile(guide.get(name))).join('')}</ul>`;
 
 // Photos are added the first time an event is opened.
 function fillGrids(row) {
