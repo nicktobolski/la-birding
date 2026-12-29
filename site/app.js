@@ -1,5 +1,6 @@
 import { MONTHS, monthFromUrl, urlForMonth, isPast } from './month.js';
 import { californiaMap, miniMap } from './map.js';
+import { animateAccordion } from './accordion.js';
 import { deviceKind, guideLink } from './guide-link.js';
 
 const DISTANCES = ['Any distance', 'About an hour or less', 'Longer drives'];
@@ -62,8 +63,8 @@ const eventRow = e => {
   const sources = e.sources.map(s => `<a href="${s.url}">${s.label}</a>`).join('; ');
   return `<details><summary class="row">${miniMap(e.area)}<span class="name">${e.name}<small>${when} · ${e.drive}</small></span>`
     + `<span class="track" aria-hidden="true">${bars(e.seasons, '')}${bars(e.best, 'p')}</span></summary>`
-    + `<div class="body">${californiaMap(e.area)}<div class="intro"><p>${e.about}</p><p>${e.tip}</p>${whereLine(e)}</div><div class="grids"></div>`
-    + `${sources ? `<p class="source">Source: ${sources}</p>` : ''}</div></details>`;
+    + `<div class="panel"><div class="body">${californiaMap(e.area)}<div class="intro"><p>${e.about}</p><p>${e.tip}</p>${whereLine(e)}</div><div class="grids"></div>`
+    + `${sources ? `<p class="source">Source: ${sources}</p>` : ''}</div></div></details>`;
 };
 
 function drawControls() {
@@ -148,7 +149,10 @@ async function start() {
     return;
   }
   rows = [...$('list').children];
-  for (const row of rows) row.addEventListener('toggle', () => row.open && fillGrids(row));
+  for (const row of rows) {
+    animateAccordion(row, fillGrids);
+    row.addEventListener('toggle', () => row.open && fillGrids(row));
+  }
   draw();
   const first = events.findIndex(e => atBest(e, month));
   if (first >= 0) {

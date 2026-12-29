@@ -116,7 +116,6 @@ test('every event has a labelled map and Google Maps links', async ({ page }) =>
   await openAt(page, '2027-01-10T12:00:00-08:00');
   await expect(page.locator('.map[aria-label^="Map of California: "]')).toHaveCount(14);
   await expect(page.locator('.intro:has(a[href^="https://www.google.com/maps/"])')).toHaveCount(14);
-  await expect(page.locator('details[open] .map')).toBeVisible();
 });
 
 test('the chevron turns when an event opens', async ({ page }) => {
@@ -168,5 +167,40 @@ test('mini maps: a full-height strip on phones, a thumbnail on computers', async
   } else expect(mini.width).toBe(50);
   await event.locator('summary').click();
   await expect(event.locator('.mini')).toBeVisible({ visible: phone });
-  await expect(event.locator('.map')).toBeVisible();
+  await expect(event.locator('.map')).toBeVisible({ visible: !phone });
+});
+
+const closedEvent = async page => {
+  const name = await page.locator('#list details:not([open]) .name').first().textContent();
+  return page.locator('#list details', { hasText: name });
+};
+const animated = event => event.locator('.panel').evaluate(p => p.getAnimations().flatMap(a => a.effect.getKeyframes().map(k => 'height' in k)));
+
+test('events animate open and closed', async ({ page }) => {
+  await openAt(page, '2027-01-10T12:00:00-08:00');
+  const event = await closedEvent(page);
+  const click = () => event.locator('summary').evaluate(s => s.dispatchEvent(new MouseEvent('click', { bubbles: true, cancelable: true, detail: 1 })));
+  await click();
+  expect(await animated(event)).toEqual([true, true]);
+  await expect.poll(() => animated(event)).toEqual([]);
+  await expect(event).toHaveAttribute('open', '');
+  await click();
+  await expect(event).not.toHaveAttribute('open');
+  // Two quick taps: the second turns it around.
+  await click();
+  await click();
+  await expect(event).not.toHaveAttribute('open');
+  await expect(event).not.toHaveClass(/closing/);
+});
+
+test('reduced motion fades without moving, and the keyboard is instant', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await openAt(page, '2027-01-10T12:00:00-08:00');
+  const event = await closedEvent(page);
+  await event.locator('summary').evaluate(s => s.dispatchEvent(new MouseEvent('click', { bubbles: true, cancelable: true, detail: 1 })));
+  expect(await animated(event)).toEqual([false, false]);
+  await expect.poll(() => animated(event)).toEqual([]);
+  await event.locator('summary').press('Enter');
+  expect(await animated(event)).toEqual([]);
+  await expect(event).not.toHaveAttribute('open');
 });
