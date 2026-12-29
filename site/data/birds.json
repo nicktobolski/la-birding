@@ -6,7 +6,20 @@
   "photo_key": "422611085",
   "photo_url": "https://static.avicommons.org/abetow-422611085-480.jpg",
   "photographer": "Tom Dudones",
-  "license_raw": "CC BY-NC 2.5"
+  "photo": {
+   "file": "abetow-422611085",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/237460816",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Acorn Woodpecker",
@@ -15,7 +28,21 @@
   "photo_key": "339595280",
   "photo_url": "https://static.avicommons.org/acowoo-339595280-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 2.0"
+  "photo": {
+   "file": "acowoo-339595280",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193324276",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Allen's Hummingbird",
@@ -24,7 +51,21 @@
   "photo_key": "355302935",
   "photo_url": "https://static.avicommons.org/allhum-355302935-480.jpg",
   "photographer": "Grigory Heaton",
-  "license_raw": "CC BY-NC 4.0"
+  "photo": {
+   "file": "allhum-355302935",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/201290223",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "American Avocet",
@@ -33,7 +74,20 @@
   "photo_key": "339540045",
   "photo_url": "https://static.avicommons.org/ameavo-339540045-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 2.0"
+  "photo": {
+   "file": "ameavo-339540045",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193294170",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "American Coot",
@@ -42,7 +96,21 @@
   "photo_key": "339539856",
   "photo_url": "https://static.avicommons.org/y00475-339539856-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 4.0"
+  "photo": {
+   "file": "y00475-339539856",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193294160",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "American Crow",
@@ -51,7 +119,20 @@
   "photo_key": "339534323",
   "photo_url": "https://static.avicommons.org/amecro-339534323-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "cc0"
+  "photo": {
+   "file": "amecro-339534323",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193289595",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "American Golden-Plover",
@@ -60,7 +141,20 @@
   "photo_key": "68141939",
   "photo_url": "https://static.avicommons.org/amgplo-68141939-480.jpg",
   "photographer": "doug_clarke",
-  "license_raw": "cc-by-nc"
+  "photo": {
+   "file": "amgplo-68141939",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/42914905",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "American Kestrel",
@@ -69,7 +163,20 @@
   "photo_key": "339455397",
   "photo_url": "https://static.avicommons.org/amekes-339455397-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 3.0"
+  "photo": {
+   "file": "amekes-339455397",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193251971",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "American Pipit",
@@ -78,7 +185,21 @@
   "photo_key": "345313334",
   "photo_url": "https://static.avicommons.org/amepip-345313334-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 2.0"
+  "photo": {
+   "file": "amepip-345313334",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/196176364",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "American Redstart",
@@ -87,7 +208,20 @@
   "photo_key": "339600708",
   "photo_url": "https://static.avicommons.org/amered-339600708-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 2.0"
+  "photo": {
+   "file": "amered-339600708",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193327356",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "American White Pelican",
@@ -96,7 +230,20 @@
   "photo_key": "376527241",
   "photo_url": "https://static.avicommons.org/amwpel-376527241-480.jpg",
   "photographer": "Christian Nunes",
-  "license_raw": "CC BY-NC 2.0"
+  "photo": {
+   "file": "amwpel-376527241",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/213061985",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "American Wigeon",
@@ -105,7 +252,21 @@
   "photo_key": "374492146",
   "photo_url": "https://static.avicommons.org/amewig-374492146-480.jpg",
   "photographer": "cathywall",
-  "license_raw": "cc-by-nc"
+  "photo": {
+   "file": "amewig-374492146",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/211878697",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Anna's Hummingbird",
@@ -114,7 +275,21 @@
   "photo_key": "76154878",
   "photo_url": "https://static.avicommons.org/annhum-76154878-480.jpg",
   "photographer": "Bridget Spencer",
-  "license_raw": "cc-by-nc"
+  "photo": {
+   "file": "annhum-76154878",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/48008307",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Ash-throated Flycatcher",
@@ -123,7 +298,20 @@
   "photo_key": "BfrIAwRasIVRvxqs",
   "photo_url": "https://static.avicommons.org/astfly-BfrIAwRasIVRvxqs-480.jpg",
   "photographer": "docentjoyce on Flickr",
-  "license_raw": "CC BY 2.0"
+  "photo": {
+   "file": "astfly-BfrIAwRasIVRvxqs",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "source_url": "https://commons.wikimedia.org/wiki/File:Myiarchus_cinerascens.jpg",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Baird's Sandpiper",
@@ -132,16 +320,50 @@
   "photo_key": "446142166",
   "photo_url": "https://static.avicommons.org/baisan-446142166-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 2.0"
+  "photo": {
+   "file": "baisan-446142166",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/249563996",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Baltimore Oriole",
   "guide_url": "https://www.allaboutbirds.org/guide/Baltimore_Oriole",
   "ebird_code": "balori",
-  "photo_key": "339534144",
-  "photo_url": "https://static.avicommons.org/balori-339534144-480.jpg",
-  "photographer": "Adam Jackson",
-  "license_raw": "CC0 3.0"
+  "photo_key": "197276614",
+  "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/197276614/large.jpg",
+  "photographer": "Karl Kroeker",
+  "replacement": {
+   "observation": "116848654",
+   "crop": [
+    0.15,
+    0.18,
+    0.7
+   ]
+  },
+  "photo": {
+   "file": "balori-197276614",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/116848654",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Band-tailed Pigeon",
@@ -150,7 +372,21 @@
   "photo_key": "358848698",
   "photo_url": "https://static.avicommons.org/batpig1-358848698-480.jpg",
   "photographer": "Jon Pleizier",
-  "license_raw": "CC BY-NC 2.0"
+  "photo": {
+   "file": "batpig1-358848698",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/203132763",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Barn Swallow",
@@ -159,7 +395,20 @@
   "photo_key": "301375722",
   "photo_url": "https://static.avicommons.org/barswa-301375722-480.jpg",
   "photographer": "Andrea Carpio",
-  "license_raw": "CC BY-NC 2.5"
+  "photo": {
+   "file": "barswa-301375722",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/173535053",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Bay-breasted Warbler",
@@ -168,7 +417,21 @@
   "photo_key": "339455515",
   "photo_url": "https://static.avicommons.org/babwar-339455515-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 3.0"
+  "photo": {
+   "file": "babwar-339455515",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193251985",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Bell's Vireo",
@@ -177,7 +440,21 @@
   "photo_key": "339580952",
   "photo_url": "https://static.avicommons.org/belvir-339580952-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 2.0"
+  "photo": {
+   "file": "belvir-339580952",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193316680",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Black Oystercatcher",
@@ -186,7 +463,21 @@
   "photo_key": "321248110",
   "photo_url": "https://static.avicommons.org/blkoys-321248110-480.jpg",
   "photographer": "cassiia",
-  "license_raw": "CC BY-NC 3.0"
+  "photo": {
+   "file": "blkoys-321248110",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/179285607",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Black Phoebe",
@@ -195,7 +486,21 @@
   "photo_key": "181918643",
   "photo_url": "https://static.avicommons.org/blkpho-181918643-480.jpg",
   "photographer": "drawstigers",
-  "license_raw": "cc-by-nc"
+  "photo": {
+   "file": "blkpho-181918643",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/108088522",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Black Scoter",
@@ -204,7 +509,21 @@
   "photo_key": "29388209",
   "photo_url": "https://static.avicommons.org/blksco2-29388209-480.jpg",
   "photographer": "Greg Lasley",
-  "license_raw": "CC BY-NC 2.0"
+  "photo": {
+   "file": "blksco2-29388209",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/19142500",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Black Skimmer",
@@ -213,7 +532,19 @@
   "photo_key": "38735585",
   "photo_url": "https://static.avicommons.org/blkski-38735585-480.jpg",
   "photographer": "Eric Carpenter",
-  "license_raw": "CC BY-NC 4.0"
+  "photo": {
+   "file": "blkski-38735585",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/25034322",
+  "changes": [
+   "resized"
+  ]
  },
  {
   "name": "Black Swift",
@@ -222,7 +553,20 @@
   "photo_key": "212185126",
   "photo_url": "https://static.avicommons.org/blkswi-212185126-480.jpg",
   "photographer": "Frank Lin",
-  "license_raw": "CC BY-NC 2.0"
+  "photo": {
+   "file": "blkswi-212185126",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/125136000",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Black Turnstone",
@@ -231,7 +575,21 @@
   "photo_key": "339601459",
   "photo_url": "https://static.avicommons.org/blktur-339601459-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 2.0"
+  "photo": {
+   "file": "blktur-339601459",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193327743",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Black-and-white Warbler",
@@ -240,7 +598,21 @@
   "photo_key": "339593151",
   "photo_url": "https://static.avicommons.org/bawwar-339593151-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 3.0"
+  "photo": {
+   "file": "bawwar-339593151",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193323162",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Black-bellied Plover",
@@ -249,7 +621,20 @@
   "photo_key": "394120334",
   "photo_url": "https://static.avicommons.org/bkbplo-394120334-480.jpg",
   "photographer": "Mikhail Ezdakov",
-  "license_raw": "CC BY-NC 3.0"
+  "photo": {
+   "file": "bkbplo-394120334",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/222491229",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Black-chinned Hummingbird",
@@ -258,7 +643,20 @@
   "photo_key": "191992077",
   "photo_url": "https://static.avicommons.org/bkchum-191992077-480.jpg",
   "photographer": "Ad Konings",
-  "license_raw": "cc-by-nc"
+  "photo": {
+   "file": "bkchum-191992077",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/113647860",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Black-chinned Sparrow",
@@ -267,7 +665,20 @@
   "photo_key": "339539668",
   "photo_url": "https://static.avicommons.org/bkcspa-339539668-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 2.0"
+  "photo": {
+   "file": "bkcspa-339539668",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193294136",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Black-crowned Night Heron",
@@ -276,7 +687,20 @@
   "photo_key": "BWzzZO9DSEFsILjQ",
   "photo_url": "https://static.avicommons.org/bcnher-BWzzZO9DSEFsILjQ-480.jpg",
   "photographer": "DickDaniels",
-  "license_raw": "CC BY-SA 3.0"
+  "photo": {
+   "file": "bcnher-BWzzZO9DSEFsILjQ",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-SA 3.0",
+   "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "source_url": "https://commons.wikimedia.org/wiki/File:Black-crowned_Night_Heron_RWD7.jpg",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Black-headed Grosbeak",
@@ -285,7 +709,20 @@
   "photo_key": "390443967",
   "photo_url": "https://static.avicommons.org/bkhgro-390443967-480.jpg",
   "photographer": "Andrew Thomas",
-  "license_raw": "CC BY-NC 2.0"
+  "photo": {
+   "file": "bkhgro-390443967",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/220529374",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Black-necked Stilt",
@@ -294,7 +731,20 @@
   "photo_key": "IaVkOpzyCI6DFSAn",
   "photo_url": "https://static.avicommons.org/bknsti-IaVkOpzyCI6DFSAn-480.jpg",
   "photographer": "Frank Schulenburg",
-  "license_raw": "CC BY-SA 3.0"
+  "photo": {
+   "file": "bknsti-IaVkOpzyCI6DFSAn",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-SA 3.0",
+   "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "source_url": "https://commons.wikimedia.org/wiki/File:Black-necked_Stilt_(Himantopus_mexicanus),_Corte_Madera.jpg",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Black-tailed Gnatcatcher",
@@ -303,7 +753,21 @@
   "photo_key": "339539299",
   "photo_url": "https://static.avicommons.org/bktgna-339539299-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 2.0"
+  "photo": {
+   "file": "bktgna-339539299",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193294095",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Black-throated Blue Warbler",
@@ -312,7 +776,21 @@
   "photo_key": "339608514",
   "photo_url": "https://static.avicommons.org/btbwar-339608514-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 2.0"
+  "photo": {
+   "file": "btbwar-339608514",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193331875",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Black-throated Gray Warbler",
@@ -321,7 +799,21 @@
   "photo_key": "186094643",
   "photo_url": "https://static.avicommons.org/btywar-186094643-480.jpg",
   "photographer": "Bridget Spencer",
-  "license_raw": "CC BY-NC 2.0"
+  "photo": {
+   "file": "btywar-186094643",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/110327854",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Black-throated Green Warbler",
@@ -330,7 +822,20 @@
   "photo_key": "339455645",
   "photo_url": "https://static.avicommons.org/btnwar-339455645-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 3.0"
+  "photo": {
+   "file": "btnwar-339455645",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193251998",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Black-throated Sparrow",
@@ -339,7 +844,20 @@
   "photo_key": "339539479",
   "photo_url": "https://static.avicommons.org/bktspa-339539479-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 2.5"
+  "photo": {
+   "file": "bktspa-339539479",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193294116",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Blackburnian Warbler",
@@ -348,7 +866,21 @@
   "photo_key": "339455589",
   "photo_url": "https://static.avicommons.org/bkbwar-339455589-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 3.0"
+  "photo": {
+   "file": "bkbwar-339455589",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193251991",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Blackpoll Warbler",
@@ -357,7 +889,21 @@
   "photo_key": "abB0p0cexDmdr4da",
   "photo_url": "https://static.avicommons.org/bkpwar-abB0p0cexDmdr4da-480.jpg",
   "photographer": "Cephas",
-  "license_raw": "CC BY-SA 3.0"
+  "photo": {
+   "file": "bkpwar-abB0p0cexDmdr4da",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-SA 3.0",
+   "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "source_url": "https://commons.wikimedia.org/wiki/File:Dendroica_striata_MN.jpg",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Blue Grosbeak",
@@ -366,7 +912,20 @@
   "photo_key": "371334319",
   "photo_url": "https://static.avicommons.org/blugrb1-371334319-480.jpg",
   "photographer": "guyincognito",
-  "license_raw": "cc-by-nc"
+  "photo": {
+   "file": "blugrb1-371334319",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/209884360",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Blue-winged Teal",
@@ -375,7 +934,21 @@
   "photo_key": "17202655",
   "photo_url": "https://static.avicommons.org/buwtea-17202655-480.jpg",
   "photographer": "brm85",
-  "license_raw": "CC BY-NC 2.5"
+  "photo": {
+   "file": "buwtea-17202655",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/12006111",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Bobolink",
@@ -384,7 +957,20 @@
   "photo_key": "8092159",
   "photo_url": "https://static.avicommons.org/boboli-8092159-480.jpg",
   "photographer": "Shirley Zundell",
-  "license_raw": "CC BY 3.0"
+  "photo": {
+   "file": "boboli-8092159",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/6412788",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Brandt's Cormorant",
@@ -393,7 +979,20 @@
   "photo_key": "438838608",
   "photo_url": "https://static.avicommons.org/bracor-438838608-480.jpg",
   "photographer": "hardcorelore",
-  "license_raw": "CC BY-NC 2.0"
+  "photo": {
+   "file": "bracor-438838608",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/245878727",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Brant",
@@ -402,7 +1001,20 @@
   "photo_key": "91930571",
   "photo_url": "https://static.avicommons.org/brant-91930571-480.jpg",
   "photographer": "Christoph Moning",
-  "license_raw": "cc-by"
+  "photo": {
+   "file": "brant-91930571",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/57621679",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Brewer's Sparrow",
@@ -411,7 +1023,21 @@
   "photo_key": "441876499",
   "photo_url": "https://static.avicommons.org/brespa-441876499-480.jpg",
   "photographer": "Joseph Morlan",
-  "license_raw": "CC BY-SA 3.0"
+  "photo": {
+   "file": "brespa-441876499",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/247411719",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Brown Booby",
@@ -420,7 +1046,21 @@
   "photo_key": "339539236",
   "photo_url": "https://static.avicommons.org/brnboo-339539236-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 3.0"
+  "photo": {
+   "file": "brnboo-339539236",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193294083",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Brown Creeper",
@@ -429,7 +1069,21 @@
   "photo_key": "219812163",
   "photo_url": "https://static.avicommons.org/brncre-219812163-480.jpg",
   "photographer": "mannac",
-  "license_raw": "CC BY-NC 3.0"
+  "photo": {
+   "file": "brncre-219812163",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/129365256",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Brown Pelican",
@@ -438,7 +1092,20 @@
   "photo_key": "109169965",
   "photo_url": "https://static.avicommons.org/brnpel-109169965-480.jpg",
   "photographer": "panteonero1973",
-  "license_raw": "CC BY-NC 3.0"
+  "photo": {
+   "file": "brnpel-109169965",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/67553524",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Brown-crested Flycatcher",
@@ -447,7 +1114,21 @@
   "photo_key": "66368934",
   "photo_url": "https://static.avicommons.org/bncfly-66368934-480.jpg",
   "photographer": "Roberto González",
-  "license_raw": "CC BY-NC 2.0"
+  "photo": {
+   "file": "bncfly-66368934",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/41826803",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Bufflehead",
@@ -456,7 +1137,21 @@
   "photo_key": "402661663",
   "photo_url": "https://static.avicommons.org/buffle-402661663-480.jpg",
   "photographer": "jackbelleghem",
-  "license_raw": "CC BY-NC 3.0"
+  "photo": {
+   "file": "buffle-402661663",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/227005798",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Bullock's Oriole",
@@ -465,7 +1160,21 @@
   "photo_key": "6XopwXCcp34mYwZz",
   "photo_url": "https://static.avicommons.org/bulori-6XopwXCcp34mYwZz-480.jpg",
   "photographer": "Mike's Birds",
-  "license_raw": "CC BY-SA 2.0"
+  "photo": {
+   "file": "bulori-6XopwXCcp34mYwZz",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-SA 2.0",
+   "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  "source_url": "https://www.flickr.com/photos/pazzani/52605011264/",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Burrowing Owl",
@@ -474,7 +1183,20 @@
   "photo_key": "136362132",
   "photo_url": "https://static.avicommons.org/burowl-136362132-480.jpg",
   "photographer": "Cole Gaerber",
-  "license_raw": "CC BY-NC 4.0"
+  "photo": {
+   "file": "burowl-136362132",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/83053779",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Bushtit",
@@ -483,7 +1205,20 @@
   "photo_key": "339580975",
   "photo_url": "https://static.avicommons.org/bushti-339580975-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 2.0"
+  "photo": {
+   "file": "bushti-339580975",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193316685",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Cackling Goose",
@@ -492,7 +1227,21 @@
   "photo_key": "242692534",
   "photo_url": "https://static.avicommons.org/cacgoo1-242692534-480.jpg",
   "photographer": "michieldewit",
-  "license_raw": "cc-by-nc"
+  "photo": {
+   "file": "cacgoo1-242692534",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/141636410",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Cactus Wren",
@@ -501,7 +1250,20 @@
   "photo_key": "341101647",
   "photo_url": "https://static.avicommons.org/cacwre-341101647-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 2.5"
+  "photo": {
+   "file": "cacwre-341101647",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/194104536",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "California Gnatcatcher",
@@ -510,7 +1272,20 @@
   "photo_key": "366131644",
   "photo_url": "https://static.avicommons.org/calgna-366131644-480.jpg",
   "photographer": "Trent R. Stanley",
-  "license_raw": "cc-by-nc"
+  "photo": {
+   "file": "calgna-366131644",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/207018949",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "California Gull",
@@ -519,7 +1294,20 @@
   "photo_key": "395500787",
   "photo_url": "https://static.avicommons.org/calgul-395500787-480.jpg",
   "photographer": "Kathlin Simpkins",
-  "license_raw": "cc0"
+  "photo": {
+   "file": "calgul-395500787",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/223232077",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "California Scrub-Jay",
@@ -528,7 +1316,21 @@
   "photo_key": "339618507",
   "photo_url": "https://static.avicommons.org/cowscj1-339618507-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 2.0"
+  "photo": {
+   "file": "cowscj1-339618507",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193337050",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "California Thrasher",
@@ -537,7 +1339,21 @@
   "photo_key": "194741620",
   "photo_url": "https://static.avicommons.org/calthr-194741620-480.jpg",
   "photographer": "Cindy Howland-Hodson",
-  "license_raw": "CC BY-NC 2.0"
+  "photo": {
+   "file": "calthr-194741620",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/115396742",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "California Towhee",
@@ -546,7 +1362,21 @@
   "photo_key": "488381869",
   "photo_url": "https://static.avicommons.org/caltow-488381869-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 2.0"
+  "photo": {
+   "file": "caltow-488381869",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/271505931",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Calliope Hummingbird",
@@ -555,7 +1385,21 @@
   "photo_key": "88244733",
   "photo_url": "https://static.avicommons.org/calhum-88244733-480.jpg",
   "photographer": "Paul Pratt",
-  "license_raw": "CC BY-NC 2.0"
+  "photo": {
+   "file": "calhum-88244733",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/55420392",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Canada Goose",
@@ -564,7 +1408,21 @@
   "photo_key": "439449638",
   "photo_url": "https://static.avicommons.org/cangoo-439449638-480.jpg",
   "photographer": "Artemis De Laere",
-  "license_raw": "cc-by-nc"
+  "photo": {
+   "file": "cangoo-439449638",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/246189808",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Canvasback",
@@ -573,7 +1431,21 @@
   "photo_key": "HJ0EYakeTZwjZb5n",
   "photo_url": "https://static.avicommons.org/canvas-HJ0EYakeTZwjZb5n-480.jpg",
   "photographer": "Frank Schulenburg",
-  "license_raw": "CC BY-SA 3.0"
+  "photo": {
+   "file": "canvas-HJ0EYakeTZwjZb5n",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-SA 3.0",
+   "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "source_url": "https://commons.wikimedia.org/wiki/File:Aythya_valisineria_at_Las_Gallinas_Wildlife_Ponds.jpg",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Caspian Tern",
@@ -582,7 +1454,21 @@
   "photo_key": "FfF9FARHUMepsfa2",
   "photo_url": "https://static.avicommons.org/caster1-FfF9FARHUMepsfa2-480.jpg",
   "photographer": "Frans Vandewalle",
-  "license_raw": "CC BY-NC 2.0"
+  "photo": {
+   "file": "caster1-FfF9FARHUMepsfa2",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 2.0",
+   "url": "https://creativecommons.org/licenses/by-nc/2.0/"
+  },
+  "source_url": "https://www.flickr.com/photos/snarfel/4413795613/",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Cassin's Auklet",
@@ -591,16 +1477,51 @@
   "photo_key": "428435331",
   "photo_url": "https://static.avicommons.org/casauk-428435331-480.jpg",
   "photographer": "RJ Baltierra",
-  "license_raw": "CC BY-NC 3.0"
+  "photo": {
+   "file": "casauk-428435331",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/240477232",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Cassin's Finch",
   "guide_url": "https://www.allaboutbirds.org/guide/Cassins_Finch",
   "ebird_code": "casfin",
-  "photo_key": "iir0hRA23S9jpJqd",
-  "photo_url": "https://static.avicommons.org/casfin-iir0hRA23S9jpJqd-480.jpg",
-  "photographer": "http://www.naturespicsonline.com/",
-  "license_raw": "CC BY-SA 3.0"
+  "photo_key": "387902722",
+  "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/387902722/large.jpeg",
+  "photographer": "Dave Drum",
+  "replacement": {
+   "observation": "219169522",
+   "crop": [
+    0.02,
+    0.13,
+    0.8
+   ]
+  },
+  "photo": {
+   "file": "casfin-387902722",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/219169522",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Cassin's Kingbird",
@@ -609,7 +1530,21 @@
   "photo_key": "339539633",
   "photo_url": "https://static.avicommons.org/caskin-339539633-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 3.0"
+  "photo": {
+   "file": "caskin-339539633",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193294133",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Cassin's Vireo",
@@ -618,7 +1553,20 @@
   "photo_key": "50546741",
   "photo_url": "https://static.avicommons.org/casvir-50546741-480.jpg",
   "photographer": "Bridget Spencer",
-  "license_raw": "CC BY-NC 2.0"
+  "photo": {
+   "file": "casvir-50546741",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/32237797",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Cedar Waxwing",
@@ -627,7 +1575,20 @@
   "photo_key": "339610702",
   "photo_url": "https://static.avicommons.org/cedwax-339610702-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 2.0"
+  "photo": {
+   "file": "cedwax-339610702",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193333157",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Chestnut-sided Warbler",
@@ -636,7 +1597,20 @@
   "photo_key": "309747567",
   "photo_url": "https://static.avicommons.org/chswar-309747567-480.jpg",
   "photographer": "jtajax",
-  "license_raw": "CC BY-NC 3.0"
+  "photo": {
+   "file": "chswar-309747567",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/178047079",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Chipping Sparrow",
@@ -645,7 +1619,20 @@
   "photo_key": "2883290",
   "photo_url": "https://static.avicommons.org/chispa-2883290-480.jpg",
   "photographer": "Greg Lasley",
-  "license_raw": "CC BY-NC 3.0"
+  "photo": {
+   "file": "chispa-2883290",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/2582353",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Cinnamon Teal",
@@ -654,7 +1641,20 @@
   "photo_key": "169257315",
   "photo_url": "https://static.avicommons.org/cintea-169257315-480.jpg",
   "photographer": "Mariano Fernández Kloster",
-  "license_raw": "CC BY-NC 2.0"
+  "photo": {
+   "file": "cintea-169257315",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/101355944",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Clark's Grebe",
@@ -663,7 +1663,20 @@
   "photo_key": "244752349",
   "photo_url": "https://static.avicommons.org/clagre-244752349-480.jpg",
   "photographer": "sbaxter",
-  "license_raw": "CC BY-NC 3.0"
+  "photo": {
+   "file": "clagre-244752349",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/142729065",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Clark's Nutcracker",
@@ -672,7 +1685,21 @@
   "photo_key": "316891190",
   "photo_url": "https://static.avicommons.org/clanut-316891190-480.jpg",
   "photographer": "David Chernack",
-  "license_raw": "cc-by-nc"
+  "photo": {
+   "file": "clanut-316891190",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/181832781",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Clay-colored Sparrow",
@@ -681,7 +1708,21 @@
   "photo_key": "128677751",
   "photo_url": "https://static.avicommons.org/clcspa-128677751-480.jpg",
   "photographer": "Sophia Sperduto",
-  "license_raw": "CC BY-NC 2.0"
+  "photo": {
+   "file": "clcspa-128677751",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/78614933",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Cliff Swallow",
@@ -690,7 +1731,20 @@
   "photo_key": "369174157",
   "photo_url": "https://static.avicommons.org/cliswa-369174157-480.jpg",
   "photographer": "Ad Konings",
-  "license_raw": "CC BY-NC 2.0"
+  "photo": {
+   "file": "cliswa-369174157",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/208641878",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Common Gallinule",
@@ -699,7 +1753,21 @@
   "photo_key": "30905992",
   "photo_url": "https://static.avicommons.org/comgal1-30905992-480.jpg",
   "photographer": "uzun",
-  "license_raw": "CC BY-NC 4.0"
+  "photo": {
+   "file": "comgal1-30905992",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/20021874",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Common Goldeneye",
@@ -708,7 +1776,20 @@
   "photo_key": "248120204",
   "photo_url": "https://static.avicommons.org/comgol-248120204-480.jpg",
   "photographer": "brian stahls",
-  "license_raw": "CC BY-NC 2.0"
+  "photo": {
+   "file": "comgol-248120204",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/144552952",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Common Loon",
@@ -717,7 +1798,21 @@
   "photo_key": "133220928",
   "photo_url": "https://static.avicommons.org/comloo-133220928-480.jpg",
   "photographer": "waiken",
-  "license_raw": "CC BY-NC 2.0"
+  "photo": {
+   "file": "comloo-133220928",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/81233768",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Common Merganser",
@@ -726,16 +1821,51 @@
   "photo_key": "369390008",
   "photo_url": "https://static.avicommons.org/commer-369390008-480.jpg",
   "photographer": "Chris Fisher",
-  "license_raw": "CC BY-NC 2.0"
+  "photo": {
+   "file": "commer-369390008",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/208761402",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Common Murre",
   "guide_url": "https://www.allaboutbirds.org/guide/Common_Murre",
   "ebird_code": "commur",
-  "photo_key": "296032150",
-  "photo_url": "https://static.avicommons.org/commur-296032150-480.jpg",
-  "photographer": "Thorsten Stegmann",
-  "license_raw": "CC BY-NC 2.5"
+  "photo_key": "778360277",
+  "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/778360277/large.jpg",
+  "photographer": "hania2004",
+  "replacement": {
+   "observation": "422067874",
+   "crop": [
+    0.155,
+    0.12,
+    0.75
+   ]
+  },
+  "photo": {
+   "file": "commur-778360277",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/422067874",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Common Poorwill",
@@ -744,7 +1874,20 @@
   "photo_key": "339539681",
   "photo_url": "https://static.avicommons.org/compoo-339539681-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 4.0"
+  "photo": {
+   "file": "compoo-339539681",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193294137",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Common Raven",
@@ -753,7 +1896,20 @@
   "photo_key": "339534100",
   "photo_url": "https://static.avicommons.org/comrav-339534100-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 4.0"
+  "photo": {
+   "file": "comrav-339534100",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193289552",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Common Yellowthroat",
@@ -762,7 +1918,21 @@
   "photo_key": "339455534",
   "photo_url": "https://static.avicommons.org/comyel-339455534-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 2.0"
+  "photo": {
+   "file": "comyel-339455534",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193251987",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Cooper's Hawk",
@@ -771,7 +1941,21 @@
   "photo_key": "432024135",
   "photo_url": "https://static.avicommons.org/coohaw-432024135-480.jpg",
   "photographer": "Derek Spencer",
-  "license_raw": "CC BY 3.0"
+  "photo": {
+   "file": "coohaw-432024135",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/242335361",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Costa's Hummingbird",
@@ -780,7 +1964,20 @@
   "photo_key": "30337574",
   "photo_url": "https://static.avicommons.org/coshum-30337574-480.jpg",
   "photographer": "Bill Levine",
-  "license_raw": "cc-by-nc"
+  "photo": {
+   "file": "coshum-30337574",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/19694784",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Dark-eyed Junco",
@@ -789,7 +1986,20 @@
   "photo_key": "339456305",
   "photo_url": "https://static.avicommons.org/daejun-339456305-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 3.0"
+  "photo": {
+   "file": "daejun-339456305",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193252068",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Dickcissel",
@@ -798,7 +2008,20 @@
   "photo_key": "339600330",
   "photo_url": "https://static.avicommons.org/dickci-339600330-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 3.0"
+  "photo": {
+   "file": "dickci-339600330",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193327147",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Double-crested Cormorant",
@@ -807,7 +2030,21 @@
   "photo_key": "182713821",
   "photo_url": "https://static.avicommons.org/doccor-182713821-480.jpg",
   "photographer": "José Antonio Linage Espinosa",
-  "license_raw": "CC BY-NC 3.0"
+  "photo": {
+   "file": "doccor-182713821",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/108513343",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Dunlin",
@@ -816,7 +2053,21 @@
   "photo_key": "279003291",
   "photo_url": "https://static.avicommons.org/dunlin-279003291-480.jpg",
   "photographer": "Ad Konings",
-  "license_raw": "CC BY-NC 4.0"
+  "photo": {
+   "file": "dunlin-279003291",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/161416302",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Dusky Flycatcher",
@@ -825,7 +2076,20 @@
   "photo_key": "45548794",
   "photo_url": "https://static.avicommons.org/dusfly-45548794-480.jpg",
   "photographer": "Terry Sohl",
-  "license_raw": "CC BY-NC 3.0"
+  "photo": {
+   "file": "dusfly-45548794",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/29193131",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Eared Grebe",
@@ -834,7 +2098,20 @@
   "photo_key": "241724727",
   "photo_url": "https://static.avicommons.org/eargre-241724727-480.jpg",
   "photographer": "Юрий Носков",
-  "license_raw": "CC0 2.5"
+  "photo": {
+   "file": "eargre-241724727",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/141141661",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Elegant Tern",
@@ -843,7 +2120,21 @@
   "photo_key": "tWHEasg1gYPkvSTC",
   "photo_url": "https://static.avicommons.org/eleter1-tWHEasg1gYPkvSTC-480.jpg",
   "photographer": "Mick Thompson",
-  "license_raw": "CC BY-NC 2.0"
+  "photo": {
+   "file": "eleter1-tWHEasg1gYPkvSTC",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 2.0",
+   "url": "https://creativecommons.org/licenses/by-nc/2.0/"
+  },
+  "source_url": "https://www.flickr.com/photos/mickthompson/36979794065/",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Eurasian Wigeon",
@@ -852,7 +2143,21 @@
   "photo_key": "14976030",
   "photo_url": "https://static.avicommons.org/eurwig-14976030-480.jpg",
   "photographer": "M. Goff",
-  "license_raw": "CC BY-NC-SA 2.0"
+  "photo": {
+   "file": "eurwig-14976030",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/10719238",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Ferruginous Hawk",
@@ -861,7 +2166,21 @@
   "photo_key": "349756544",
   "photo_url": "https://static.avicommons.org/ferhaw-349756544-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 4.0"
+  "photo": {
+   "file": "ferhaw-349756544",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/198438324",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Flammulated Owl",
@@ -870,7 +2189,21 @@
   "photo_key": "439702393",
   "photo_url": "https://static.avicommons.org/flaowl-439702393-480.jpg",
   "photographer": "mickeydylan",
-  "license_raw": "cc-by-nc"
+  "photo": {
+   "file": "flaowl-439702393",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/246317107",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Forster's Tern",
@@ -879,7 +2212,20 @@
   "photo_key": "208085206",
   "photo_url": "https://static.avicommons.org/forter-208085206-480.jpg",
   "photographer": "Ad Konings",
-  "license_raw": "CC BY-NC 2.0"
+  "photo": {
+   "file": "forter-208085206",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/122871678",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Fox Sparrow",
@@ -888,7 +2234,20 @@
   "photo_key": "339449075",
   "photo_url": "https://static.avicommons.org/foxspa-339449075-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 3.0"
+  "photo": {
+   "file": "foxspa-339449075",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193246184",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Gadwall",
@@ -897,7 +2256,20 @@
   "photo_key": "175540266",
   "photo_url": "https://static.avicommons.org/gadwal-175540266-480.jpg",
   "photographer": "Craig Chaddock",
-  "license_raw": "CC BY-NC 2.5"
+  "photo": {
+   "file": "gadwal-175540266",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/104724295",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Gambel's Quail",
@@ -906,7 +2278,20 @@
   "photo_key": "106752779",
   "photo_url": "https://static.avicommons.org/gamqua-106752779-480.jpg",
   "photographer": "Gordon Karre",
-  "license_raw": "CC BY-NC 3.0"
+  "photo": {
+   "file": "gamqua-106752779",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/66248457",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Golden-crowned Sparrow",
@@ -915,7 +2300,21 @@
   "photo_key": "417066179",
   "photo_url": "https://static.avicommons.org/gocspa-417066179-480.jpg",
   "photographer": "colocritters",
-  "license_raw": "CC BY-NC 2.0"
+  "photo": {
+   "file": "gocspa-417066179",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/234601808",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Gray Flycatcher",
@@ -924,7 +2323,20 @@
   "photo_key": "339540802",
   "photo_url": "https://static.avicommons.org/gryfly-339540802-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 3.0"
+  "photo": {
+   "file": "gryfly-339540802",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193294234",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Great Blue Heron",
@@ -933,7 +2345,21 @@
   "photo_key": "339448367",
   "photo_url": "https://static.avicommons.org/grbher3-339448367-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 2.0"
+  "photo": {
+   "file": "grbher3-339448367",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193246127",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Great Egret",
@@ -942,7 +2368,20 @@
   "photo_key": "339455578",
   "photo_url": "https://static.avicommons.org/greegr-339455578-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 4.0"
+  "photo": {
+   "file": "greegr-339455578",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193251990",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Great Horned Owl",
@@ -951,7 +2390,20 @@
   "photo_key": "339581682",
   "photo_url": "https://static.avicommons.org/grhowl-339581682-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 3.0"
+  "photo": {
+   "file": "grhowl-339581682",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193317038",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Greater Roadrunner",
@@ -960,7 +2412,20 @@
   "photo_key": "339581360",
   "photo_url": "https://static.avicommons.org/greroa-339581360-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 3.0"
+  "photo": {
+   "file": "greroa-339581360",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193316837",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Greater Sage-Grouse",
@@ -969,7 +2434,20 @@
   "photo_key": "296901858",
   "photo_url": "https://static.avicommons.org/saggro-296901858-480.jpg",
   "photographer": "birder93",
-  "license_raw": "cc-by-nc"
+  "photo": {
+   "file": "saggro-296901858",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/171121281",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Greater Scaup",
@@ -978,7 +2456,20 @@
   "photo_key": "402676180",
   "photo_url": "https://static.avicommons.org/gresca-402676180-480.jpg",
   "photographer": "jackbelleghem",
-  "license_raw": "CC BY-NC 4.0"
+  "photo": {
+   "file": "gresca-402676180",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/227012663",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Greater White-fronted Goose",
@@ -987,7 +2478,20 @@
   "photo_key": "365529785",
   "photo_url": "https://static.avicommons.org/gwfgoo-365529785-480.jpg",
   "photographer": "Claude Lyneis",
-  "license_raw": "cc0"
+  "photo": {
+   "file": "gwfgoo-365529785",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/206696890",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Greater Yellowlegs",
@@ -996,7 +2500,20 @@
   "photo_key": "173544347",
   "photo_url": "https://static.avicommons.org/greyel-173544347-480.jpg",
   "photographer": "Michael E Drummond",
-  "license_raw": "CC BY-NC 2.0"
+  "photo": {
+   "file": "greyel-173544347",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/103659960",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Green-tailed Towhee",
@@ -1005,7 +2522,20 @@
   "photo_key": "246727236",
   "photo_url": "https://static.avicommons.org/gnttow-246727236-480.jpg",
   "photographer": "Ad Konings",
-  "license_raw": "CC BY-NC 3.0"
+  "photo": {
+   "file": "gnttow-246727236",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/143823454",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Green-winged Teal",
@@ -1014,7 +2544,20 @@
   "photo_key": "339618866",
   "photo_url": "https://static.avicommons.org/gnwtea-339618866-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 2.0"
+  "photo": {
+   "file": "gnwtea-339618866",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193337299",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Gull-billed Tern",
@@ -1023,7 +2566,21 @@
   "photo_key": "35706313",
   "photo_url": "https://static.avicommons.org/gubter2-35706313-480.jpg",
   "photographer": "Greg Lasley",
-  "license_raw": "cc-by-nc"
+  "photo": {
+   "file": "gubter2-35706313",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/23033453",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Hairy Woodpecker",
@@ -1032,7 +2589,20 @@
   "photo_key": "383612779",
   "photo_url": "https://static.avicommons.org/haiwoo-383612779-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 3.0"
+  "photo": {
+   "file": "haiwoo-383612779",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/216884678",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Hammond's Flycatcher",
@@ -1041,7 +2611,21 @@
   "photo_key": "339594987",
   "photo_url": "https://static.avicommons.org/hamfly-339594987-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 2.0"
+  "photo": {
+   "file": "hamfly-339594987",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193324072",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Heermann's Gull",
@@ -1050,7 +2634,21 @@
   "photo_key": "s0b5JAIicGp5UE1w",
   "photo_url": "https://static.avicommons.org/heegul-s0b5JAIicGp5UE1w-480.jpg",
   "photographer": "Basar",
-  "license_raw": "CC BY-SA 3.0"
+  "photo": {
+   "file": "heegul-s0b5JAIicGp5UE1w",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-SA 3.0",
+   "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "source_url": "https://commons.wikimedia.org/wiki/File:Larus_heermanni13.JPG",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Hermit Thrush",
@@ -1059,7 +2657,21 @@
   "photo_key": "339618371",
   "photo_url": "https://static.avicommons.org/herthr-339618371-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 2.0"
+  "photo": {
+   "file": "herthr-339618371",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193336942",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Hermit Warbler",
@@ -1067,8 +2679,21 @@
   "ebird_code": "herwar",
   "photo_key": "X2oRPrkxxcQFm3fy",
   "photo_url": "https://static.avicommons.org/herwar-X2oRPrkxxcQFm3fy-480.jpg",
-  "photographer": "https://www.flickr.com/photos/37699157@N00",
-  "license_raw": "CC BY 2.0"
+  "photographer": "frodejacobsen on Flickr",
+  "photo": {
+   "file": "herwar-X2oRPrkxxcQFm3fy",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "source_url": "https://commons.wikimedia.org/wiki/File:Hermit_Warbler_(Dendroica_occidentalis).jpg",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Hooded Merganser",
@@ -1077,7 +2702,20 @@
   "photo_key": "107024656",
   "photo_url": "https://static.avicommons.org/hoomer-107024656-480.jpg",
   "photographer": "Jon McIntyre",
-  "license_raw": "CC BY-NC 3.0"
+  "photo": {
+   "file": "hoomer-107024656",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/66395530",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Hooded Oriole",
@@ -1086,7 +2724,20 @@
   "photo_key": "396982573",
   "photo_url": "https://static.avicommons.org/hooori-396982573-480.jpg",
   "photographer": "Michael",
-  "license_raw": "CC BY-NC 3.0"
+  "photo": {
+   "file": "hooori-396982573",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/224016375",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Horned Grebe",
@@ -1095,7 +2746,21 @@
   "photo_key": "199229290",
   "photo_url": "https://static.avicommons.org/horgre-199229290-480.jpg",
   "photographer": "brian stahls",
-  "license_raw": "CC BY-NC 3.0"
+  "photo": {
+   "file": "horgre-199229290",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/117944158",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Hudsonian Whimbrel",
@@ -1104,7 +2769,21 @@
   "photo_key": "339600754",
   "photo_url": "https://static.avicommons.org/whimbr3-339600754-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "cc0"
+  "photo": {
+   "file": "whimbr3-339600754",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193327383",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Indigo Bunting",
@@ -1113,7 +2792,21 @@
   "photo_key": "339455404",
   "photo_url": "https://static.avicommons.org/indbun-339455404-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "cc0"
+  "photo": {
+   "file": "indbun-339455404",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193251972",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Killdeer",
@@ -1122,7 +2815,21 @@
   "photo_key": "280146909",
   "photo_url": "https://static.avicommons.org/killde-280146909-480.jpg",
   "photographer": "Andy Wilson",
-  "license_raw": "CC0 3.0"
+  "photo": {
+   "file": "killde-280146909",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/162043743",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Ladder-backed Woodpecker",
@@ -1131,7 +2838,21 @@
   "photo_key": "339610434",
   "photo_url": "https://static.avicommons.org/labwoo-339610434-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 3.0"
+  "photo": {
+   "file": "labwoo-339610434",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193333039",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Lark Sparrow",
@@ -1140,7 +2861,21 @@
   "photo_key": "94637053",
   "photo_url": "https://static.avicommons.org/larspa-94637053-480.jpg",
   "photographer": "guyincognito",
-  "license_raw": "CC BY-NC 3.0"
+  "photo": {
+   "file": "larspa-94637053",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/59236878",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Lawrence's Goldfinch",
@@ -1149,7 +2884,20 @@
   "photo_key": "339539173",
   "photo_url": "https://static.avicommons.org/lawgol-339539173-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "cc0"
+  "photo": {
+   "file": "lawgol-339539173",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193294076",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Lazuli Bunting",
@@ -1158,7 +2906,21 @@
   "photo_key": "208893185",
   "photo_url": "https://static.avicommons.org/lazbun-208893185-480.jpg",
   "photographer": "Frank Lin",
-  "license_raw": "cc-by-nc"
+  "photo": {
+   "file": "lazbun-208893185",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/123317036",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Least Sandpiper",
@@ -1167,7 +2929,21 @@
   "photo_key": "446142152",
   "photo_url": "https://static.avicommons.org/leasan-446142152-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "cc0"
+  "photo": {
+   "file": "leasan-446142152",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/249563993",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Least Tern",
@@ -1176,7 +2952,21 @@
   "photo_key": "287230752",
   "photo_url": "https://static.avicommons.org/leater1-287230752-480.jpg",
   "photographer": "Steve Lambert",
-  "license_raw": "CC BY-NC 3.0"
+  "photo": {
+   "file": "leater1-287230752",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/165900327",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Lesser Scaup",
@@ -1185,7 +2975,21 @@
   "photo_key": "264365398",
   "photo_url": "https://static.avicommons.org/lessca-264365398-480.jpg",
   "photographer": "brian stahls",
-  "license_raw": "CC BY-NC 3.0"
+  "photo": {
+   "file": "lessca-264365398",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/153091382",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Lesser Yellowlegs",
@@ -1194,7 +2998,21 @@
   "photo_key": "260886663",
   "photo_url": "https://static.avicommons.org/lesyel-260886663-480.jpg",
   "photographer": "Jonathan Irons",
-  "license_raw": "CC BY-NC 3.0"
+  "photo": {
+   "file": "lesyel-260886663",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/151223366",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Lincoln's Sparrow",
@@ -1203,7 +3021,21 @@
   "photo_key": "339455606",
   "photo_url": "https://static.avicommons.org/linspa-339455606-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 2.0"
+  "photo": {
+   "file": "linspa-339455606",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193251994",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Little Blue Heron",
@@ -1212,7 +3044,20 @@
   "photo_key": "339534231",
   "photo_url": "https://static.avicommons.org/libher-339534231-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 2.0"
+  "photo": {
+   "file": "libher-339534231",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193289581",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Loggerhead Shrike",
@@ -1221,7 +3066,21 @@
   "photo_key": "371045755",
   "photo_url": "https://static.avicommons.org/logshr-371045755-480.jpg",
   "photographer": "Ad Konings",
-  "license_raw": "CC BY-NC 2.0"
+  "photo": {
+   "file": "logshr-371045755",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/209707647",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Long-billed Curlew",
@@ -1230,7 +3089,21 @@
   "photo_key": "339534140",
   "photo_url": "https://static.avicommons.org/lobcur-339534140-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 4.0"
+  "photo": {
+   "file": "lobcur-339534140",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193289561",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Long-billed Dowitcher",
@@ -1239,7 +3112,20 @@
   "photo_key": "73040184",
   "photo_url": "https://static.avicommons.org/lobdow-73040184-480.jpg",
   "photographer": "Blair Dudeck",
-  "license_raw": "CC BY 2.0"
+  "photo": {
+   "file": "lobdow-73040184",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/46051187",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Long-tailed Duck",
@@ -1248,7 +3134,21 @@
   "photo_key": "H2sOgyHDD4tQ47p0",
   "photo_url": "https://static.avicommons.org/lotduc-H2sOgyHDD4tQ47p0-480.jpg",
   "photographer": "Wolfgang Wander",
-  "license_raw": "CC BY-SA 3.0"
+  "photo": {
+   "file": "lotduc-H2sOgyHDD4tQ47p0",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-SA 3.0",
+   "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "source_url": "https://commons.wikimedia.org/wiki/File:Long-tailed-duck.jpg",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "MacGillivray's Warbler",
@@ -1257,7 +3157,21 @@
   "photo_key": "1UCiehEVvEUWrmZ3",
   "photo_url": "https://static.avicommons.org/macwar-1UCiehEVvEUWrmZ3-480.jpg",
   "photographer": "Dona Hilkey",
-  "license_raw": "cc0"
+  "photo": {
+   "file": "macwar-1UCiehEVvEUWrmZ3",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.flickr.com/photos/64391781@N00/3694415849/",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Magnolia Warbler",
@@ -1266,7 +3180,21 @@
   "photo_key": "76620557",
   "photo_url": "https://static.avicommons.org/magwar-76620557-480.jpg",
   "photographer": "David Lang",
-  "license_raw": "CC BY-NC 3.0"
+  "photo": {
+   "file": "magwar-76620557",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/48294111",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Mallard",
@@ -1275,7 +3203,20 @@
   "photo_key": "442898452",
   "photo_url": "https://static.avicommons.org/mallar3-442898452-480.jpg",
   "photographer": "David H. Gleit",
-  "license_raw": "CC BY-NC 2.5"
+  "photo": {
+   "file": "mallar3-442898452",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/247928142",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Marbled Godwit",
@@ -1284,7 +3225,21 @@
   "photo_key": "362386465",
   "photo_url": "https://static.avicommons.org/margod-362386465-480.jpg",
   "photographer": "fkf2h",
-  "license_raw": "CC BY-NC 2.5"
+  "photo": {
+   "file": "margod-362386465",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/204985908",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Merlin",
@@ -1293,7 +3248,20 @@
   "photo_key": "336198952",
   "photo_url": "https://static.avicommons.org/merlin-336198952-480.jpg",
   "photographer": "Max Roberts",
-  "license_raw": "CC BY-NC 2.0"
+  "photo": {
+   "file": "merlin-336198952",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/191621855",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Mountain Chickadee",
@@ -1302,7 +3270,20 @@
   "photo_key": "264443940",
   "photo_url": "https://static.avicommons.org/mouchi-264443940-480.jpg",
   "photographer": "Kristi DuBois",
-  "license_raw": "CC BY-NC 3.0"
+  "photo": {
+   "file": "mouchi-264443940",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/153132142",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Mountain Plover",
@@ -1311,7 +3292,20 @@
   "photo_key": "pdI0EHlsKClkyiEE",
   "photo_url": "https://static.avicommons.org/mouplo-pdI0EHlsKClkyiEE-480.jpg",
   "photographer": "Bill Bouton",
-  "license_raw": "CC BY-SA 2.0"
+  "photo": {
+   "file": "mouplo-pdI0EHlsKClkyiEE",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-SA 2.0",
+   "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  "source_url": "https://commons.wikimedia.org/wiki/File:Mountain_Plover,_Charadrius_montanus.jpg",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Mountain Quail",
@@ -1320,7 +3314,20 @@
   "photo_key": "32762909",
   "photo_url": "https://static.avicommons.org/mouqua-32762909-480.jpg",
   "photographer": "Kyle Nessen",
-  "license_raw": "CC0 2.0"
+  "photo": {
+   "file": "mouqua-32762909",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/21195661",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Nashville Warbler",
@@ -1329,7 +3336,21 @@
   "photo_key": "37403566",
   "photo_url": "https://static.avicommons.org/naswar-37403566-480.jpg",
   "photographer": "susanaveloz",
-  "license_raw": "cc-by-nc"
+  "photo": {
+   "file": "naswar-37403566",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/24187211",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Northern Flicker",
@@ -1338,7 +3359,21 @@
   "photo_key": "339621615",
   "photo_url": "https://static.avicommons.org/norfli-339621615-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "cc0"
+  "photo": {
+   "file": "norfli-339621615",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193338690",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Northern Harrier",
@@ -1347,7 +3382,21 @@
   "photo_key": "416811797",
   "photo_url": "https://static.avicommons.org/norhar2-416811797-480.jpg",
   "photographer": "Stanley Wood",
-  "license_raw": "CC BY-NC 2.0"
+  "photo": {
+   "file": "norhar2-416811797",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/234457800",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Northern Parula",
@@ -1356,7 +3405,21 @@
   "photo_key": "113407360",
   "photo_url": "https://static.avicommons.org/norpar-113407360-480.jpg",
   "photographer": "Frode Jacobsen",
-  "license_raw": "cc-by-nc"
+  "photo": {
+   "file": "norpar-113407360",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/69833923",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Northern Pintail",
@@ -1365,7 +3428,20 @@
   "photo_key": "43984369",
   "photo_url": "https://static.avicommons.org/norpin-43984369-480.jpg",
   "photographer": "Luigi Andena",
-  "license_raw": "CC BY-NC 3.0"
+  "photo": {
+   "file": "norpin-43984369",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/28224914",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Northern Pygmy-Owl",
@@ -1374,7 +3450,21 @@
   "photo_key": "363312301",
   "photo_url": "https://static.avicommons.org/nopowl-363312301-480.jpg",
   "photographer": "Liam Hutcheson",
-  "license_raw": "CC BY-NC 2.0"
+  "photo": {
+   "file": "nopowl-363312301",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/205468904",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Northern Rough-winged Swallow",
@@ -1383,7 +3473,21 @@
   "photo_key": "339603231",
   "photo_url": "https://static.avicommons.org/nrwswa-339603231-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 3.0"
+  "photo": {
+   "file": "nrwswa-339603231",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193328955",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Northern Saw-whet Owl",
@@ -1392,7 +3496,21 @@
   "photo_key": "52379975",
   "photo_url": "https://static.avicommons.org/nswowl-52379975-480.jpg",
   "photographer": "guyincognito",
-  "license_raw": "CC BY-NC 2.0"
+  "photo": {
+   "file": "nswowl-52379975",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/33352658",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Northern Shoveler",
@@ -1401,7 +3519,21 @@
   "photo_key": "391449647",
   "photo_url": "https://static.avicommons.org/norsho-391449647-480.jpg",
   "photographer": "Ben Ackerley",
-  "license_raw": "cc-by-nc"
+  "photo": {
+   "file": "norsho-391449647",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/221059937",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Northern Waterthrush",
@@ -1410,7 +3542,21 @@
   "photo_key": "447390743",
   "photo_url": "https://static.avicommons.org/norwat-447390743-480.jpg",
   "photographer": "Pedro Genaro Rodriguez",
-  "license_raw": "CC BY-NC 2.0"
+  "photo": {
+   "file": "norwat-447390743",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/250188242",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Northern Yellow Warbler",
@@ -1419,7 +3565,21 @@
   "photo_key": "481360240",
   "photo_url": "https://static.avicommons.org/yelwar1-481360240-480.jpg",
   "photographer": "Ian Campbell",
-  "license_raw": "cc-by-nc"
+  "photo": {
+   "file": "yelwar1-481360240",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/267830973",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Nuttall's Woodpecker",
@@ -1428,7 +3588,20 @@
   "photo_key": "254151073",
   "photo_url": "https://static.avicommons.org/nutwoo-254151073-480.jpg",
   "photographer": "guyincognito",
-  "license_raw": "CC BY-NC 2.0"
+  "photo": {
+   "file": "nutwoo-254151073",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/147673459",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Oak Titmouse",
@@ -1437,7 +3610,20 @@
   "photo_key": "339448571",
   "photo_url": "https://static.avicommons.org/oaktit-339448571-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 2.0"
+  "photo": {
+   "file": "oaktit-339448571",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193246147",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Olive-sided Flycatcher",
@@ -1446,7 +3632,20 @@
   "photo_key": "433088027",
   "photo_url": "https://static.avicommons.org/olsfly-433088027-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 2.0"
+  "photo": {
+   "file": "olsfly-433088027",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/242913309",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Orange-crowned Warbler",
@@ -1455,7 +3654,21 @@
   "photo_key": "339595486",
   "photo_url": "https://static.avicommons.org/orcwar-339595486-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "cc0"
+  "photo": {
+   "file": "orcwar-339595486",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193324378",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Orchard Oriole",
@@ -1464,7 +3677,21 @@
   "photo_key": "YIKDtIXTLY6GbYKY",
   "photo_url": "https://static.avicommons.org/orcori-YIKDtIXTLY6GbYKY-480.jpg",
   "photographer": "Dan Pancamo",
-  "license_raw": "CC BY-SA 2.0"
+  "photo": {
+   "file": "orcori-YIKDtIXTLY6GbYKY",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-SA 2.0",
+   "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  "source_url": "https://www.flickr.com/photos/pancamo/5611323737/",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Osprey",
@@ -1473,7 +3700,21 @@
   "photo_key": "339534655",
   "photo_url": "https://static.avicommons.org/osprey-339534655-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 3.0"
+  "photo": {
+   "file": "osprey-339534655",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193289649",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Ovenbird",
@@ -1482,7 +3723,20 @@
   "photo_key": "370494089",
   "photo_url": "https://static.avicommons.org/ovenbi1-370494089-480.jpg",
   "photographer": "terence zahner",
-  "license_raw": "CC BY-NC 3.0"
+  "photo": {
+   "file": "ovenbi1-370494089",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/209357252",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Pacific Golden-Plover",
@@ -1491,7 +3745,20 @@
   "photo_key": "351705609",
   "photo_url": "https://static.avicommons.org/pagplo-351705609-480.jpg",
   "photographer": "Yinan Li",
-  "license_raw": "CC BY-NC 2.0"
+  "photo": {
+   "file": "pagplo-351705609",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/199433288",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Pacific Loon",
@@ -1500,7 +3767,21 @@
   "photo_key": "351531968",
   "photo_url": "https://static.avicommons.org/pacloo-351531968-480.jpg",
   "photographer": "Yinan Li",
-  "license_raw": "cc-by-nc"
+  "photo": {
+   "file": "pacloo-351531968",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/199341151",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Palm Warbler",
@@ -1509,7 +3790,20 @@
   "photo_key": "339621036",
   "photo_url": "https://static.avicommons.org/palwar-339621036-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 3.0"
+  "photo": {
+   "file": "palwar-339621036",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193338271",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Pectoral Sandpiper",
@@ -1518,7 +3812,20 @@
   "photo_key": "229203014",
   "photo_url": "https://static.avicommons.org/pecsan-229203014-480.jpg",
   "photographer": "brian stahls",
-  "license_raw": "CC BY-NC 2.5"
+  "photo": {
+   "file": "pecsan-229203014",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/134466799",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Peregrine Falcon",
@@ -1527,7 +3834,21 @@
   "photo_key": "339583213",
   "photo_url": "https://static.avicommons.org/perfal-339583213-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 3.0"
+  "photo": {
+   "file": "perfal-339583213",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193317921",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Phainopepla",
@@ -1536,7 +3857,20 @@
   "photo_key": "339534343",
   "photo_url": "https://static.avicommons.org/phaino-339534343-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 2.0"
+  "photo": {
+   "file": "phaino-339534343",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193289599",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Philadelphia Vireo",
@@ -1545,7 +3879,20 @@
   "photo_key": "339618663",
   "photo_url": "https://static.avicommons.org/phivir-339618663-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 2.0"
+  "photo": {
+   "file": "phivir-339618663",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193337204",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Pied-billed Grebe",
@@ -1554,7 +3901,21 @@
   "photo_key": "339534364",
   "photo_url": "https://static.avicommons.org/pibgre-339534364-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 3.0"
+  "photo": {
+   "file": "pibgre-339534364",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193289603",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Pine Siskin",
@@ -1563,7 +3924,21 @@
   "photo_key": "107214108",
   "photo_url": "https://static.avicommons.org/pinsis-107214108-480.jpg",
   "photographer": "Ad Konings",
-  "license_raw": "CC BY-NC 3.0"
+  "photo": {
+   "file": "pinsis-107214108",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/66498958",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Pinyon Jay",
@@ -1572,7 +3947,21 @@
   "photo_key": "424596288",
   "photo_url": "https://static.avicommons.org/pinjay-424596288-480.jpg",
   "photographer": "JD Flores",
-  "license_raw": "cc0"
+  "photo": {
+   "file": "pinjay-424596288",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/238489659",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Pomarine Jaeger",
@@ -1581,7 +3970,20 @@
   "photo_key": "2950828",
   "photo_url": "https://static.avicommons.org/pomjae-2950828-480.jpg",
   "photographer": "Nigel Voaden",
-  "license_raw": "CC BY 2.5"
+  "photo": {
+   "file": "pomjae-2950828",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/2632755",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Prairie Falcon",
@@ -1590,7 +3992,21 @@
   "photo_key": "283471532",
   "photo_url": "https://static.avicommons.org/prafal-283471532-480.jpg",
   "photographer": "James Bailey",
-  "license_raw": "cc-by-nc"
+  "photo": {
+   "file": "prafal-283471532",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/163892409",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Prairie Warbler",
@@ -1599,7 +4015,21 @@
   "photo_key": "339593137",
   "photo_url": "https://static.avicommons.org/prawar-339593137-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 4.0"
+  "photo": {
+   "file": "prawar-339593137",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193323154",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Prairie Willet",
@@ -1608,7 +4038,20 @@
   "photo_key": "348917357",
   "photo_url": "https://static.avicommons.org/willet3-348917357-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "cc0"
+  "photo": {
+   "file": "willet3-348917357",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/198020074",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Purple Finch",
@@ -1617,7 +4060,21 @@
   "photo_key": "cpoHBMM5kkCeDxYv",
   "photo_url": "https://static.avicommons.org/purfin-cpoHBMM5kkCeDxYv-480.jpg",
   "photographer": "Cephas",
-  "license_raw": "CC BY-SA 3.0"
+  "photo": {
+   "file": "purfin-cpoHBMM5kkCeDxYv",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-SA 3.0",
+   "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "source_url": "https://commons.wikimedia.org/wiki/File:Carpodacus_purpureus_CT3.jpg",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Pygmy Nuthatch",
@@ -1626,7 +4083,20 @@
   "photo_key": "247427502",
   "photo_url": "https://static.avicommons.org/pygnut-247427502-480.jpg",
   "photographer": "Donna Pomeroy",
-  "license_raw": "CC BY-NC 2.0"
+  "photo": {
+   "file": "pygnut-247427502",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/144190367",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Red Crossbill",
@@ -1635,7 +4105,21 @@
   "photo_key": "92108347",
   "photo_url": "https://static.avicommons.org/redcro-92108347-480.jpg",
   "photographer": "Christoph Moning",
-  "license_raw": "CC BY 3.0"
+  "photo": {
+   "file": "redcro-92108347",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/57728230",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Red Phalarope",
@@ -1644,7 +4128,21 @@
   "photo_key": "351680787",
   "photo_url": "https://static.avicommons.org/redpha1-351680787-480.jpg",
   "photographer": "Liam Hutcheson",
-  "license_raw": "CC BY-NC 2.0"
+  "photo": {
+   "file": "redpha1-351680787",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/199423665",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Red-breasted Merganser",
@@ -1653,7 +4151,21 @@
   "photo_key": "152321064",
   "photo_url": "https://static.avicommons.org/rebmer-152321064-480.jpg",
   "photographer": "Eric Benson",
-  "license_raw": "CC BY-NC 2.0"
+  "photo": {
+   "file": "rebmer-152321064",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/92034652",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Red-breasted Nuthatch",
@@ -1662,7 +4174,21 @@
   "photo_key": "339443031",
   "photo_url": "https://static.avicommons.org/rebnut-339443031-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 3.0"
+  "photo": {
+   "file": "rebnut-339443031",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193245220",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Red-breasted Sapsucker",
@@ -1671,7 +4197,21 @@
   "photo_key": "447955315",
   "photo_url": "https://static.avicommons.org/rebsap-447955315-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 2.0"
+  "photo": {
+   "file": "rebsap-447955315",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193252128",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Red-eyed Vireo",
@@ -1680,7 +4220,20 @@
   "photo_key": "xLqgVwf2ICMYfUIF",
   "photo_url": "https://static.avicommons.org/reevir1-xLqgVwf2ICMYfUIF-480.jpg",
   "photographer": "Rhododendrites",
-  "license_raw": "CC BY-SA 4.0"
+  "photo": {
+   "file": "reevir1-xLqgVwf2ICMYfUIF",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "source_url": "https://commons.wikimedia.org/wiki/File:Red-eyed_vireo_with_food_in_Prospect_Park_(72717).jpg",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Red-necked Phalarope",
@@ -1689,7 +4242,21 @@
   "photo_key": "95285409",
   "photo_url": "https://static.avicommons.org/renpha-95285409-480.jpg",
   "photographer": "Laura Keene",
-  "license_raw": "CC BY-NC 2.5"
+  "photo": {
+   "file": "renpha-95285409",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/59627381",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Red-shouldered Hawk",
@@ -1698,7 +4265,21 @@
   "photo_key": "445856770",
   "photo_url": "https://static.avicommons.org/reshaw-445856770-480.jpg",
   "photographer": "Tom Murray",
-  "license_raw": "CC BY-NC 2.0"
+  "photo": {
+   "file": "reshaw-445856770",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/249420200",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Red-tailed Hawk",
@@ -1707,7 +4288,20 @@
   "photo_key": "446614530",
   "photo_url": "https://static.avicommons.org/rethaw-446614530-480.jpg",
   "photographer": "Bruce Taterka",
-  "license_raw": "CC BY-NC 2.0"
+  "photo": {
+   "file": "rethaw-446614530",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/249799385",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Red-throated Loon",
@@ -1716,7 +4310,20 @@
   "photo_key": "zGzd7ayjYVCHTXLI",
   "photo_url": "https://static.avicommons.org/retloo-zGzd7ayjYVCHTXLI-480.jpg",
   "photographer": "David Karnå",
-  "license_raw": "CC BY 3.0"
+  "photo": {
+   "file": "retloo-zGzd7ayjYVCHTXLI",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY 3.0",
+   "url": "https://creativecommons.org/licenses/by/3.0/"
+  },
+  "source_url": "https://commons.wikimedia.org/wiki/File:Gavia_Stellata_%C3%96lfus%C3%A1_20090606.jpg",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Red-throated Pipit",
@@ -1725,7 +4332,21 @@
   "photo_key": "452516691",
   "photo_url": "https://static.avicommons.org/retpip-452516691-480.jpg",
   "photographer": "Евгений Гурьевских",
-  "license_raw": "CC BY-NC 2.5"
+  "photo": {
+   "file": "retpip-452516691",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/252764733",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Reddish Egret",
@@ -1734,7 +4355,20 @@
   "photo_key": "343360384",
   "photo_url": "https://static.avicommons.org/redegr-343360384-480.jpg",
   "photographer": "Elias",
-  "license_raw": "CC BY-NC 3.0"
+  "photo": {
+   "file": "redegr-343360384",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/195211842",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Redhead",
@@ -1743,7 +4377,21 @@
   "photo_key": "180996917",
   "photo_url": "https://static.avicommons.org/redhea-180996917-480.jpg",
   "photographer": "brian stahls",
-  "license_raw": "CC BY-NC 3.0"
+  "photo": {
+   "file": "redhea-180996917",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/107597159",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Rhinoceros Auklet",
@@ -1752,7 +4400,21 @@
   "photo_key": "349106863",
   "photo_url": "https://static.avicommons.org/rhiauk-349106863-480.jpg",
   "photographer": "Viperidaeeee",
-  "license_raw": "cc-by-nc"
+  "photo": {
+   "file": "rhiauk-349106863",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/198113724",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Ridgway's Rail",
@@ -1761,7 +4423,21 @@
   "photo_key": "356168593",
   "photo_url": "https://static.avicommons.org/ridrai1-356168593-480.jpg",
   "photographer": "bunnysharky",
-  "license_raw": "CC BY-NC 2.0"
+  "photo": {
+   "file": "ridrai1-356168593",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/201739817",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Ring-billed Gull",
@@ -1770,7 +4446,20 @@
   "photo_key": "394305334",
   "photo_url": "https://static.avicommons.org/ribgul-394305334-480.jpg",
   "photographer": "natalia1704",
-  "license_raw": "CC BY-NC 3.0"
+  "photo": {
+   "file": "ribgul-394305334",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/222585042",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Ring-necked Duck",
@@ -1779,7 +4468,20 @@
   "photo_key": "431257693",
   "photo_url": "https://static.avicommons.org/rinduc-431257693-480.jpg",
   "photographer": "JeffreyGammon",
-  "license_raw": "CC BY-NC 3.0"
+  "photo": {
+   "file": "rinduc-431257693",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/241944853",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Rose-breasted Grosbeak",
@@ -1788,7 +4490,21 @@
   "photo_key": "339609024",
   "photo_url": "https://static.avicommons.org/robgro-339609024-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 3.0"
+  "photo": {
+   "file": "robgro-339609024",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193332263",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Ross's Goose",
@@ -1797,7 +4513,20 @@
   "photo_key": "339604557",
   "photo_url": "https://static.avicommons.org/rosgoo-339604557-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "cc0"
+  "photo": {
+   "file": "rosgoo-339604557",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193329754",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Royal Tern",
@@ -1806,7 +4535,20 @@
   "photo_key": "r9TSyig8W2V4a7nE",
   "photo_url": "https://static.avicommons.org/royter1-r9TSyig8W2V4a7nE-480.jpg",
   "photographer": "Charles Gates",
-  "license_raw": "CC BY 2.0"
+  "photo": {
+   "file": "royter1-r9TSyig8W2V4a7nE",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "source_url": "https://www.flickr.com/photos/124095129@N06/53007363309/",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Ruby-crowned Kinglet",
@@ -1815,7 +4557,21 @@
   "photo_key": "448749998",
   "photo_url": "https://static.avicommons.org/ruckin-448749998-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "cc0"
+  "photo": {
+   "file": "ruckin-448749998",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/250862877",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Ruddy Duck",
@@ -1824,7 +4580,20 @@
   "photo_key": "384435480",
   "photo_url": "https://static.avicommons.org/rudduc-384435480-480.jpg",
   "photographer": "Xiang Gao (zasdfgbnm)",
-  "license_raw": "CC BY-NC 3.0"
+  "photo": {
+   "file": "rudduc-384435480",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/217322739",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Ruddy Turnstone",
@@ -1833,7 +4602,20 @@
   "photo_key": "IJwX3kC3jF7r8lL0",
   "photo_url": "https://static.avicommons.org/rudtur-IJwX3kC3jF7r8lL0-480.jpg",
   "photographer": "Hans Hillewaert",
-  "license_raw": "CC BY-SA 4.0"
+  "photo": {
+   "file": "rudtur-IJwX3kC3jF7r8lL0",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "source_url": "https://commons.wikimedia.org/wiki/File:Arenaria_interpres_(habitus).jpg",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Ruff",
@@ -1842,7 +4624,21 @@
   "photo_key": "31660133",
   "photo_url": "https://static.avicommons.org/ruff-31660133-480.jpg",
   "photographer": "naturpel",
-  "license_raw": "CC BY-NC 2.0"
+  "photo": {
+   "file": "ruff-31660133",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/20511973",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Rufous Hummingbird",
@@ -1851,7 +4647,21 @@
   "photo_key": "190172582",
   "photo_url": "https://static.avicommons.org/rufhum-190172582-480.jpg",
   "photographer": "Scott O'Donnell",
-  "license_raw": "cc-by-nc"
+  "photo": {
+   "file": "rufhum-190172582",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/112587360",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Rufous-crowned Sparrow",
@@ -1860,7 +4670,21 @@
   "photo_key": "349756552",
   "photo_url": "https://static.avicommons.org/rucspa-349756552-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 2.0"
+  "photo": {
+   "file": "rucspa-349756552",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/198438326",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Sage Thrasher",
@@ -1869,7 +4693,21 @@
   "photo_key": "28099949",
   "photo_url": "https://static.avicommons.org/sagthr-28099949-480.jpg",
   "photographer": "Roberto González",
-  "license_raw": "CC BY-NC 2.0"
+  "photo": {
+   "file": "sagthr-28099949",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/18385897",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Sanderling",
@@ -1878,7 +4716,20 @@
   "photo_key": "339539369",
   "photo_url": "https://static.avicommons.org/sander-339539369-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 3.0"
+  "photo": {
+   "file": "sander-339539369",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193294104",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Sandhill Crane",
@@ -1887,7 +4738,20 @@
   "photo_key": "434178908",
   "photo_url": "https://static.avicommons.org/sancra-434178908-480.jpg",
   "photographer": "mtart",
-  "license_raw": "CC BY-NC 3.0"
+  "photo": {
+   "file": "sancra-434178908",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/243487797",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Savannah Sparrow",
@@ -1896,7 +4760,21 @@
   "photo_key": "339592798",
   "photo_url": "https://static.avicommons.org/savspa-339592798-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 3.0"
+  "photo": {
+   "file": "savspa-339592798",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193322981",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Say's Phoebe",
@@ -1905,7 +4783,20 @@
   "photo_key": "339581509",
   "photo_url": "https://static.avicommons.org/saypho-339581509-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 2.0"
+  "photo": {
+   "file": "saypho-339581509",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193316890",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Scott's Oriole",
@@ -1914,7 +4805,21 @@
   "photo_key": "389279599",
   "photo_url": "https://static.avicommons.org/scoori-389279599-480.jpg",
   "photographer": "Ian Becker",
-  "license_raw": "cc-by-nc"
+  "photo": {
+   "file": "scoori-389279599",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/219905433",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Semipalmated Plover",
@@ -1923,7 +4828,20 @@
   "photo_key": "339592503",
   "photo_url": "https://static.avicommons.org/semplo-339592503-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 3.0"
+  "photo": {
+   "file": "semplo-339592503",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193322787",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Semipalmated Sandpiper",
@@ -1932,7 +4850,21 @@
   "photo_key": "9VChNjoIebIPt9iU",
   "photo_url": "https://static.avicommons.org/semsan-9VChNjoIebIPt9iU-480.jpg",
   "photographer": "Mdf",
-  "license_raw": "CC BY-SA 3.0"
+  "photo": {
+   "file": "semsan-9VChNjoIebIPt9iU",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-SA 3.0",
+   "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "source_url": "https://commons.wikimedia.org/wiki/File:Calidris-pusilla-001.jpg",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Sharp-shinned Hawk",
@@ -1941,16 +4873,51 @@
   "photo_key": "112860673",
   "photo_url": "https://static.avicommons.org/shshaw-112860673-480.jpg",
   "photographer": "Troy B",
-  "license_raw": "cc-by"
+  "photo": {
+   "file": "shshaw-112860673",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/69542446",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Short-billed Dowitcher",
   "guide_url": "https://www.allaboutbirds.org/guide/Short-billed_Dowitcher",
   "ebird_code": "shbdow",
-  "photo_key": "295197907",
-  "photo_url": "https://static.avicommons.org/shbdow-295197907-480.jpg",
-  "photographer": "canuckamok",
-  "license_raw": "CC BY-NC 2.0"
+  "photo_key": "44346502",
+  "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/44346502/large.jpg",
+  "photographer": "Riley-Brendan Walsh",
+  "replacement": {
+   "observation": "28448960",
+   "crop": [
+    0,
+    0.13,
+    0.85
+   ]
+  },
+  "photo": {
+   "file": "shbdow-44346502",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/28448960",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Snow Goose",
@@ -1959,7 +4926,21 @@
   "photo_key": "437389217",
   "photo_url": "https://static.avicommons.org/snogoo-437389217-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "cc0"
+  "photo": {
+   "file": "snogoo-437389217",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193334362",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Snowy Egret",
@@ -1968,7 +4949,20 @@
   "photo_key": "339620066",
   "photo_url": "https://static.avicommons.org/snoegr-339620066-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 3.0"
+  "photo": {
+   "file": "snoegr-339620066",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193337814",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Snowy Plover",
@@ -1977,7 +4971,20 @@
   "photo_key": "411682775",
   "photo_url": "https://static.avicommons.org/snoplo5-411682775-480.jpg",
   "photographer": "Grigory Heaton",
-  "license_raw": "CC BY-NC 2.0"
+  "photo": {
+   "file": "snoplo5-411682775",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/231767516",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Solitary Sandpiper",
@@ -1986,7 +4993,21 @@
   "photo_key": "339602231",
   "photo_url": "https://static.avicommons.org/solsan-339602231-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "cc0"
+  "photo": {
+   "file": "solsan-339602231",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193328309",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Sora",
@@ -1995,7 +5016,20 @@
   "photo_key": "219812804",
   "photo_url": "https://static.avicommons.org/sora-219812804-480.jpg",
   "photographer": "mannac",
-  "license_raw": "CC BY-NC 2.5"
+  "photo": {
+   "file": "sora-219812804",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/129365314",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Spotted Owl",
@@ -2004,7 +5038,20 @@
   "photo_key": "339612871",
   "photo_url": "https://static.avicommons.org/spoowl-339612871-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "cc0"
+  "photo": {
+   "file": "spoowl-339612871",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193334387",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Spotted Sandpiper",
@@ -2013,7 +5060,20 @@
   "photo_key": "339592775",
   "photo_url": "https://static.avicommons.org/sposan-339592775-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 3.0"
+  "photo": {
+   "file": "sposan-339592775",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193322974",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Spotted Towhee",
@@ -2022,7 +5082,20 @@
   "photo_key": "Eo47PkhSAHiZyNOG",
   "photo_url": "https://static.avicommons.org/spotow-Eo47PkhSAHiZyNOG-480.jpg",
   "photographer": "Mick Thompson",
-  "license_raw": "CC BY-NC 2.0"
+  "photo": {
+   "file": "spotow-Eo47PkhSAHiZyNOG",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 2.0",
+   "url": "https://creativecommons.org/licenses/by-nc/2.0/"
+  },
+  "source_url": "https://www.flickr.com/photos/mickthompson/34508294111/",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Steller's Jay",
@@ -2031,7 +5104,20 @@
   "photo_key": "172546683",
   "photo_url": "https://static.avicommons.org/stejay-172546683-480.jpg",
   "photographer": "Frank Lin",
-  "license_raw": "CC BY-NC 2.0"
+  "photo": {
+   "file": "stejay-172546683",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/103133564",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Stilt Sandpiper",
@@ -2040,7 +5126,20 @@
   "photo_key": "313991047",
   "photo_url": "https://static.avicommons.org/stisan-313991047-480.jpg",
   "photographer": "brian stahls",
-  "license_raw": "CC BY-NC 2.0"
+  "photo": {
+   "file": "stisan-313991047",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/180274074",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Summer Tanager",
@@ -2049,7 +5148,20 @@
   "photo_key": "339614377",
   "photo_url": "https://static.avicommons.org/sumtan-339614377-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "cc0"
+  "photo": {
+   "file": "sumtan-339614377",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193335019",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Surf Scoter",
@@ -2058,7 +5170,21 @@
   "photo_key": "IiiCLjaXD2YaDrvh",
   "photo_url": "https://static.avicommons.org/sursco-IiiCLjaXD2YaDrvh-480.jpg",
   "photographer": "Alan D. Wilson",
-  "license_raw": "CC BY-SA 2.5"
+  "photo": {
+   "file": "sursco-IiiCLjaXD2YaDrvh",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-SA 2.5",
+   "url": "https://creativecommons.org/licenses/by-sa/2.5/"
+  },
+  "source_url": "https://commons.wikimedia.org/wiki/File:Melanitta_perspicillata.jpg",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Swainson's Hawk",
@@ -2067,7 +5193,21 @@
   "photo_key": "13361371",
   "photo_url": "https://static.avicommons.org/swahaw-13361371-480.jpg",
   "photographer": "Ricardo Arredondo T.",
-  "license_raw": "CC BY-NC 3.0"
+  "photo": {
+   "file": "swahaw-13361371",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/9757831",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Swainson's Thrush",
@@ -2076,7 +5216,21 @@
   "photo_key": "118229344",
   "photo_url": "https://static.avicommons.org/swathr-118229344-480.jpg",
   "photographer": "Eric Habisch",
-  "license_raw": "CC BY 2.0"
+  "photo": {
+   "file": "swathr-118229344",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/72507554",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Tennessee Warbler",
@@ -2085,7 +5239,21 @@
   "photo_key": "397063705",
   "photo_url": "https://static.avicommons.org/tenwar-397063705-480.jpg",
   "photographer": "trisha_s",
-  "license_raw": "CC BY-NC 2.0"
+  "photo": {
+   "file": "tenwar-397063705",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/224058967",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Townsend's Solitaire",
@@ -2094,7 +5262,20 @@
   "photo_key": "339621828",
   "photo_url": "https://static.avicommons.org/towsol-339621828-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "cc0"
+  "photo": {
+   "file": "towsol-339621828",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193338877",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Townsend's Warbler",
@@ -2103,7 +5284,20 @@
   "photo_key": "2633055",
   "photo_url": "https://static.avicommons.org/towwar-2633055-480.jpg",
   "photographer": "Donna Pomeroy",
-  "license_raw": "CC BY-NC 2.0"
+  "photo": {
+   "file": "towwar-2633055",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/2365724",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Tree Swallow",
@@ -2112,7 +5306,21 @@
   "photo_key": "335549357",
   "photo_url": "https://static.avicommons.org/treswa-335549357-480.jpg",
   "photographer": "cjmatheson",
-  "license_raw": "CC BY-NC 4.0"
+  "photo": {
+   "file": "treswa-335549357",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/191295801",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Tropical Kingbird",
@@ -2121,7 +5329,21 @@
   "photo_key": "342054300",
   "photo_url": "https://static.avicommons.org/trokin-342054300-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 4.0"
+  "photo": {
+   "file": "trokin-342054300",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/194572401",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Turkey Vulture",
@@ -2130,7 +5352,21 @@
   "photo_key": "244377746",
   "photo_url": "https://static.avicommons.org/turvul-244377746-480.jpg",
   "photographer": "Knarr Gallery",
-  "license_raw": "CC BY-NC 2.0"
+  "photo": {
+   "file": "turvul-244377746",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/142532730",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Vaux's Swift",
@@ -2139,7 +5375,21 @@
   "photo_key": "339623423",
   "photo_url": "https://static.avicommons.org/vauswi-339623423-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 2.0"
+  "photo": {
+   "file": "vauswi-339623423",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193339702",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Verdin",
@@ -2148,7 +5398,20 @@
   "photo_key": "339618387",
   "photo_url": "https://static.avicommons.org/verdin-339618387-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 2.5"
+  "photo": {
+   "file": "verdin-339618387",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193336949",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Vermilion Flycatcher",
@@ -2157,7 +5420,20 @@
   "photo_key": "344403962",
   "photo_url": "https://static.avicommons.org/verfly-344403962-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "cc0"
+  "photo": {
+   "file": "verfly-344403962",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/195723505",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Violet-green Swallow",
@@ -2166,7 +5442,21 @@
   "photo_key": "7s3GbzSIWsWmRath",
   "photo_url": "https://static.avicommons.org/vigswa-7s3GbzSIWsWmRath-480.jpg",
   "photographer": "Alan Vernon",
-  "license_raw": "CC BY 2.0"
+  "photo": {
+   "file": "vigswa-7s3GbzSIWsWmRath",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "source_url": "https://commons.wikimedia.org/wiki/File:Tachycineta_thalassina_-San_Luis_Obispo,_California,_USA_-male-8_(1).jpg",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Virginia Rail",
@@ -2175,7 +5465,21 @@
   "photo_key": "339592480",
   "photo_url": "https://static.avicommons.org/virrai-339592480-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 2.0"
+  "photo": {
+   "file": "virrai-339592480",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193322775",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Western Bluebird",
@@ -2184,7 +5488,20 @@
   "photo_key": "339448582",
   "photo_url": "https://static.avicommons.org/wesblu-339448582-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "cc0"
+  "photo": {
+   "file": "wesblu-339448582",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193246148",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Western Cattle-Egret",
@@ -2193,7 +5510,20 @@
   "photo_key": "278764160",
   "photo_url": "https://static.avicommons.org/categr1-278764160-480.jpg",
   "photographer": "Алексей Сизов",
-  "license_raw": "CC BY-NC 3.0"
+  "photo": {
+   "file": "categr1-278764160",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/161283143",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Western Flycatcher",
@@ -2202,7 +5532,21 @@
   "photo_key": "107471638",
   "photo_url": "https://static.avicommons.org/wesfly-107471638-480.jpg",
   "photographer": "Stephen John Davies",
-  "license_raw": "CC BY-NC 2.0"
+  "photo": {
+   "file": "wesfly-107471638",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/66638942",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Western Grebe",
@@ -2211,7 +5555,21 @@
   "photo_key": "ZHBE2IlxImi19IGU",
   "photo_url": "https://static.avicommons.org/wesgre-ZHBE2IlxImi19IGU-480.jpg",
   "photographer": "dominic sherony",
-  "license_raw": "CC BY-SA 2.0"
+  "photo": {
+   "file": "wesgre-ZHBE2IlxImi19IGU",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-SA 2.0",
+   "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  "source_url": "https://commons.wikimedia.org/wiki/File:Western_Grebe_swimming.jpg",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Western Gull",
@@ -2220,7 +5578,21 @@
   "photo_key": "e7elrYi9lXcbl2pY",
   "photo_url": "https://static.avicommons.org/wesgul-e7elrYi9lXcbl2pY-480.jpg",
   "photographer": "Diliff",
-  "license_raw": "CC BY-SA 3.0"
+  "photo": {
+   "file": "wesgul-e7elrYi9lXcbl2pY",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-SA 3.0",
+   "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "source_url": "https://commons.wikimedia.org/wiki/File:Larus_occidentalis_(Western_Gull),_Point_Lobos,_CA,_US_-_May_2013.jpg",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Western Kingbird",
@@ -2229,7 +5601,20 @@
   "photo_key": "39671647",
   "photo_url": "https://static.avicommons.org/weskin-39671647-480.jpg",
   "photographer": "eslone",
-  "license_raw": "CC BY-NC 3.0"
+  "photo": {
+   "file": "weskin-39671647",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/25600998",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Western Sandpiper",
@@ -2238,7 +5623,21 @@
   "photo_key": "3256665",
   "photo_url": "https://static.avicommons.org/wessan-3256665-480.jpg",
   "photographer": "Greg Lasley",
-  "license_raw": "CC BY-NC 3.0"
+  "photo": {
+   "file": "wessan-3256665",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/2854565",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Western Tanager",
@@ -2247,7 +5646,21 @@
   "photo_key": "289912656",
   "photo_url": "https://static.avicommons.org/westan-289912656-480.jpg",
   "photographer": "Jim Gain",
-  "license_raw": "CC BY-NC 3.0"
+  "photo": {
+   "file": "westan-289912656",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/167358616",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Western Warbling Vireo",
@@ -2256,7 +5669,20 @@
   "photo_key": "75838559",
   "photo_url": "https://static.avicommons.org/wewvir2-75838559-480.jpg",
   "photographer": "jayras",
-  "license_raw": "cc-by-nc"
+  "photo": {
+   "file": "wewvir2-75838559",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/47808144",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Western Wood-Pewee",
@@ -2265,7 +5691,20 @@
   "photo_key": "95736689",
   "photo_url": "https://static.avicommons.org/wewpew-95736689-480.jpg",
   "photographer": "Ad Konings",
-  "license_raw": "CC BY-NC 3.0"
+  "photo": {
+   "file": "wewpew-95736689",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/59895020",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "White-breasted Nuthatch",
@@ -2274,7 +5713,21 @@
   "photo_key": "339456281",
   "photo_url": "https://static.avicommons.org/whbnut-339456281-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 3.0"
+  "photo": {
+   "file": "whbnut-339456281",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193252066",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "White-crowned Sparrow",
@@ -2283,7 +5736,21 @@
   "photo_key": "383612839",
   "photo_url": "https://static.avicommons.org/whcspa-383612839-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 3.0"
+  "photo": {
+   "file": "whcspa-383612839",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/216884676",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "White-faced Ibis",
@@ -2292,7 +5759,20 @@
   "photo_key": "129688991",
   "photo_url": "https://static.avicommons.org/whfibi-129688991-480.jpg",
   "photographer": "Ad Konings",
-  "license_raw": "CC BY-NC 2.0"
+  "photo": {
+   "file": "whfibi-129688991",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/79193793",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "White-headed Woodpecker",
@@ -2301,7 +5781,20 @@
   "photo_key": "293008926",
   "photo_url": "https://static.avicommons.org/whhwoo-293008926-480.jpg",
   "photographer": "Sophie Cameron",
-  "license_raw": "cc-by-nc-sa"
+  "photo": {
+   "file": "whhwoo-293008926",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/169030582",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "White-throated Swift",
@@ -2310,7 +5803,20 @@
   "photo_key": "339582605",
   "photo_url": "https://static.avicommons.org/whtswi-339582605-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 2.0"
+  "photo": {
+   "file": "whtswi-339582605",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193317609",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "White-winged Dove",
@@ -2319,16 +5825,50 @@
   "photo_key": "443010201",
   "photo_url": "https://static.avicommons.org/whwdov-443010201-480.jpg",
   "photographer": "dnvarga",
-  "license_raw": "CC BY-NC 2.0"
+  "photo": {
+   "file": "whwdov-443010201",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/247986221",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "White-winged Scoter",
   "guide_url": "https://www.allaboutbirds.org/guide/White-winged_Scoter",
   "ebird_code": "whwsco2",
-  "photo_key": "428820827",
-  "photo_url": "https://static.avicommons.org/whwsco2-428820827-480.jpg",
-  "photographer": "jnate309",
-  "license_raw": "CC BY-NC 2.0"
+  "photo_key": "569075994",
+  "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/569075994/large.jpg",
+  "photographer": "Victor Burgett",
+  "replacement": {
+   "observation": "315055690",
+   "crop": [
+    0.06,
+    0.06,
+    0.92
+   ]
+  },
+  "photo": {
+   "file": "whwsco2-569075994",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/315055690",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Williamson's Sapsucker",
@@ -2337,7 +5877,20 @@
   "photo_key": "207903479",
   "photo_url": "https://static.avicommons.org/wilsap-207903479-480.jpg",
   "photographer": "Dario Taraborelli",
-  "license_raw": "CC0 2.0"
+  "photo": {
+   "file": "wilsap-207903479",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/122768464",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Willow Flycatcher",
@@ -2346,7 +5899,20 @@
   "photo_key": "26435499",
   "photo_url": "https://static.avicommons.org/wilfly-26435499-480.jpg",
   "photographer": "Owen Strickland",
-  "license_raw": "cc-by"
+  "photo": {
+   "file": "wilfly-26435499",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/17399753",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Wilson's Phalarope",
@@ -2355,7 +5921,21 @@
   "photo_key": "381136722",
   "photo_url": "https://static.avicommons.org/wilpha-381136722-480.jpg",
   "photographer": "Leo Weiskittel",
-  "license_raw": "CC BY-NC 2.0"
+  "photo": {
+   "file": "wilpha-381136722",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/215564062",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Wilson's Warbler",
@@ -2364,7 +5944,21 @@
   "photo_key": "339618557",
   "photo_url": "https://static.avicommons.org/wlswar-339618557-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 2.0"
+  "photo": {
+   "file": "wlswar-339618557",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193337123",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Wood Duck",
@@ -2373,7 +5967,20 @@
   "photo_key": "442702061",
   "photo_url": "https://static.avicommons.org/wooduc-442702061-480.jpg",
   "photographer": "Robert Di Massa",
-  "license_raw": "CC BY-NC 2.0"
+  "photo": {
+   "file": "wooduc-442702061",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/247828444",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Wrentit",
@@ -2382,7 +5989,20 @@
   "photo_key": "165848723",
   "photo_url": "https://static.avicommons.org/wrenti-165848723-480.jpg",
   "photographer": "Jonathan Curley",
-  "license_raw": "CC BY 2.0"
+  "photo": {
+   "file": "wrenti-165848723",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/99484009",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Yellow-breasted Chat",
@@ -2391,7 +6011,21 @@
   "photo_key": "421548126",
   "photo_url": "https://static.avicommons.org/yebcha-421548126-480.jpg",
   "photographer": "Jonathan Irons",
-  "license_raw": "cc-by-nc"
+  "photo": {
+   "file": "yebcha-421548126",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/236909958",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  },
  {
   "name": "Yellow-crowned Night Heron",
@@ -2400,7 +6034,20 @@
   "photo_key": "443032190",
   "photo_url": "https://static.avicommons.org/ycnher-443032190-480.jpg",
   "photographer": "JeffreyGammon",
-  "license_raw": "CC BY-NC 3.0"
+  "photo": {
+   "file": "ycnher-443032190",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/248000976",
+  "changes": [
+   "cropped",
+   "resized"
+  ]
  },
  {
   "name": "Yellow-rumped Warbler",
@@ -2409,6 +6056,20 @@
   "photo_key": "339456053",
   "photo_url": "https://static.avicommons.org/yerwar-339456053-480.jpg",
   "photographer": "Adam Jackson",
-  "license_raw": "CC0 3.0"
+  "photo": {
+   "file": "yerwar-339456053",
+   "width": 640,
+   "height": 480
+  },
+  "license": {
+   "name": "CC0 1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_url": "https://www.inaturalist.org/observations/193252040",
+  "changes": [
+   "cropped",
+   "mirrored",
+   "resized"
+  ]
  }
 ]

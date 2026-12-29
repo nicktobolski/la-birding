@@ -77,3 +77,35 @@ for (const scheme of ['light', 'dark']) {
     expect(violations.map(v => `${v.id}: ${v.nodes.map(n => n.target).join(', ')}`)).toEqual([]);
   });
 }
+
+test('photo grids fill on first open, in order, with credits', async ({ page }) => {
+  await openAt(page, '2027-01-10T12:00:00-08:00');
+  await expect(page.locator('.grids:has(li)')).toHaveCount(1);
+  const event = page.locator('#list details', { hasText: 'Ducks and grebes at Ballona' });
+  await event.locator('summary').click();
+  await expect(event.locator('.birds li')).toHaveCount(53);
+  await expect(event.locator('.birds a').first()).toHaveAttribute('href', 'https://www.allaboutbirds.org/guide/Northern_Shoveler');
+  await expect(event.locator('.birds small').first()).toHaveText(/^Photo: \S/);
+  const heights = await event.locator('.birds a').evaluateAll(els => els.map(e => Math.round(e.getBoundingClientRect().height)));
+  expect(Math.max(...heights) - Math.min(...heights)).toBeLessThanOrEqual(1);
+  await event.locator('.birds img').first().scrollIntoViewIfNeeded();
+  await expect.poll(() => event.locator('.birds img').first().evaluate(i => i.naturalWidth)).toBeGreaterThan(0);
+});
+
+test('a photo that fails still shows the name', async ({ page }, info) => {
+  await page.route('**/photos/**', r => r.abort());
+  await openAt(page, '2027-01-10T12:00:00-08:00');
+  const first = page.locator('.birds a').first();
+  await first.scrollIntoViewIfNeeded();
+  await expect(first.locator('img')).toBeHidden();
+  await expect(first.locator('span')).toBeVisible();
+  info.errors_.length = 0; // the blocked photos log errors by design
+});
+
+test('credits page lists every photo and is accessible', async ({ page }) => {
+  await page.goto('/credits');
+  await expect(page.locator('.credits li')).toHaveCount(268);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(0);
+  const { violations } = await new AxeBuilder({ page }).options({ preload: false }).analyze();
+  expect(violations.map(v => v.id)).toEqual([]);
+});
