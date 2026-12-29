@@ -1,4 +1,6 @@
 import { MONTHS, monthFromUrl, urlForMonth, isPast } from './month.js';
+import { californiaMap } from './map.js';
+import { deviceKind, guideLink } from './guide-link.js';
 
 const DISTANCES = ['Any distance', 'About an hour or less', 'Longer drives'];
 const $ = id => document.getElementById(id);
@@ -30,7 +32,9 @@ const escape = text => text.replace(/[&<>"]/g, c => `&#${c.charCodeAt(0)};`);
 // On phones, claim a small size so the 320 px file is used: sharp enough, and a third of the data.
 const SIZES = '(max-width: 479px) 100px, 210px';
 
-const tile = ({ name, guide_url, photographer, photo }) => `<li title="Photo: ${escape(photographer)}"><a href="${guide_url}">`
+const device = deviceKind(navigator);
+
+const tile = ({ name, photographer, photo, ...bird }) => `<li title="Photo: ${escape(photographer)}"><a href="${guideLink(bird, device)}">`
   + `<img src="/photos/${photo.file}-320.webp" srcset="/photos/${photo.file}-320.webp 320w, /photos/${photo.file}-640.webp 640w"`
   + ` sizes="${SIZES}" width="${photo.width}" height="${photo.height}" alt="" loading="lazy" decoding="async">`
   + `<span>${name}</span></a></li>`;
@@ -45,13 +49,21 @@ function fillGrids(row) {
     + '<p class="credit"><a href="/credits">Photo credits</a></p>';
 }
 
+// A place with a "query" is searched by name. One with a "zoom" shows the whole area.
+const mapsUrl = ({ query, zoom }, { lat, lon }) => 'https://www.google.com/maps/' + (query
+  ? `search/?api=1&query=${encodeURIComponent(query)}`
+  : `@?api=1&map_action=map&center=${lat}%2C${lon}&zoom=${zoom}`);
+
+const whereLine = e => `<p>Google Maps: ${e.places
+  .map(p => `<a href="${escape(mapsUrl(p, e.area))}">${p.label}</a>`).join('; ')}</p>`;
+
 const eventRow = e => {
   const when = e.until && isPast(e.until, today) ? e.whenAfter : e.when;
   const sources = e.sources.map(s => `<a href="${s.url}">${s.label}</a>`).join('; ');
   return `<details><summary class="row"><span class="name">${e.name}<small>${when} · ${e.drive}</small></span>`
     + `<span class="track" aria-hidden="true">${bars(e.seasons, '')}${bars(e.best, 'p')}</span></summary>`
-    + `<div class="body"><p>${e.about}</p><p>${e.tip}</p><div class="grids"></div>`
-    + `${sources ? `<p>Source: ${sources}</p>` : ''}</div></details>`;
+    + `<div class="body">${californiaMap(e.area)}<div class="intro"><p>${e.about}</p><p>${e.tip}</p>${whereLine(e)}</div><div class="grids"></div>`
+    + `${sources ? `<p class="source">Source: ${sources}</p>` : ''}</div></details>`;
 };
 
 function drawControls() {

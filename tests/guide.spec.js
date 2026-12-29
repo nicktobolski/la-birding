@@ -1,4 +1,5 @@
 import { test, expect } from '@playwright/test';
+import { deviceKind, guideLink } from '../site/guide-link.js';
 import AxeBuilder from '@axe-core/playwright';
 
 const heading = page => page.locator('#h');
@@ -109,4 +110,46 @@ test('credits page lists every photo and is accessible', async ({ page }) => {
   expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(0);
   const { violations } = await new AxeBuilder({ page }).options({ preload: false }).analyze();
   expect(violations.map(v => v.id)).toEqual([]);
+});
+
+test('every event has a labelled map and Google Maps links', async ({ page }) => {
+  await openAt(page, '2027-01-10T12:00:00-08:00');
+  await expect(page.locator('.map[aria-label^="Map of California: "]')).toHaveCount(14);
+  await expect(page.locator('.intro:has(a[href^="https://www.google.com/maps/"])')).toHaveCount(14);
+  await expect(page.locator('details[open] .map')).toBeVisible();
+});
+
+test('the chevron turns when an event opens', async ({ page }) => {
+  await openAt(page, '2027-01-10T12:00:00-08:00');
+  const row = page.locator('#list details:not([open])').first();
+  const turn = () => page.locator('.name').evaluateAll((els, name) => getComputedStyle(els.find(e => e.textContent === name), '::after').transform, name);
+  const name = await row.locator('.name').textContent();
+  const closed = await turn();
+  await row.locator('summary').click();
+  await expect.poll(turn).not.toBe(closed);
+});
+
+const UA = {
+  iphone: 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1',
+  mac: 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Safari/605.1.15',
+  android: 'Mozilla/5.0 (Linux; Android 15; Pixel 9) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Mobile Safari/537.36',
+  inApp: 'Mozilla/5.0 (Linux; Android 15; Pixel 9; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/140.0.0.0 Mobile Safari/537.36',
+};
+
+test('bird links suit each device', () => {
+  const coot = { ebird_code: 'y00475', guide_url: 'https://www.allaboutbirds.org/guide/American_Coot' };
+  const link = (userAgent, maxTouchPoints) => guideLink(coot, deviceKind({ userAgent, maxTouchPoints }));
+  expect(link(UA.iphone, 5)).toBe('https://merlinbirds.org/species/y00475');
+  expect(link(UA.mac, 5)).toBe('https://merlinbirds.org/species/y00475'); // iPad
+  expect(link(UA.mac, 0)).toBe(coot.guide_url);
+  expect(link(UA.inApp, 5)).toBe(coot.guide_url);
+  expect(link(UA.android, 5)).toBe('intent://merlinbirds.org/species/y00475#Intent;scheme=https;package=com.labs.merlinbirdid.app;'
+    + 'S.browser_fallback_url=https%3A%2F%2Fwww.allaboutbirds.org%2Fguide%2FAmerican_Coot;end');
+});
+
+test('phones get Merlin links on the page', async ({ browser, baseURL }) => {
+  const page = await browser.newPage({ userAgent: UA.iphone, baseURL });
+  await page.goto('/?month=january');
+  await expect(page.locator('.birds a').first()).toHaveAttribute('href', /^https:\/\/merlinbirds\.org\/species\/[a-z0-9]+$/);
+  await page.close();
 });

@@ -4,6 +4,10 @@
   "when": "November to February",
   "drive": "3 to 3.5 hours",
   "longDrive": true,
+  "places": [
+   { "label": "Sonny Bono Salton Sea National Wildlife Refuge", "query": "Sonny Bono Salton Sea National Wildlife Refuge, CA" }
+  ],
+  "area": { "label": "the Salton Sea, southeast of Los Angeles", "lat": 33.317, "lon": -115.786, "radiusKm": 28 },
   "seasons": [
    [0, 2],
    [10, 12]
@@ -33,10 +37,7 @@
    }
   ],
   "sources": [
-   {
-    "label": "US Fish & Wildlife Service",
-    "url": "https://www.fws.gov/locations/sonny-bono-salton-sea-national-wildlife-refuge/birding-salton-sea-different-adventure"
-   }
+   { "label": "US Fish & Wildlife Service", "url": "https://www.fws.gov/locations/sonny-bono-salton-sea-national-wildlife-refuge/birding-salton-sea-different-adventure" }
   ]
  },
  {
@@ -44,6 +45,11 @@
   "when": "October to March",
   "drive": "Under 45 minutes",
   "longDrive": false,
+  "places": [
+   { "label": "Ballona Freshwater Marsh", "query": "Ballona Freshwater Marsh, Los Angeles, CA" },
+   { "label": "Malibu Lagoon", "query": "Malibu Lagoon State Beach, Malibu, CA" }
+  ],
+  "area": { "label": "the coast from Malibu to Playa Vista, west of Los Angeles", "lat": 34.003, "lon": -118.556, "radiusKm": 18 },
   "seasons": [
    [0, 3],
    [9, 12]
@@ -77,14 +83,8 @@
    }
   ],
   "sources": [
-   {
-    "label": "Malibu Lagoon census, January 2026",
-    "url": "https://smbasblog.com/2026/01/29/cool-times-at-malibu-lagoon-25-jan-2026/"
-   },
-   {
-    "label": "Ballona Freshwater Marsh bird list",
-    "url": "https://scott-culbertson-g352.squarespace.com/s/2021SepBirdList.pdf"
-   }
+   { "label": "Malibu Lagoon census, January 2026", "url": "https://smbasblog.com/2026/01/29/cool-times-at-malibu-lagoon-25-jan-2026/" },
+   { "label": "Ballona Freshwater Marsh bird list", "url": "https://scott-culbertson-g352.squarespace.com/s/2021SepBirdList.pdf" }
   ]
  },
  {
@@ -92,6 +92,10 @@
   "when": "Fall to early spring",
   "drive": "Local",
   "longDrive": false,
+  "places": [
+   { "label": "Santa Monica State Beach", "query": "Santa Monica State Beach, Santa Monica, CA" }
+  ],
+  "area": { "label": "Santa Monica, on the coast west of Los Angeles", "lat": 34.01, "lon": -118.498, "radiusKm": 5 },
   "seasons": [
    [0, 3],
    [8, 12]
@@ -123,6 +127,10 @@
   "when": "December 14 to January 5",
   "drive": "Local",
   "longDrive": false,
+  "places": [
+   { "label": "Los Angeles County", "query": "Los Angeles County, CA" }
+  ],
+  "area": { "label": "the Los Angeles area", "lat": 34.05, "lon": -118.25, "radiusKm": 45 },
   "seasons": [],
   "best": [
    [0, 0.16],
@@ -145,10 +153,7 @@
    }
   ],
   "sources": [
-   {
-    "label": "Audubon",
-    "url": "https://www.audubon.org/community-science/christmas-bird-count/join-christmas-bird-count"
-   }
+   { "label": "Audubon", "url": "https://www.audubon.org/community-science/christmas-bird-count/join-christmas-bird-count" }
   ]
  },
  {
@@ -156,6 +161,10 @@
   "when": "February 17 to 21, 2027",
   "drive": "About 2.5 hours",
   "longDrive": true,
+  "places": [
+   { "label": "Marina Village, Mission Bay", "query": "Marina Village Conference Center, Mission Bay, San Diego, CA" }
+  ],
+  "area": { "label": "San Diego, on the coast near the Mexican border", "lat": 32.7785, "lon": -117.2213, "radiusKm": 15 },
   "seasons": [],
   "best": [
    [1.57, 1.75]
@@ -181,10 +190,7 @@
    }
   ],
   "sources": [
-   {
-    "label": "San Diego Tourism",
-    "url": "https://www.sandiego.org/events-festivals/san-diego-bird-festival/3be9f8bbd4ba11f1a7f2"
-   }
+   { "label": "San Diego Tourism", "url": "https://www.sandiego.org/events-festivals/san-diego-bird-festival/3be9f8bbd4ba11f1a7f2" }
   ],
   "until": "2027-02-21",
   "whenAfter": "Usually February, check dates"
@@ -194,6 +200,10 @@
   "when": "Late February to early April",
   "drive": "About 3 hours",
   "longDrive": true,
+  "places": [
+   { "label": "Borrego Springs", "query": "Borrego Springs, CA" }
+  ],
+  "area": { "label": "Borrego Springs, in the desert northeast of San Diego", "lat": 33.255, "lon": -116.357, "radiusKm": 12 },
   "seasons": [
    [1.7, 3.3]
   ],
@@ -219,6 +229,10 @@
   "when": "Mid-March to mid-June, best April 10 to May 20",
   "drive": "About an hour",
   "longDrive": false,
+  "places": [
+   { "label": "Bear Divide", "query": "Bear Divide, Santa Clara Truck Trail, Los Angeles County, CA" }
+  ],
+  "area": { "label": "Bear Divide, in the mountains north of Los Angeles", "lat": 34.36, "lon": -118.393, "radiusKm": 5 },
   "seasons": [
    [2.5, 5.5]
   ],
@@ -250,14 +264,8 @@
    }
   ],
   "sources": [
-   {
-    "label": "Natural History Museum",
-    "url": "https://nhm.org/stories/fly-bird-migration-super-highway-bear-divide-banding-station"
-   },
-   {
-    "label": "season dates, California Curated",
-    "url": "https://californiacurated.substack.com/p/feathers-on-the-flyway-unraveling-aa3"
-   }
+   { "label": "Natural History Museum", "url": "https://nhm.org/stories/fly-bird-migration-super-highway-bear-divide-banding-station" },
+   { "label": "season dates, California Curated", "url": "https://californiacurated.substack.com/p/feathers-on-the-flyway-unraveling-aa3" }
   ]
  },
  {
@@ -265,6 +273,10 @@
   "when": "April to mid-May",
   "drive": "About 2 hours",
   "longDrive": true,
+  "places": [
+   { "label": "Big Morongo Canyon Preserve", "query": "Big Morongo Canyon Preserve, Morongo Valley, CA" }
+  ],
+  "area": { "label": "Morongo Valley, in the desert east of Los Angeles", "lat": 34.052, "lon": -116.568, "radiusKm": 5 },
   "seasons": [
    [3, 4.5]
   ],
@@ -294,6 +306,10 @@
   "when": "April to August, best May to July",
   "drive": "About an hour",
   "longDrive": false,
+  "places": [
+   { "label": "Bolsa Chica Ecological Reserve", "query": "Bolsa Chica Ecological Reserve, Huntington Beach, CA" }
+  ],
+  "area": { "label": "Huntington Beach, on the coast south of Los Angeles", "lat": 33.697, "lon": -118.037, "radiusKm": 5 },
   "seasons": [
    [3, 8]
   ],
@@ -323,6 +339,10 @@
   "when": "June to August",
   "drive": "1 to 1.5 hours",
   "longDrive": true,
+  "places": [
+   { "label": "San Gabriel Mountains", "query": "San Gabriel Mountains National Monument, CA" }
+  ],
+  "area": { "label": "the San Gabriel Mountains, northeast of Los Angeles", "lat": 34.321, "lon": -118.005, "radiusKm": 40 },
   "seasons": [
    [5, 8]
   ],
@@ -356,6 +376,10 @@
   "when": "July to August",
   "drive": "5 to 6 hours",
   "longDrive": true,
+  "places": [
+   { "label": "Mono Lake", "query": "Mono Lake, CA" }
+  ],
+  "area": { "label": "Mono Lake, east of Yosemite near the Nevada border", "lat": 38.008, "lon": -118.968, "radiusKm": 12 },
   "seasons": [
    [6, 8]
   ],
@@ -385,6 +409,10 @@
   "when": "July to October",
   "drive": "About 45 minutes",
   "longDrive": false,
+  "places": [
+   { "label": "LA River at Willow Street, Long Beach", "query": "Los Angeles River at Willow Street, Long Beach, CA" }
+  ],
+  "area": { "label": "Long Beach, south of Los Angeles", "lat": 33.804, "lon": -118.205, "radiusKm": 6 },
   "seasons": [
    [6, 10]
   ],
@@ -410,6 +438,10 @@
   "when": "September",
   "drive": "About 40 minutes",
   "longDrive": false,
+  "places": [
+   { "label": "Downtown Los Angeles", "query": "Downtown Los Angeles, CA" }
+  ],
+  "area": { "label": "downtown Los Angeles", "lat": 34.048, "lon": -118.252, "radiusKm": 4 },
   "seasons": [
    [8, 9.3]
   ],
@@ -435,6 +467,10 @@
   "when": "September to October",
   "drive": "Local and up the coast",
   "longDrive": false,
+  "places": [
+   { "label": "Los Angeles County coast", "zoom": 10 }
+  ],
+  "area": { "label": "the coast west of Los Angeles", "lat": 33.95, "lon": -118.6, "radiusKm": 42 },
   "seasons": [
    [8, 10]
   ],
