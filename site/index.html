@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LA birding year</title>
+<meta name="description" content="A month-by-month guide to birding around Los Angeles for beginners: which birds are around, where to see them, when to go and how far you'd drive.">
+<link rel="canonical" href="https://birding.quixottica.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="The birding year around Los Angeles">
+<meta property="og:description" content="A month-by-month guide to birding around Los Angeles for beginners: which birds are around, where to see them, when to go and how far you'd drive.">
+<meta property="og:url" content="https://birding.quixottica.com/">
+<meta property="og:image" content="https://birding.quixottica.com/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="/styles.css">
+<link rel="preload" href="/data/events.json" as="fetch" crossorigin>
+<link rel="preload" href="/data/birds.json" as="fetch" crossorigin>
+<script type="module" src="/app.js"></script>
+</head>
+<body>
+<header><div class="w"><h1>The birding year around Los Angeles</h1><p>Pick a month to see what's flying, nesting or being counted, and how far you'd drive for it.</p></div>
+<svg viewBox="0 0 1000 300" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Geese flying in formation over desert mountains and a marsh, with two cranes standing in the water">
+<defs><path id="g" d="M0 0C8-3 13-13 25-17C22-9 18-4 15 0C22-1 30-3 37-2L42 0L36 2C25 5 10 5 0 0Z"/>
+<g id="c"><path d="M0-58C10-72 34-74 50-62C58-56 64-50 70-40C58-42 50-42 42-40C24-36 8-42 0-58Z"/><path d="M6-54C-6-66 6-84-4-98C-6-106-14-108-18-103L-34-99L-17-97C-8-90-14-74-4-56Z"/><path d="M24-42L22 0M36-42L38-20L34 0" fill="none" stroke="currentColor" stroke-width="3"/></g></defs>
+<circle cx="640" cy="180" r="52" fill="#fff3dc" opacity=".85"/>
+<path d="M0 214C90 190 150 160 230 168C300 174 340 130 420 142C500 152 540 196 620 190C720 184 760 134 850 146C920 154 960 180 1000 176V300H0Z" fill="var(--hill)"/>
+<path d="M0 240C120 214 210 226 330 220C450 214 520 236 660 226C800 216 880 206 1000 222V300H0Z" fill="var(--hill2)"/>
+<path d="M0 250H1000V300H0Z" fill="var(--deep)"/><path d="M560 256H720M590 264H700M610 273H680" stroke="#fff3dc" stroke-width="3" opacity=".6"/>
+<g id="flock" fill="var(--deep)"></g>
+<g fill="var(--deep)" color="var(--deep)"><use href="#c" transform="translate(395 262) scale(1.15)"/><use href="#c" transform="translate(520 266) scale(-.95 .95)"/></g>
+<path d="M371 147q5-5 10 0l-2 5h-8zM532 170q5-4 8 0l-1 4h-7z" fill="#d8202f"/>
+</svg></header>
+<section class="pick" aria-label="Choose a month"><div class="w"><b>Month</b><fieldset><legend class="sr">Month</legend><div class="months" id="months"></div></fieldset></div></section>
+<main class="w">
+<div class="now"><div aria-live="polite"><h2 id="h"></h2><p id="s"></p></div>
+<fieldset><legend class="sr">Drive time from Santa Monica</legend><div class="chips" id="chips"></div></fieldset></div>
+<p style="color:var(--soft);font-size:15px;padding:8px 0 14px">Thin bar: season. Thick bar: best window. Events in season come first. Tap one for species and how to go.</p>
+<div id="list"></div>
+<noscript><p>This guide needs JavaScript to show the events.</p></noscript></main>
+<section class="start" aria-labelledby="start"><div class="w"><h2 id="start">Starting without a birding circle</h2><ul>
+<li><strong>Merlin</strong>Free app that identifies birds by sound or photo. Useful from your first walk.</li>
+<li><strong>eBird</strong>Free, shows what people are reporting nearby. Check it before any long drive.</li>
+<li><strong>Guided walks</strong>Local Audubon chapters run them all year. San Fernando Valley Audubon lists <a href="https://sfvaudubon.org/events/week/2027-01-19/" data-until="2027-01-17" data-after-href="https://sfvaudubon.org/events/" data-after-text="its upcoming walks here">Malibu Creek on January 17, 2027</a>.</li></ul></div></section>
+<footer><div class="w"><p>Species names link to Cornell Lab's All About Birds. Lists cover what you could plausibly see, not a guarantee, and rarer visitors can turn up. Source links back the dates, timing or species shown. The rest reflects typical seasons, which shift with weather and water. Drive times are approximate, from Santa Monica without heavy traffic.</p></div></footer>
+</body>
+</html>

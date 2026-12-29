@@ -1,0 +1,458 @@
+[
+ {
+  "name": "Geese and cranes at the Salton Sea",
+  "when": "November to February",
+  "drive": "3 to 3.5 hours",
+  "longDrive": true,
+  "seasons": [
+   [0, 2],
+   [10, 12]
+  ],
+  "best": [
+   [0, 2],
+   [10, 12]
+  ],
+  "about": "Tens of thousands of snow and Ross's geese lift off together, with hundreds of sandhill cranes and thousands of ducks.",
+  "tip": "Be at Unit 1 of the Sonny Bono refuge for sunrise or sunset.",
+  "groups": [
+   {
+    "title": "Geese and cranes",
+    "species": ["Snow Goose", "Ross's Goose", "Greater White-fronted Goose", "Cackling Goose", "Canada Goose", "Sandhill Crane"]
+   },
+   {
+    "title": "Ducks",
+    "species": ["Northern Shoveler", "Northern Pintail", "American Wigeon", "Green-winged Teal", "Cinnamon Teal", "Blue-winged Teal", "Gadwall", "Mallard", "Redhead", "Canvasback", "Ring-necked Duck", "Lesser Scaup", "Bufflehead", "Common Goldeneye", "Ruddy Duck"]
+   },
+   {
+    "title": "Waders and shorebirds",
+    "species": ["White-faced Ibis", "Western Cattle-Egret", "American White Pelican", "Black-necked Stilt", "American Avocet", "Long-billed Curlew", "Marbled Godwit", "Long-billed Dowitcher", "Mountain Plover"]
+   },
+   {
+    "title": "Fields and desert edge",
+    "species": ["Burrowing Owl", "Northern Harrier", "Ferruginous Hawk", "American Kestrel", "Peregrine Falcon", "Prairie Falcon", "Greater Roadrunner", "Gambel's Quail", "Abert's Towhee", "Verdin"]
+   }
+  ],
+  "sources": [
+   {
+    "label": "US Fish & Wildlife Service",
+    "url": "https://www.fws.gov/locations/sonny-bono-salton-sea-national-wildlife-refuge/birding-salton-sea-different-adventure"
+   }
+  ]
+ },
+ {
+  "name": "Ducks and grebes at Ballona and Malibu Lagoon",
+  "when": "October to March",
+  "drive": "Under 45 minutes",
+  "longDrive": false,
+  "seasons": [
+   [0, 3],
+   [9, 12]
+  ],
+  "best": [
+   [0, 2],
+   [10, 12]
+  ],
+  "about": "Wintering ducks, grebes and shorebirds at close range.",
+  "tip": "An easy first outing, no long drive or early alarm needed.",
+  "groups": [
+   {
+    "title": "Regular ducks and geese",
+    "species": ["Northern Shoveler", "Gadwall", "American Wigeon", "Mallard", "Northern Pintail", "Green-winged Teal", "Cinnamon Teal", "Blue-winged Teal", "Ring-necked Duck", "Lesser Scaup", "Redhead", "Bufflehead", "Ruddy Duck", "Hooded Merganser", "Red-breasted Merganser", "Surf Scoter", "Canada Goose", "Brant"]
+   },
+   {
+    "title": "Scarcer ducks",
+    "species": ["Canvasback", "Greater Scaup", "Common Goldeneye", "Common Merganser", "Wood Duck", "Eurasian Wigeon", "White-winged Scoter", "Black Scoter", "Long-tailed Duck"]
+   },
+   {
+    "title": "Grebes and loons",
+    "species": ["Pied-billed Grebe", "Eared Grebe", "Horned Grebe", "Western Grebe", "Clark's Grebe", "Red-throated Loon", "Pacific Loon", "Common Loon"]
+   },
+   {
+    "title": "Coots and rails",
+    "species": ["American Coot", "Sora", "Virginia Rail", "Common Gallinule"]
+   },
+   {
+    "title": "Shorebirds",
+    "species": ["Black-bellied Plover", "Killdeer", "Snowy Plover", "Hudsonian Whimbrel", "Marbled Godwit", "Prairie Willet", "Spotted Sandpiper", "Ruddy Turnstone", "Black Turnstone", "Sanderling", "Dunlin", "Least Sandpiper", "Western Sandpiper", "Black Oystercatcher"]
+   }
+  ],
+  "sources": [
+   {
+    "label": "Malibu Lagoon census, January 2026",
+    "url": "https://smbasblog.com/2026/01/29/cool-times-at-malibu-lagoon-25-jan-2026/"
+   },
+   {
+    "label": "Ballona Freshwater Marsh bird list",
+    "url": "https://scott-culbertson-g352.squarespace.com/s/2021SepBirdList.pdf"
+   }
+  ]
+ },
+ {
+  "name": "Snowy plovers on Santa Monica beach",
+  "when": "Fall to early spring",
+  "drive": "Local",
+  "longDrive": false,
+  "seasons": [
+   [0, 3],
+   [8, 12]
+  ],
+  "best": [
+   [0, 2],
+   [10, 12]
+  ],
+  "about": "Small, pale, threatened shorebirds that rest in dips in the dry sand.",
+  "tip": "Look well above the waterline and keep your distance, since flushing them costs energy.",
+  "groups": [
+   {
+    "title": "Plovers",
+    "species": ["Snowy Plover", "Black-bellied Plover", "Semipalmated Plover", "Killdeer"]
+   },
+   {
+    "title": "Feeding along the same beach",
+    "species": ["Sanderling", "Marbled Godwit", "Prairie Willet", "Hudsonian Whimbrel", "Long-billed Curlew"]
+   },
+   {
+    "title": "Gulls and terns",
+    "species": ["Heermann's Gull", "Western Gull", "California Gull", "Ring-billed Gull", "Royal Tern"]
+   }
+  ],
+  "sources": []
+ },
+ {
+  "name": "Christmas Bird Count",
+  "when": "December 14 to January 5",
+  "drive": "Local",
+  "longDrive": false,
+  "seasons": [],
+  "best": [
+   [0, 0.16],
+   [11.42, 12]
+  ],
+  "about": "A one-day team census inside a 15-mile circle. Free, all levels welcome.",
+  "tip": "Contact the compiler for a circle near you. It is a quick way to meet local birders.",
+  "groups": [
+   {
+    "title": "Winter visitors",
+    "species": ["Yellow-rumped Warbler", "Townsend's Warbler", "White-crowned Sparrow", "Golden-crowned Sparrow", "Lincoln's Sparrow", "Ruby-crowned Kinglet", "Hermit Thrush", "Cedar Waxwing", "Say's Phoebe", "Red-breasted Sapsucker", "American Pipit"]
+   },
+   {
+    "title": "Year-round locals",
+    "species": ["Allen's Hummingbird", "Anna's Hummingbird", "California Towhee", "Spotted Towhee", "Wrentit", "California Thrasher", "Oak Titmouse", "Bushtit", "California Scrub-Jay", "Acorn Woodpecker", "Nuttall's Woodpecker", "Black Phoebe", "Western Bluebird", "California Gnatcatcher"]
+   },
+   {
+    "title": "Raptors",
+    "species": ["Red-tailed Hawk", "Red-shouldered Hawk", "Cooper's Hawk", "Sharp-shinned Hawk", "American Kestrel", "Merlin", "Peregrine Falcon", "Osprey", "Great Horned Owl"]
+   }
+  ],
+  "sources": [
+   {
+    "label": "Audubon",
+    "url": "https://www.audubon.org/community-science/christmas-bird-count/join-christmas-bird-count"
+   }
+  ]
+ },
+ {
+  "name": "San Diego Bird Festival",
+  "when": "February 17 to 21, 2027",
+  "drive": "About 2.5 hours",
+  "longDrive": true,
+  "seasons": [],
+  "best": [
+   [1.57, 1.75]
+  ],
+  "about": "Five days of field trips, workshops, talks and boat trips.",
+  "tip": "Based at Marina Village on Mission Bay. Prices vary by program.",
+  "groups": [
+   {
+    "title": "Coast and bays",
+    "species": ["Ridgway's Rail", "Reddish Egret", "Little Blue Heron", "Yellow-crowned Night Heron", "Brant", "Surf Scoter", "Black Skimmer", "Brandt's Cormorant", "Black Oystercatcher"]
+   },
+   {
+    "title": "Sage scrub and foothills",
+    "species": ["California Gnatcatcher", "Cactus Wren", "California Thrasher", "Wrentit", "Rufous-crowned Sparrow", "Nuttall's Woodpecker"]
+   },
+   {
+    "title": "Desert",
+    "species": ["Costa's Hummingbird", "Phainopepla", "Verdin", "Black-throated Sparrow", "Ladder-backed Woodpecker"]
+   },
+   {
+    "title": "On boat trips",
+    "species": ["Cassin's Auklet", "Rhinoceros Auklet", "Common Murre", "Brown Booby", "Pomarine Jaeger"]
+   }
+  ],
+  "sources": [
+   {
+    "label": "San Diego Tourism",
+    "url": "https://www.sandiego.org/events-festivals/san-diego-bird-festival/3be9f8bbd4ba11f1a7f2"
+   }
+  ],
+  "until": "2027-02-21",
+  "whenAfter": "Usually February, check dates"
+ },
+ {
+  "name": "Swainson's hawks over Borrego Springs",
+  "when": "Late February to early April",
+  "drive": "About 3 hours",
+  "longDrive": true,
+  "seasons": [
+   [1.7, 3.3]
+  ],
+  "best": [
+   [2.1, 3]
+  ],
+  "about": "Hawks heading north from Argentina roost in the desert, then rise on the morning's warm air.",
+  "tip": "Counts vary a lot from day to day, so check recent reports first.",
+  "groups": [
+   {
+    "title": "Hawks and other soaring birds",
+    "species": ["Swainson's Hawk", "Red-tailed Hawk", "Turkey Vulture", "Cooper's Hawk", "Northern Harrier", "Osprey", "Prairie Falcon"]
+   },
+   {
+    "title": "Desert birds nearby",
+    "species": ["Costa's Hummingbird", "Phainopepla", "Verdin", "Black-tailed Gnatcatcher", "Cactus Wren", "Greater Roadrunner", "Gambel's Quail", "Loggerhead Shrike", "Black-throated Sparrow", "White-winged Dove", "Scott's Oriole", "Hooded Oriole"]
+   }
+  ],
+  "sources": []
+ },
+ {
+  "name": "Songbird migration at Bear Divide",
+  "when": "Mid-March to mid-June, best April 10 to May 20",
+  "drive": "About an hour",
+  "longDrive": false,
+  "seasons": [
+   [2.5, 5.5]
+  ],
+  "best": [
+   [3.3, 4.65]
+  ],
+  "about": "A low pass in the San Gabriels funnels northbound songbirds past you in daylight. Some mornings bring as many as 20,000 in a few hours.",
+  "tip": "Arrive before sunrise. Researchers band birds here in spring.",
+  "groups": [
+   {
+    "title": "Tanagers, buntings, grosbeaks and orioles",
+    "species": ["Western Tanager", "Lazuli Bunting", "Black-headed Grosbeak", "Blue Grosbeak", "Bullock's Oriole", "Hooded Oriole", "Scott's Oriole"]
+   },
+   {
+    "title": "Warblers",
+    "species": ["Orange-crowned Warbler", "Nashville Warbler", "Northern Yellow Warbler", "Yellow-rumped Warbler", "Black-throated Gray Warbler", "Townsend's Warbler", "Hermit Warbler", "Wilson's Warbler", "MacGillivray's Warbler", "Common Yellowthroat", "Yellow-breasted Chat"]
+   },
+   {
+    "title": "Flycatchers and vireos",
+    "species": ["Western Kingbird", "Cassin's Kingbird", "Ash-throated Flycatcher", "Western Wood-Pewee", "Olive-sided Flycatcher", "Western Flycatcher", "Hammond's Flycatcher", "Dusky Flycatcher", "Gray Flycatcher", "Willow Flycatcher", "Western Warbling Vireo", "Cassin's Vireo"]
+   },
+   {
+    "title": "Sparrows and finches",
+    "species": ["Chipping Sparrow", "Brewer's Sparrow", "Lark Sparrow", "Black-chinned Sparrow", "White-crowned Sparrow", "Pine Siskin", "Lawrence's Goldfinch"]
+   },
+   {
+    "title": "Swifts, swallows, hummingbirds and thrushes",
+    "species": ["Vaux's Swift", "White-throated Swift", "Violet-green Swallow", "Tree Swallow", "Cliff Swallow", "Barn Swallow", "Northern Rough-winged Swallow", "Rufous Hummingbird", "Calliope Hummingbird", "Black-chinned Hummingbird", "Swainson's Thrush"]
+   }
+  ],
+  "sources": [
+   {
+    "label": "Natural History Museum",
+    "url": "https://nhm.org/stories/fly-bird-migration-super-highway-bear-divide-banding-station"
+   },
+   {
+    "label": "season dates, California Curated",
+    "url": "https://californiacurated.substack.com/p/feathers-on-the-flyway-unraveling-aa3"
+   }
+  ]
+ },
+ {
+  "name": "Desert migrants at Big Morongo Canyon",
+  "when": "April to mid-May",
+  "drive": "About 2 hours",
+  "longDrive": true,
+  "seasons": [
+   [3, 4.5]
+  ],
+  "best": [
+   [3.4, 4.3]
+  ],
+  "about": "A green oasis in dry country, so tired migrants concentrate in it.",
+  "tip": "Go early, before the heat.",
+  "groups": [
+   {
+    "title": "Breeding or resident",
+    "species": ["Vermilion Flycatcher", "Summer Tanager", "Yellow-breasted Chat", "Brown-crested Flycatcher", "Bell's Vireo", "Hooded Oriole", "Scott's Oriole", "Phainopepla", "Verdin", "Ladder-backed Woodpecker", "Nuttall's Woodpecker", "Oak Titmouse", "Gambel's Quail", "Costa's Hummingbird", "Virginia Rail"]
+   },
+   {
+    "title": "Migrant warblers",
+    "species": ["Orange-crowned Warbler", "Nashville Warbler", "Northern Yellow Warbler", "Yellow-rumped Warbler", "Black-throated Gray Warbler", "Townsend's Warbler", "Hermit Warbler", "Wilson's Warbler", "MacGillivray's Warbler"]
+   },
+   {
+    "title": "Other migrants",
+    "species": ["Western Tanager", "Lazuli Bunting", "Black-headed Grosbeak", "Bullock's Oriole", "Western Warbling Vireo", "Cassin's Vireo", "Western Flycatcher", "Hammond's Flycatcher", "Gray Flycatcher", "Olive-sided Flycatcher", "Swainson's Thrush"]
+   }
+  ],
+  "sources": []
+ },
+ {
+  "name": "Terns and skimmers at Bolsa Chica",
+  "when": "April to August, best May to July",
+  "drive": "About an hour",
+  "longDrive": false,
+  "seasons": [
+   [3, 8]
+  ],
+  "best": [
+   [4, 7]
+  ],
+  "about": "Noisy nesting colonies, courtship feeding and chicks.",
+  "tip": "Watch from the boardwalk and trails.",
+  "groups": [
+   {
+    "title": "Terns and skimmers",
+    "species": ["Elegant Tern", "Royal Tern", "Caspian Tern", "Forster's Tern", "Least Tern", "Gull-billed Tern", "Black Skimmer"]
+   },
+   {
+    "title": "Nesting shorebirds",
+    "species": ["Black-necked Stilt", "American Avocet", "Snowy Plover", "Killdeer"]
+   },
+   {
+    "title": "Herons, rails and others",
+    "species": ["Great Blue Heron", "Great Egret", "Snowy Egret", "Reddish Egret", "Black-crowned Night Heron", "Ridgway's Rail", "Brown Pelican", "Double-crested Cormorant", "Osprey", "Savannah Sparrow"]
+   }
+  ],
+  "sources": []
+ },
+ {
+  "name": "Mountain birds in the San Gabriels",
+  "when": "June to August",
+  "drive": "1 to 1.5 hours",
+  "longDrive": true,
+  "seasons": [
+   [5, 8]
+  ],
+  "best": [
+   [5, 7]
+  ],
+  "about": "Breeding birds of the high pines, while the lowlands are quiet.",
+  "tip": "Check road and fire closures before you leave.",
+  "groups": [
+   {
+    "title": "Woodpeckers",
+    "species": ["White-headed Woodpecker", "Williamson's Sapsucker", "Red-breasted Sapsucker", "Hairy Woodpecker", "Acorn Woodpecker", "Northern Flicker"]
+   },
+   {
+    "title": "Pine forest birds",
+    "species": ["Mountain Chickadee", "Pygmy Nuthatch", "White-breasted Nuthatch", "Red-breasted Nuthatch", "Brown Creeper", "Steller's Jay", "Clark's Nutcracker", "Townsend's Solitaire", "Western Bluebird", "Dark-eyed Junco", "Fox Sparrow", "Green-tailed Towhee", "Cassin's Finch", "Purple Finch", "Red Crossbill", "Mountain Quail", "Band-tailed Pigeon"]
+   },
+   {
+    "title": "Summer visitors",
+    "species": ["Western Tanager", "Black-throated Gray Warbler", "Olive-sided Flycatcher", "Western Wood-Pewee", "Dusky Flycatcher", "Violet-green Swallow", "Calliope Hummingbird", "Rufous Hummingbird", "Black Swift"]
+   },
+   {
+    "title": "After dark",
+    "species": ["Flammulated Owl", "Northern Saw-whet Owl", "Spotted Owl", "Northern Pygmy-Owl", "Common Poorwill"]
+   }
+  ],
+  "sources": []
+ },
+ {
+  "name": "Phalaropes at Mono Lake",
+  "when": "July to August",
+  "drive": "5 to 6 hours",
+  "longDrive": true,
+  "seasons": [
+   [6, 8]
+  ],
+  "best": [
+   [6.3, 8]
+  ],
+  "about": "Huge flocks fatten up on the lake before flying south, wheeling like smoke over the water.",
+  "tip": "Best as an overnight trip.",
+  "groups": [
+   {
+    "title": "Phalaropes",
+    "species": ["Wilson's Phalarope", "Red-necked Phalarope", "Red Phalarope"]
+   },
+   {
+    "title": "On and around the lake",
+    "species": ["Eared Grebe", "California Gull", "American Avocet", "Black-necked Stilt", "Snowy Plover", "Least Sandpiper", "Western Sandpiper", "Osprey"]
+   },
+   {
+    "title": "Sagebrush nearby",
+    "species": ["Sage Thrasher", "Brewer's Sparrow", "Green-tailed Towhee", "Violet-green Swallow", "Pinyon Jay", "Greater Sage-Grouse"]
+   }
+  ],
+  "sources": []
+ },
+ {
+  "name": "Shorebirds on the lower LA River",
+  "when": "July to October",
+  "drive": "About 45 minutes",
+  "longDrive": false,
+  "seasons": [
+   [6, 10]
+  ],
+  "best": [
+   [7, 9]
+  ],
+  "about": "Fall migration starts in midsummer. Sandpipers and stilts feed in the shallow sheet of water.",
+  "tip": "Ballona is a good alternative at the same time.",
+  "groups": [
+   {
+    "title": "Regular shorebirds",
+    "species": ["Black-necked Stilt", "American Avocet", "Western Sandpiper", "Least Sandpiper", "Long-billed Dowitcher", "Short-billed Dowitcher", "Greater Yellowlegs", "Lesser Yellowlegs", "Semipalmated Plover", "Black-bellied Plover", "Killdeer", "Spotted Sandpiper", "Dunlin", "Prairie Willet", "Wilson's Phalarope", "Red-necked Phalarope"]
+   },
+   {
+    "title": "Scarcer shorebirds",
+    "species": ["Baird's Sandpiper", "Pectoral Sandpiper", "Semipalmated Sandpiper", "Solitary Sandpiper", "Stilt Sandpiper", "Ruff", "Pacific Golden-Plover", "American Golden-Plover"]
+   }
+  ],
+  "sources": []
+ },
+ {
+  "name": "Vaux's swifts at dusk downtown",
+  "when": "September",
+  "drive": "About 40 minutes",
+  "longDrive": false,
+  "seasons": [
+   [8, 9.3]
+  ],
+  "best": [
+   [8.2, 9]
+  ],
+  "about": "Migrating swifts sometimes swirl into an old chimney by the thousand at sunset.",
+  "tip": "The roost moves between years. Look for current reports.",
+  "groups": [
+   {
+    "title": "Swifts",
+    "species": ["Vaux's Swift", "White-throated Swift"]
+   },
+   {
+    "title": "Hunting the flock",
+    "species": ["Peregrine Falcon", "Cooper's Hawk", "Merlin", "American Crow", "Common Raven"]
+   }
+  ],
+  "sources": []
+ },
+ {
+  "name": "Coastal rarities",
+  "when": "September to October",
+  "drive": "Local and up the coast",
+  "longDrive": false,
+  "seasons": [
+   [8, 10]
+  ],
+  "best": [
+   [8.3, 10]
+  ],
+  "about": "Off-course eastern and northern birds turn up in coastal parks.",
+  "tip": "eBird rare bird alerts for LA County do most of the finding.",
+  "groups": [
+   {
+    "title": "Eastern warblers",
+    "species": ["Blackpoll Warbler", "Palm Warbler", "Tennessee Warbler", "American Redstart", "Black-and-white Warbler", "Chestnut-sided Warbler", "Magnolia Warbler", "Blackburnian Warbler", "Bay-breasted Warbler", "Black-throated Blue Warbler", "Black-throated Green Warbler", "Northern Parula", "Prairie Warbler", "Northern Waterthrush", "Ovenbird"]
+   },
+   {
+    "title": "Other strays",
+    "species": ["Tropical Kingbird", "Rose-breasted Grosbeak", "Indigo Bunting", "Dickcissel", "Bobolink", "Orchard Oriole", "Baltimore Oriole", "Clay-colored Sparrow", "Red-throated Pipit", "Red-eyed Vireo", "Philadelphia Vireo", "Summer Tanager"]
+   }
+  ],
+  "sources": []
+ }
+]

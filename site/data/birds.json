@@ -1,0 +1,2414 @@
+[
+ {
+  "name": "Abert's Towhee",
+  "guide_url": "https://www.allaboutbirds.org/guide/Aberts_Towhee",
+  "ebird_code": "abetow",
+  "photo_key": "422611085",
+  "photo_url": "https://static.avicommons.org/abetow-422611085-480.jpg",
+  "photographer": "Tom Dudones",
+  "license_raw": "CC BY-NC 2.5"
+ },
+ {
+  "name": "Acorn Woodpecker",
+  "guide_url": "https://www.allaboutbirds.org/guide/Acorn_Woodpecker",
+  "ebird_code": "acowoo",
+  "photo_key": "339595280",
+  "photo_url": "https://static.avicommons.org/acowoo-339595280-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 2.0"
+ },
+ {
+  "name": "Allen's Hummingbird",
+  "guide_url": "https://www.allaboutbirds.org/guide/Allens_Hummingbird",
+  "ebird_code": "allhum",
+  "photo_key": "355302935",
+  "photo_url": "https://static.avicommons.org/allhum-355302935-480.jpg",
+  "photographer": "Grigory Heaton",
+  "license_raw": "CC BY-NC 4.0"
+ },
+ {
+  "name": "American Avocet",
+  "guide_url": "https://www.allaboutbirds.org/guide/American_Avocet",
+  "ebird_code": "ameavo",
+  "photo_key": "339540045",
+  "photo_url": "https://static.avicommons.org/ameavo-339540045-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 2.0"
+ },
+ {
+  "name": "American Coot",
+  "guide_url": "https://www.allaboutbirds.org/guide/American_Coot",
+  "ebird_code": "y00475",
+  "photo_key": "339539856",
+  "photo_url": "https://static.avicommons.org/y00475-339539856-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 4.0"
+ },
+ {
+  "name": "American Crow",
+  "guide_url": "https://www.allaboutbirds.org/guide/American_Crow",
+  "ebird_code": "amecro",
+  "photo_key": "339534323",
+  "photo_url": "https://static.avicommons.org/amecro-339534323-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "cc0"
+ },
+ {
+  "name": "American Golden-Plover",
+  "guide_url": "https://www.allaboutbirds.org/guide/American_Golden-Plover",
+  "ebird_code": "amgplo",
+  "photo_key": "68141939",
+  "photo_url": "https://static.avicommons.org/amgplo-68141939-480.jpg",
+  "photographer": "doug_clarke",
+  "license_raw": "cc-by-nc"
+ },
+ {
+  "name": "American Kestrel",
+  "guide_url": "https://www.allaboutbirds.org/guide/American_Kestrel",
+  "ebird_code": "amekes",
+  "photo_key": "339455397",
+  "photo_url": "https://static.avicommons.org/amekes-339455397-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 3.0"
+ },
+ {
+  "name": "American Pipit",
+  "guide_url": "https://www.allaboutbirds.org/guide/American_Pipit",
+  "ebird_code": "amepip",
+  "photo_key": "345313334",
+  "photo_url": "https://static.avicommons.org/amepip-345313334-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 2.0"
+ },
+ {
+  "name": "American Redstart",
+  "guide_url": "https://www.allaboutbirds.org/guide/American_Redstart",
+  "ebird_code": "amered",
+  "photo_key": "339600708",
+  "photo_url": "https://static.avicommons.org/amered-339600708-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 2.0"
+ },
+ {
+  "name": "American White Pelican",
+  "guide_url": "https://www.allaboutbirds.org/guide/American_White_Pelican",
+  "ebird_code": "amwpel",
+  "photo_key": "376527241",
+  "photo_url": "https://static.avicommons.org/amwpel-376527241-480.jpg",
+  "photographer": "Christian Nunes",
+  "license_raw": "CC BY-NC 2.0"
+ },
+ {
+  "name": "American Wigeon",
+  "guide_url": "https://www.allaboutbirds.org/guide/American_Wigeon",
+  "ebird_code": "amewig",
+  "photo_key": "374492146",
+  "photo_url": "https://static.avicommons.org/amewig-374492146-480.jpg",
+  "photographer": "cathywall",
+  "license_raw": "cc-by-nc"
+ },
+ {
+  "name": "Anna's Hummingbird",
+  "guide_url": "https://www.allaboutbirds.org/guide/Annas_Hummingbird",
+  "ebird_code": "annhum",
+  "photo_key": "76154878",
+  "photo_url": "https://static.avicommons.org/annhum-76154878-480.jpg",
+  "photographer": "Bridget Spencer",
+  "license_raw": "cc-by-nc"
+ },
+ {
+  "name": "Ash-throated Flycatcher",
+  "guide_url": "https://www.allaboutbirds.org/guide/Ash-throated_Flycatcher",
+  "ebird_code": "astfly",
+  "photo_key": "BfrIAwRasIVRvxqs",
+  "photo_url": "https://static.avicommons.org/astfly-BfrIAwRasIVRvxqs-480.jpg",
+  "photographer": "docentjoyce on Flickr",
+  "license_raw": "CC BY 2.0"
+ },
+ {
+  "name": "Baird's Sandpiper",
+  "guide_url": "https://www.allaboutbirds.org/guide/Bairds_Sandpiper",
+  "ebird_code": "baisan",
+  "photo_key": "446142166",
+  "photo_url": "https://static.avicommons.org/baisan-446142166-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 2.0"
+ },
+ {
+  "name": "Baltimore Oriole",
+  "guide_url": "https://www.allaboutbirds.org/guide/Baltimore_Oriole",
+  "ebird_code": "balori",
+  "photo_key": "339534144",
+  "photo_url": "https://static.avicommons.org/balori-339534144-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 3.0"
+ },
+ {
+  "name": "Band-tailed Pigeon",
+  "guide_url": "https://www.allaboutbirds.org/guide/Band-tailed_Pigeon",
+  "ebird_code": "batpig1",
+  "photo_key": "358848698",
+  "photo_url": "https://static.avicommons.org/batpig1-358848698-480.jpg",
+  "photographer": "Jon Pleizier",
+  "license_raw": "CC BY-NC 2.0"
+ },
+ {
+  "name": "Barn Swallow",
+  "guide_url": "https://www.allaboutbirds.org/guide/Barn_Swallow",
+  "ebird_code": "barswa",
+  "photo_key": "301375722",
+  "photo_url": "https://static.avicommons.org/barswa-301375722-480.jpg",
+  "photographer": "Andrea Carpio",
+  "license_raw": "CC BY-NC 2.5"
+ },
+ {
+  "name": "Bay-breasted Warbler",
+  "guide_url": "https://www.allaboutbirds.org/guide/Bay-breasted_Warbler",
+  "ebird_code": "babwar",
+  "photo_key": "339455515",
+  "photo_url": "https://static.avicommons.org/babwar-339455515-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 3.0"
+ },
+ {
+  "name": "Bell's Vireo",
+  "guide_url": "https://www.allaboutbirds.org/guide/Bells_Vireo",
+  "ebird_code": "belvir",
+  "photo_key": "339580952",
+  "photo_url": "https://static.avicommons.org/belvir-339580952-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 2.0"
+ },
+ {
+  "name": "Black Oystercatcher",
+  "guide_url": "https://www.allaboutbirds.org/guide/Black_Oystercatcher",
+  "ebird_code": "blkoys",
+  "photo_key": "321248110",
+  "photo_url": "https://static.avicommons.org/blkoys-321248110-480.jpg",
+  "photographer": "cassiia",
+  "license_raw": "CC BY-NC 3.0"
+ },
+ {
+  "name": "Black Phoebe",
+  "guide_url": "https://www.allaboutbirds.org/guide/Black_Phoebe",
+  "ebird_code": "blkpho",
+  "photo_key": "181918643",
+  "photo_url": "https://static.avicommons.org/blkpho-181918643-480.jpg",
+  "photographer": "drawstigers",
+  "license_raw": "cc-by-nc"
+ },
+ {
+  "name": "Black Scoter",
+  "guide_url": "https://www.allaboutbirds.org/guide/Black_Scoter",
+  "ebird_code": "blksco2",
+  "photo_key": "29388209",
+  "photo_url": "https://static.avicommons.org/blksco2-29388209-480.jpg",
+  "photographer": "Greg Lasley",
+  "license_raw": "CC BY-NC 2.0"
+ },
+ {
+  "name": "Black Skimmer",
+  "guide_url": "https://www.allaboutbirds.org/guide/Black_Skimmer",
+  "ebird_code": "blkski",
+  "photo_key": "38735585",
+  "photo_url": "https://static.avicommons.org/blkski-38735585-480.jpg",
+  "photographer": "Eric Carpenter",
+  "license_raw": "CC BY-NC 4.0"
+ },
+ {
+  "name": "Black Swift",
+  "guide_url": "https://www.allaboutbirds.org/guide/Black_Swift",
+  "ebird_code": "blkswi",
+  "photo_key": "212185126",
+  "photo_url": "https://static.avicommons.org/blkswi-212185126-480.jpg",
+  "photographer": "Frank Lin",
+  "license_raw": "CC BY-NC 2.0"
+ },
+ {
+  "name": "Black Turnstone",
+  "guide_url": "https://www.allaboutbirds.org/guide/Black_Turnstone",
+  "ebird_code": "blktur",
+  "photo_key": "339601459",
+  "photo_url": "https://static.avicommons.org/blktur-339601459-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 2.0"
+ },
+ {
+  "name": "Black-and-white Warbler",
+  "guide_url": "https://www.allaboutbirds.org/guide/Black-and-white_Warbler",
+  "ebird_code": "bawwar",
+  "photo_key": "339593151",
+  "photo_url": "https://static.avicommons.org/bawwar-339593151-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 3.0"
+ },
+ {
+  "name": "Black-bellied Plover",
+  "guide_url": "https://www.allaboutbirds.org/guide/Black-bellied_Plover",
+  "ebird_code": "bkbplo",
+  "photo_key": "394120334",
+  "photo_url": "https://static.avicommons.org/bkbplo-394120334-480.jpg",
+  "photographer": "Mikhail Ezdakov",
+  "license_raw": "CC BY-NC 3.0"
+ },
+ {
+  "name": "Black-chinned Hummingbird",
+  "guide_url": "https://www.allaboutbirds.org/guide/Black-chinned_Hummingbird",
+  "ebird_code": "bkchum",
+  "photo_key": "191992077",
+  "photo_url": "https://static.avicommons.org/bkchum-191992077-480.jpg",
+  "photographer": "Ad Konings",
+  "license_raw": "cc-by-nc"
+ },
+ {
+  "name": "Black-chinned Sparrow",
+  "guide_url": "https://www.allaboutbirds.org/guide/Black-chinned_Sparrow",
+  "ebird_code": "bkcspa",
+  "photo_key": "339539668",
+  "photo_url": "https://static.avicommons.org/bkcspa-339539668-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 2.0"
+ },
+ {
+  "name": "Black-crowned Night Heron",
+  "guide_url": "https://www.allaboutbirds.org/guide/Black-crowned_Night_Heron",
+  "ebird_code": "bcnher",
+  "photo_key": "BWzzZO9DSEFsILjQ",
+  "photo_url": "https://static.avicommons.org/bcnher-BWzzZO9DSEFsILjQ-480.jpg",
+  "photographer": "DickDaniels",
+  "license_raw": "CC BY-SA 3.0"
+ },
+ {
+  "name": "Black-headed Grosbeak",
+  "guide_url": "https://www.allaboutbirds.org/guide/Black-headed_Grosbeak",
+  "ebird_code": "bkhgro",
+  "photo_key": "390443967",
+  "photo_url": "https://static.avicommons.org/bkhgro-390443967-480.jpg",
+  "photographer": "Andrew Thomas",
+  "license_raw": "CC BY-NC 2.0"
+ },
+ {
+  "name": "Black-necked Stilt",
+  "guide_url": "https://www.allaboutbirds.org/guide/Black-necked_Stilt",
+  "ebird_code": "bknsti",
+  "photo_key": "IaVkOpzyCI6DFSAn",
+  "photo_url": "https://static.avicommons.org/bknsti-IaVkOpzyCI6DFSAn-480.jpg",
+  "photographer": "Frank Schulenburg",
+  "license_raw": "CC BY-SA 3.0"
+ },
+ {
+  "name": "Black-tailed Gnatcatcher",
+  "guide_url": "https://www.allaboutbirds.org/guide/Black-tailed_Gnatcatcher",
+  "ebird_code": "bktgna",
+  "photo_key": "339539299",
+  "photo_url": "https://static.avicommons.org/bktgna-339539299-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 2.0"
+ },
+ {
+  "name": "Black-throated Blue Warbler",
+  "guide_url": "https://www.allaboutbirds.org/guide/Black-throated_Blue_Warbler",
+  "ebird_code": "btbwar",
+  "photo_key": "339608514",
+  "photo_url": "https://static.avicommons.org/btbwar-339608514-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 2.0"
+ },
+ {
+  "name": "Black-throated Gray Warbler",
+  "guide_url": "https://www.allaboutbirds.org/guide/Black-throated_Gray_Warbler",
+  "ebird_code": "btywar",
+  "photo_key": "186094643",
+  "photo_url": "https://static.avicommons.org/btywar-186094643-480.jpg",
+  "photographer": "Bridget Spencer",
+  "license_raw": "CC BY-NC 2.0"
+ },
+ {
+  "name": "Black-throated Green Warbler",
+  "guide_url": "https://www.allaboutbirds.org/guide/Black-throated_Green_Warbler",
+  "ebird_code": "btnwar",
+  "photo_key": "339455645",
+  "photo_url": "https://static.avicommons.org/btnwar-339455645-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 3.0"
+ },
+ {
+  "name": "Black-throated Sparrow",
+  "guide_url": "https://www.allaboutbirds.org/guide/Black-throated_Sparrow",
+  "ebird_code": "bktspa",
+  "photo_key": "339539479",
+  "photo_url": "https://static.avicommons.org/bktspa-339539479-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 2.5"
+ },
+ {
+  "name": "Blackburnian Warbler",
+  "guide_url": "https://www.allaboutbirds.org/guide/Blackburnian_Warbler",
+  "ebird_code": "bkbwar",
+  "photo_key": "339455589",
+  "photo_url": "https://static.avicommons.org/bkbwar-339455589-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 3.0"
+ },
+ {
+  "name": "Blackpoll Warbler",
+  "guide_url": "https://www.allaboutbirds.org/guide/Blackpoll_Warbler",
+  "ebird_code": "bkpwar",
+  "photo_key": "abB0p0cexDmdr4da",
+  "photo_url": "https://static.avicommons.org/bkpwar-abB0p0cexDmdr4da-480.jpg",
+  "photographer": "Cephas",
+  "license_raw": "CC BY-SA 3.0"
+ },
+ {
+  "name": "Blue Grosbeak",
+  "guide_url": "https://www.allaboutbirds.org/guide/Blue_Grosbeak",
+  "ebird_code": "blugrb1",
+  "photo_key": "371334319",
+  "photo_url": "https://static.avicommons.org/blugrb1-371334319-480.jpg",
+  "photographer": "guyincognito",
+  "license_raw": "cc-by-nc"
+ },
+ {
+  "name": "Blue-winged Teal",
+  "guide_url": "https://www.allaboutbirds.org/guide/Blue-winged_Teal",
+  "ebird_code": "buwtea",
+  "photo_key": "17202655",
+  "photo_url": "https://static.avicommons.org/buwtea-17202655-480.jpg",
+  "photographer": "brm85",
+  "license_raw": "CC BY-NC 2.5"
+ },
+ {
+  "name": "Bobolink",
+  "guide_url": "https://www.allaboutbirds.org/guide/Bobolink",
+  "ebird_code": "boboli",
+  "photo_key": "8092159",
+  "photo_url": "https://static.avicommons.org/boboli-8092159-480.jpg",
+  "photographer": "Shirley Zundell",
+  "license_raw": "CC BY 3.0"
+ },
+ {
+  "name": "Brandt's Cormorant",
+  "guide_url": "https://www.allaboutbirds.org/guide/Brandts_Cormorant",
+  "ebird_code": "bracor",
+  "photo_key": "438838608",
+  "photo_url": "https://static.avicommons.org/bracor-438838608-480.jpg",
+  "photographer": "hardcorelore",
+  "license_raw": "CC BY-NC 2.0"
+ },
+ {
+  "name": "Brant",
+  "guide_url": "https://www.allaboutbirds.org/guide/Brant",
+  "ebird_code": "brant",
+  "photo_key": "91930571",
+  "photo_url": "https://static.avicommons.org/brant-91930571-480.jpg",
+  "photographer": "Christoph Moning",
+  "license_raw": "cc-by"
+ },
+ {
+  "name": "Brewer's Sparrow",
+  "guide_url": "https://www.allaboutbirds.org/guide/Brewers_Sparrow",
+  "ebird_code": "brespa",
+  "photo_key": "441876499",
+  "photo_url": "https://static.avicommons.org/brespa-441876499-480.jpg",
+  "photographer": "Joseph Morlan",
+  "license_raw": "CC BY-SA 3.0"
+ },
+ {
+  "name": "Brown Booby",
+  "guide_url": "https://www.allaboutbirds.org/guide/Brown_Booby",
+  "ebird_code": "brnboo",
+  "photo_key": "339539236",
+  "photo_url": "https://static.avicommons.org/brnboo-339539236-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 3.0"
+ },
+ {
+  "name": "Brown Creeper",
+  "guide_url": "https://www.allaboutbirds.org/guide/Brown_Creeper",
+  "ebird_code": "brncre",
+  "photo_key": "219812163",
+  "photo_url": "https://static.avicommons.org/brncre-219812163-480.jpg",
+  "photographer": "mannac",
+  "license_raw": "CC BY-NC 3.0"
+ },
+ {
+  "name": "Brown Pelican",
+  "guide_url": "https://www.allaboutbirds.org/guide/Brown_Pelican",
+  "ebird_code": "brnpel",
+  "photo_key": "109169965",
+  "photo_url": "https://static.avicommons.org/brnpel-109169965-480.jpg",
+  "photographer": "panteonero1973",
+  "license_raw": "CC BY-NC 3.0"
+ },
+ {
+  "name": "Brown-crested Flycatcher",
+  "guide_url": "https://www.allaboutbirds.org/guide/Brown-crested_Flycatcher",
+  "ebird_code": "bncfly",
+  "photo_key": "66368934",
+  "photo_url": "https://static.avicommons.org/bncfly-66368934-480.jpg",
+  "photographer": "Roberto González",
+  "license_raw": "CC BY-NC 2.0"
+ },
+ {
+  "name": "Bufflehead",
+  "guide_url": "https://www.allaboutbirds.org/guide/Bufflehead",
+  "ebird_code": "buffle",
+  "photo_key": "402661663",
+  "photo_url": "https://static.avicommons.org/buffle-402661663-480.jpg",
+  "photographer": "jackbelleghem",
+  "license_raw": "CC BY-NC 3.0"
+ },
+ {
+  "name": "Bullock's Oriole",
+  "guide_url": "https://www.allaboutbirds.org/guide/Bullocks_Oriole",
+  "ebird_code": "bulori",
+  "photo_key": "6XopwXCcp34mYwZz",
+  "photo_url": "https://static.avicommons.org/bulori-6XopwXCcp34mYwZz-480.jpg",
+  "photographer": "Mike's Birds",
+  "license_raw": "CC BY-SA 2.0"
+ },
+ {
+  "name": "Burrowing Owl",
+  "guide_url": "https://www.allaboutbirds.org/guide/Burrowing_Owl",
+  "ebird_code": "burowl",
+  "photo_key": "136362132",
+  "photo_url": "https://static.avicommons.org/burowl-136362132-480.jpg",
+  "photographer": "Cole Gaerber",
+  "license_raw": "CC BY-NC 4.0"
+ },
+ {
+  "name": "Bushtit",
+  "guide_url": "https://www.allaboutbirds.org/guide/Bushtit",
+  "ebird_code": "bushti",
+  "photo_key": "339580975",
+  "photo_url": "https://static.avicommons.org/bushti-339580975-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 2.0"
+ },
+ {
+  "name": "Cackling Goose",
+  "guide_url": "https://www.allaboutbirds.org/guide/Cackling_Goose",
+  "ebird_code": "cacgoo1",
+  "photo_key": "242692534",
+  "photo_url": "https://static.avicommons.org/cacgoo1-242692534-480.jpg",
+  "photographer": "michieldewit",
+  "license_raw": "cc-by-nc"
+ },
+ {
+  "name": "Cactus Wren",
+  "guide_url": "https://www.allaboutbirds.org/guide/Cactus_Wren",
+  "ebird_code": "cacwre",
+  "photo_key": "341101647",
+  "photo_url": "https://static.avicommons.org/cacwre-341101647-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 2.5"
+ },
+ {
+  "name": "California Gnatcatcher",
+  "guide_url": "https://www.allaboutbirds.org/guide/California_Gnatcatcher",
+  "ebird_code": "calgna",
+  "photo_key": "366131644",
+  "photo_url": "https://static.avicommons.org/calgna-366131644-480.jpg",
+  "photographer": "Trent R. Stanley",
+  "license_raw": "cc-by-nc"
+ },
+ {
+  "name": "California Gull",
+  "guide_url": "https://www.allaboutbirds.org/guide/California_Gull",
+  "ebird_code": "calgul",
+  "photo_key": "395500787",
+  "photo_url": "https://static.avicommons.org/calgul-395500787-480.jpg",
+  "photographer": "Kathlin Simpkins",
+  "license_raw": "cc0"
+ },
+ {
+  "name": "California Scrub-Jay",
+  "guide_url": "https://www.allaboutbirds.org/guide/California_Scrub-Jay",
+  "ebird_code": "cowscj1",
+  "photo_key": "339618507",
+  "photo_url": "https://static.avicommons.org/cowscj1-339618507-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 2.0"
+ },
+ {
+  "name": "California Thrasher",
+  "guide_url": "https://www.allaboutbirds.org/guide/California_Thrasher",
+  "ebird_code": "calthr",
+  "photo_key": "194741620",
+  "photo_url": "https://static.avicommons.org/calthr-194741620-480.jpg",
+  "photographer": "Cindy Howland-Hodson",
+  "license_raw": "CC BY-NC 2.0"
+ },
+ {
+  "name": "California Towhee",
+  "guide_url": "https://www.allaboutbirds.org/guide/California_Towhee",
+  "ebird_code": "caltow",
+  "photo_key": "488381869",
+  "photo_url": "https://static.avicommons.org/caltow-488381869-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 2.0"
+ },
+ {
+  "name": "Calliope Hummingbird",
+  "guide_url": "https://www.allaboutbirds.org/guide/Calliope_Hummingbird",
+  "ebird_code": "calhum",
+  "photo_key": "88244733",
+  "photo_url": "https://static.avicommons.org/calhum-88244733-480.jpg",
+  "photographer": "Paul Pratt",
+  "license_raw": "CC BY-NC 2.0"
+ },
+ {
+  "name": "Canada Goose",
+  "guide_url": "https://www.allaboutbirds.org/guide/Canada_Goose",
+  "ebird_code": "cangoo",
+  "photo_key": "439449638",
+  "photo_url": "https://static.avicommons.org/cangoo-439449638-480.jpg",
+  "photographer": "Artemis De Laere",
+  "license_raw": "cc-by-nc"
+ },
+ {
+  "name": "Canvasback",
+  "guide_url": "https://www.allaboutbirds.org/guide/Canvasback",
+  "ebird_code": "canvas",
+  "photo_key": "HJ0EYakeTZwjZb5n",
+  "photo_url": "https://static.avicommons.org/canvas-HJ0EYakeTZwjZb5n-480.jpg",
+  "photographer": "Frank Schulenburg",
+  "license_raw": "CC BY-SA 3.0"
+ },
+ {
+  "name": "Caspian Tern",
+  "guide_url": "https://www.allaboutbirds.org/guide/Caspian_Tern",
+  "ebird_code": "caster1",
+  "photo_key": "FfF9FARHUMepsfa2",
+  "photo_url": "https://static.avicommons.org/caster1-FfF9FARHUMepsfa2-480.jpg",
+  "photographer": "Frans Vandewalle",
+  "license_raw": "CC BY-NC 2.0"
+ },
+ {
+  "name": "Cassin's Auklet",
+  "guide_url": "https://www.allaboutbirds.org/guide/Cassins_Auklet",
+  "ebird_code": "casauk",
+  "photo_key": "428435331",
+  "photo_url": "https://static.avicommons.org/casauk-428435331-480.jpg",
+  "photographer": "RJ Baltierra",
+  "license_raw": "CC BY-NC 3.0"
+ },
+ {
+  "name": "Cassin's Finch",
+  "guide_url": "https://www.allaboutbirds.org/guide/Cassins_Finch",
+  "ebird_code": "casfin",
+  "photo_key": "iir0hRA23S9jpJqd",
+  "photo_url": "https://static.avicommons.org/casfin-iir0hRA23S9jpJqd-480.jpg",
+  "photographer": "http://www.naturespicsonline.com/",
+  "license_raw": "CC BY-SA 3.0"
+ },
+ {
+  "name": "Cassin's Kingbird",
+  "guide_url": "https://www.allaboutbirds.org/guide/Cassins_Kingbird",
+  "ebird_code": "caskin",
+  "photo_key": "339539633",
+  "photo_url": "https://static.avicommons.org/caskin-339539633-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 3.0"
+ },
+ {
+  "name": "Cassin's Vireo",
+  "guide_url": "https://www.allaboutbirds.org/guide/Cassins_Vireo",
+  "ebird_code": "casvir",
+  "photo_key": "50546741",
+  "photo_url": "https://static.avicommons.org/casvir-50546741-480.jpg",
+  "photographer": "Bridget Spencer",
+  "license_raw": "CC BY-NC 2.0"
+ },
+ {
+  "name": "Cedar Waxwing",
+  "guide_url": "https://www.allaboutbirds.org/guide/Cedar_Waxwing",
+  "ebird_code": "cedwax",
+  "photo_key": "339610702",
+  "photo_url": "https://static.avicommons.org/cedwax-339610702-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 2.0"
+ },
+ {
+  "name": "Chestnut-sided Warbler",
+  "guide_url": "https://www.allaboutbirds.org/guide/Chestnut-sided_Warbler",
+  "ebird_code": "chswar",
+  "photo_key": "309747567",
+  "photo_url": "https://static.avicommons.org/chswar-309747567-480.jpg",
+  "photographer": "jtajax",
+  "license_raw": "CC BY-NC 3.0"
+ },
+ {
+  "name": "Chipping Sparrow",
+  "guide_url": "https://www.allaboutbirds.org/guide/Chipping_Sparrow",
+  "ebird_code": "chispa",
+  "photo_key": "2883290",
+  "photo_url": "https://static.avicommons.org/chispa-2883290-480.jpg",
+  "photographer": "Greg Lasley",
+  "license_raw": "CC BY-NC 3.0"
+ },
+ {
+  "name": "Cinnamon Teal",
+  "guide_url": "https://www.allaboutbirds.org/guide/Cinnamon_Teal",
+  "ebird_code": "cintea",
+  "photo_key": "169257315",
+  "photo_url": "https://static.avicommons.org/cintea-169257315-480.jpg",
+  "photographer": "Mariano Fernández Kloster",
+  "license_raw": "CC BY-NC 2.0"
+ },
+ {
+  "name": "Clark's Grebe",
+  "guide_url": "https://www.allaboutbirds.org/guide/Clarks_Grebe",
+  "ebird_code": "clagre",
+  "photo_key": "244752349",
+  "photo_url": "https://static.avicommons.org/clagre-244752349-480.jpg",
+  "photographer": "sbaxter",
+  "license_raw": "CC BY-NC 3.0"
+ },
+ {
+  "name": "Clark's Nutcracker",
+  "guide_url": "https://www.allaboutbirds.org/guide/Clarks_Nutcracker",
+  "ebird_code": "clanut",
+  "photo_key": "316891190",
+  "photo_url": "https://static.avicommons.org/clanut-316891190-480.jpg",
+  "photographer": "David Chernack",
+  "license_raw": "cc-by-nc"
+ },
+ {
+  "name": "Clay-colored Sparrow",
+  "guide_url": "https://www.allaboutbirds.org/guide/Clay-colored_Sparrow",
+  "ebird_code": "clcspa",
+  "photo_key": "128677751",
+  "photo_url": "https://static.avicommons.org/clcspa-128677751-480.jpg",
+  "photographer": "Sophia Sperduto",
+  "license_raw": "CC BY-NC 2.0"
+ },
+ {
+  "name": "Cliff Swallow",
+  "guide_url": "https://www.allaboutbirds.org/guide/Cliff_Swallow",
+  "ebird_code": "cliswa",
+  "photo_key": "369174157",
+  "photo_url": "https://static.avicommons.org/cliswa-369174157-480.jpg",
+  "photographer": "Ad Konings",
+  "license_raw": "CC BY-NC 2.0"
+ },
+ {
+  "name": "Common Gallinule",
+  "guide_url": "https://www.allaboutbirds.org/guide/Common_Gallinule",
+  "ebird_code": "comgal1",
+  "photo_key": "30905992",
+  "photo_url": "https://static.avicommons.org/comgal1-30905992-480.jpg",
+  "photographer": "uzun",
+  "license_raw": "CC BY-NC 4.0"
+ },
+ {
+  "name": "Common Goldeneye",
+  "guide_url": "https://www.allaboutbirds.org/guide/Common_Goldeneye",
+  "ebird_code": "comgol",
+  "photo_key": "248120204",
+  "photo_url": "https://static.avicommons.org/comgol-248120204-480.jpg",
+  "photographer": "brian stahls",
+  "license_raw": "CC BY-NC 2.0"
+ },
+ {
+  "name": "Common Loon",
+  "guide_url": "https://www.allaboutbirds.org/guide/Common_Loon",
+  "ebird_code": "comloo",
+  "photo_key": "133220928",
+  "photo_url": "https://static.avicommons.org/comloo-133220928-480.jpg",
+  "photographer": "waiken",
+  "license_raw": "CC BY-NC 2.0"
+ },
+ {
+  "name": "Common Merganser",
+  "guide_url": "https://www.allaboutbirds.org/guide/Common_Merganser",
+  "ebird_code": "commer",
+  "photo_key": "369390008",
+  "photo_url": "https://static.avicommons.org/commer-369390008-480.jpg",
+  "photographer": "Chris Fisher",
+  "license_raw": "CC BY-NC 2.0"
+ },
+ {
+  "name": "Common Murre",
+  "guide_url": "https://www.allaboutbirds.org/guide/Common_Murre",
+  "ebird_code": "commur",
+  "photo_key": "296032150",
+  "photo_url": "https://static.avicommons.org/commur-296032150-480.jpg",
+  "photographer": "Thorsten Stegmann",
+  "license_raw": "CC BY-NC 2.5"
+ },
+ {
+  "name": "Common Poorwill",
+  "guide_url": "https://www.allaboutbirds.org/guide/Common_Poorwill",
+  "ebird_code": "compoo",
+  "photo_key": "339539681",
+  "photo_url": "https://static.avicommons.org/compoo-339539681-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 4.0"
+ },
+ {
+  "name": "Common Raven",
+  "guide_url": "https://www.allaboutbirds.org/guide/Common_Raven",
+  "ebird_code": "comrav",
+  "photo_key": "339534100",
+  "photo_url": "https://static.avicommons.org/comrav-339534100-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 4.0"
+ },
+ {
+  "name": "Common Yellowthroat",
+  "guide_url": "https://www.allaboutbirds.org/guide/Common_Yellowthroat",
+  "ebird_code": "comyel",
+  "photo_key": "339455534",
+  "photo_url": "https://static.avicommons.org/comyel-339455534-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 2.0"
+ },
+ {
+  "name": "Cooper's Hawk",
+  "guide_url": "https://www.allaboutbirds.org/guide/Coopers_Hawk",
+  "ebird_code": "coohaw",
+  "photo_key": "432024135",
+  "photo_url": "https://static.avicommons.org/coohaw-432024135-480.jpg",
+  "photographer": "Derek Spencer",
+  "license_raw": "CC BY 3.0"
+ },
+ {
+  "name": "Costa's Hummingbird",
+  "guide_url": "https://www.allaboutbirds.org/guide/Costas_Hummingbird",
+  "ebird_code": "coshum",
+  "photo_key": "30337574",
+  "photo_url": "https://static.avicommons.org/coshum-30337574-480.jpg",
+  "photographer": "Bill Levine",
+  "license_raw": "cc-by-nc"
+ },
+ {
+  "name": "Dark-eyed Junco",
+  "guide_url": "https://www.allaboutbirds.org/guide/Dark-eyed_Junco",
+  "ebird_code": "daejun",
+  "photo_key": "339456305",
+  "photo_url": "https://static.avicommons.org/daejun-339456305-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 3.0"
+ },
+ {
+  "name": "Dickcissel",
+  "guide_url": "https://www.allaboutbirds.org/guide/Dickcissel",
+  "ebird_code": "dickci",
+  "photo_key": "339600330",
+  "photo_url": "https://static.avicommons.org/dickci-339600330-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 3.0"
+ },
+ {
+  "name": "Double-crested Cormorant",
+  "guide_url": "https://www.allaboutbirds.org/guide/Double-crested_Cormorant",
+  "ebird_code": "doccor",
+  "photo_key": "182713821",
+  "photo_url": "https://static.avicommons.org/doccor-182713821-480.jpg",
+  "photographer": "José Antonio Linage Espinosa",
+  "license_raw": "CC BY-NC 3.0"
+ },
+ {
+  "name": "Dunlin",
+  "guide_url": "https://www.allaboutbirds.org/guide/Dunlin",
+  "ebird_code": "dunlin",
+  "photo_key": "279003291",
+  "photo_url": "https://static.avicommons.org/dunlin-279003291-480.jpg",
+  "photographer": "Ad Konings",
+  "license_raw": "CC BY-NC 4.0"
+ },
+ {
+  "name": "Dusky Flycatcher",
+  "guide_url": "https://www.allaboutbirds.org/guide/Dusky_Flycatcher",
+  "ebird_code": "dusfly",
+  "photo_key": "45548794",
+  "photo_url": "https://static.avicommons.org/dusfly-45548794-480.jpg",
+  "photographer": "Terry Sohl",
+  "license_raw": "CC BY-NC 3.0"
+ },
+ {
+  "name": "Eared Grebe",
+  "guide_url": "https://www.allaboutbirds.org/guide/Eared_Grebe",
+  "ebird_code": "eargre",
+  "photo_key": "241724727",
+  "photo_url": "https://static.avicommons.org/eargre-241724727-480.jpg",
+  "photographer": "Юрий Носков",
+  "license_raw": "CC0 2.5"
+ },
+ {
+  "name": "Elegant Tern",
+  "guide_url": "https://www.allaboutbirds.org/guide/Elegant_Tern",
+  "ebird_code": "eleter1",
+  "photo_key": "tWHEasg1gYPkvSTC",
+  "photo_url": "https://static.avicommons.org/eleter1-tWHEasg1gYPkvSTC-480.jpg",
+  "photographer": "Mick Thompson",
+  "license_raw": "CC BY-NC 2.0"
+ },
+ {
+  "name": "Eurasian Wigeon",
+  "guide_url": "https://www.allaboutbirds.org/guide/Eurasian_Wigeon",
+  "ebird_code": "eurwig",
+  "photo_key": "14976030",
+  "photo_url": "https://static.avicommons.org/eurwig-14976030-480.jpg",
+  "photographer": "M. Goff",
+  "license_raw": "CC BY-NC-SA 2.0"
+ },
+ {
+  "name": "Ferruginous Hawk",
+  "guide_url": "https://www.allaboutbirds.org/guide/Ferruginous_Hawk",
+  "ebird_code": "ferhaw",
+  "photo_key": "349756544",
+  "photo_url": "https://static.avicommons.org/ferhaw-349756544-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 4.0"
+ },
+ {
+  "name": "Flammulated Owl",
+  "guide_url": "https://www.allaboutbirds.org/guide/Flammulated_Owl",
+  "ebird_code": "flaowl",
+  "photo_key": "439702393",
+  "photo_url": "https://static.avicommons.org/flaowl-439702393-480.jpg",
+  "photographer": "mickeydylan",
+  "license_raw": "cc-by-nc"
+ },
+ {
+  "name": "Forster's Tern",
+  "guide_url": "https://www.allaboutbirds.org/guide/Forsters_Tern",
+  "ebird_code": "forter",
+  "photo_key": "208085206",
+  "photo_url": "https://static.avicommons.org/forter-208085206-480.jpg",
+  "photographer": "Ad Konings",
+  "license_raw": "CC BY-NC 2.0"
+ },
+ {
+  "name": "Fox Sparrow",
+  "guide_url": "https://www.allaboutbirds.org/guide/Fox_Sparrow",
+  "ebird_code": "foxspa",
+  "photo_key": "339449075",
+  "photo_url": "https://static.avicommons.org/foxspa-339449075-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 3.0"
+ },
+ {
+  "name": "Gadwall",
+  "guide_url": "https://www.allaboutbirds.org/guide/Gadwall",
+  "ebird_code": "gadwal",
+  "photo_key": "175540266",
+  "photo_url": "https://static.avicommons.org/gadwal-175540266-480.jpg",
+  "photographer": "Craig Chaddock",
+  "license_raw": "CC BY-NC 2.5"
+ },
+ {
+  "name": "Gambel's Quail",
+  "guide_url": "https://www.allaboutbirds.org/guide/Gambels_Quail",
+  "ebird_code": "gamqua",
+  "photo_key": "106752779",
+  "photo_url": "https://static.avicommons.org/gamqua-106752779-480.jpg",
+  "photographer": "Gordon Karre",
+  "license_raw": "CC BY-NC 3.0"
+ },
+ {
+  "name": "Golden-crowned Sparrow",
+  "guide_url": "https://www.allaboutbirds.org/guide/Golden-crowned_Sparrow",
+  "ebird_code": "gocspa",
+  "photo_key": "417066179",
+  "photo_url": "https://static.avicommons.org/gocspa-417066179-480.jpg",
+  "photographer": "colocritters",
+  "license_raw": "CC BY-NC 2.0"
+ },
+ {
+  "name": "Gray Flycatcher",
+  "guide_url": "https://www.allaboutbirds.org/guide/Gray_Flycatcher",
+  "ebird_code": "gryfly",
+  "photo_key": "339540802",
+  "photo_url": "https://static.avicommons.org/gryfly-339540802-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 3.0"
+ },
+ {
+  "name": "Great Blue Heron",
+  "guide_url": "https://www.allaboutbirds.org/guide/Great_Blue_Heron",
+  "ebird_code": "grbher3",
+  "photo_key": "339448367",
+  "photo_url": "https://static.avicommons.org/grbher3-339448367-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 2.0"
+ },
+ {
+  "name": "Great Egret",
+  "guide_url": "https://www.allaboutbirds.org/guide/Great_Egret",
+  "ebird_code": "greegr",
+  "photo_key": "339455578",
+  "photo_url": "https://static.avicommons.org/greegr-339455578-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 4.0"
+ },
+ {
+  "name": "Great Horned Owl",
+  "guide_url": "https://www.allaboutbirds.org/guide/Great_Horned_Owl",
+  "ebird_code": "grhowl",
+  "photo_key": "339581682",
+  "photo_url": "https://static.avicommons.org/grhowl-339581682-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 3.0"
+ },
+ {
+  "name": "Greater Roadrunner",
+  "guide_url": "https://www.allaboutbirds.org/guide/Greater_Roadrunner",
+  "ebird_code": "greroa",
+  "photo_key": "339581360",
+  "photo_url": "https://static.avicommons.org/greroa-339581360-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 3.0"
+ },
+ {
+  "name": "Greater Sage-Grouse",
+  "guide_url": "https://www.allaboutbirds.org/guide/Greater_Sage-Grouse",
+  "ebird_code": "saggro",
+  "photo_key": "296901858",
+  "photo_url": "https://static.avicommons.org/saggro-296901858-480.jpg",
+  "photographer": "birder93",
+  "license_raw": "cc-by-nc"
+ },
+ {
+  "name": "Greater Scaup",
+  "guide_url": "https://www.allaboutbirds.org/guide/Greater_Scaup",
+  "ebird_code": "gresca",
+  "photo_key": "402676180",
+  "photo_url": "https://static.avicommons.org/gresca-402676180-480.jpg",
+  "photographer": "jackbelleghem",
+  "license_raw": "CC BY-NC 4.0"
+ },
+ {
+  "name": "Greater White-fronted Goose",
+  "guide_url": "https://www.allaboutbirds.org/guide/Greater_White-fronted_Goose",
+  "ebird_code": "gwfgoo",
+  "photo_key": "365529785",
+  "photo_url": "https://static.avicommons.org/gwfgoo-365529785-480.jpg",
+  "photographer": "Claude Lyneis",
+  "license_raw": "cc0"
+ },
+ {
+  "name": "Greater Yellowlegs",
+  "guide_url": "https://www.allaboutbirds.org/guide/Greater_Yellowlegs",
+  "ebird_code": "greyel",
+  "photo_key": "173544347",
+  "photo_url": "https://static.avicommons.org/greyel-173544347-480.jpg",
+  "photographer": "Michael E Drummond",
+  "license_raw": "CC BY-NC 2.0"
+ },
+ {
+  "name": "Green-tailed Towhee",
+  "guide_url": "https://www.allaboutbirds.org/guide/Green-tailed_Towhee",
+  "ebird_code": "gnttow",
+  "photo_key": "246727236",
+  "photo_url": "https://static.avicommons.org/gnttow-246727236-480.jpg",
+  "photographer": "Ad Konings",
+  "license_raw": "CC BY-NC 3.0"
+ },
+ {
+  "name": "Green-winged Teal",
+  "guide_url": "https://www.allaboutbirds.org/guide/Green-winged_Teal",
+  "ebird_code": "gnwtea",
+  "photo_key": "339618866",
+  "photo_url": "https://static.avicommons.org/gnwtea-339618866-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 2.0"
+ },
+ {
+  "name": "Gull-billed Tern",
+  "guide_url": "https://www.allaboutbirds.org/guide/Gull-billed_Tern",
+  "ebird_code": "gubter2",
+  "photo_key": "35706313",
+  "photo_url": "https://static.avicommons.org/gubter2-35706313-480.jpg",
+  "photographer": "Greg Lasley",
+  "license_raw": "cc-by-nc"
+ },
+ {
+  "name": "Hairy Woodpecker",
+  "guide_url": "https://www.allaboutbirds.org/guide/Hairy_Woodpecker",
+  "ebird_code": "haiwoo",
+  "photo_key": "383612779",
+  "photo_url": "https://static.avicommons.org/haiwoo-383612779-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 3.0"
+ },
+ {
+  "name": "Hammond's Flycatcher",
+  "guide_url": "https://www.allaboutbirds.org/guide/Hammonds_Flycatcher",
+  "ebird_code": "hamfly",
+  "photo_key": "339594987",
+  "photo_url": "https://static.avicommons.org/hamfly-339594987-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 2.0"
+ },
+ {
+  "name": "Heermann's Gull",
+  "guide_url": "https://www.allaboutbirds.org/guide/Heermanns_Gull",
+  "ebird_code": "heegul",
+  "photo_key": "s0b5JAIicGp5UE1w",
+  "photo_url": "https://static.avicommons.org/heegul-s0b5JAIicGp5UE1w-480.jpg",
+  "photographer": "Basar",
+  "license_raw": "CC BY-SA 3.0"
+ },
+ {
+  "name": "Hermit Thrush",
+  "guide_url": "https://www.allaboutbirds.org/guide/Hermit_Thrush",
+  "ebird_code": "herthr",
+  "photo_key": "339618371",
+  "photo_url": "https://static.avicommons.org/herthr-339618371-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 2.0"
+ },
+ {
+  "name": "Hermit Warbler",
+  "guide_url": "https://www.allaboutbirds.org/guide/Hermit_Warbler",
+  "ebird_code": "herwar",
+  "photo_key": "X2oRPrkxxcQFm3fy",
+  "photo_url": "https://static.avicommons.org/herwar-X2oRPrkxxcQFm3fy-480.jpg",
+  "photographer": "https://www.flickr.com/photos/37699157@N00",
+  "license_raw": "CC BY 2.0"
+ },
+ {
+  "name": "Hooded Merganser",
+  "guide_url": "https://www.allaboutbirds.org/guide/Hooded_Merganser",
+  "ebird_code": "hoomer",
+  "photo_key": "107024656",
+  "photo_url": "https://static.avicommons.org/hoomer-107024656-480.jpg",
+  "photographer": "Jon McIntyre",
+  "license_raw": "CC BY-NC 3.0"
+ },
+ {
+  "name": "Hooded Oriole",
+  "guide_url": "https://www.allaboutbirds.org/guide/Hooded_Oriole",
+  "ebird_code": "hooori",
+  "photo_key": "396982573",
+  "photo_url": "https://static.avicommons.org/hooori-396982573-480.jpg",
+  "photographer": "Michael",
+  "license_raw": "CC BY-NC 3.0"
+ },
+ {
+  "name": "Horned Grebe",
+  "guide_url": "https://www.allaboutbirds.org/guide/Horned_Grebe",
+  "ebird_code": "horgre",
+  "photo_key": "199229290",
+  "photo_url": "https://static.avicommons.org/horgre-199229290-480.jpg",
+  "photographer": "brian stahls",
+  "license_raw": "CC BY-NC 3.0"
+ },
+ {
+  "name": "Hudsonian Whimbrel",
+  "guide_url": "https://www.allaboutbirds.org/guide/Hudsonian_Whimbrel",
+  "ebird_code": "whimbr3",
+  "photo_key": "339600754",
+  "photo_url": "https://static.avicommons.org/whimbr3-339600754-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "cc0"
+ },
+ {
+  "name": "Indigo Bunting",
+  "guide_url": "https://www.allaboutbirds.org/guide/Indigo_Bunting",
+  "ebird_code": "indbun",
+  "photo_key": "339455404",
+  "photo_url": "https://static.avicommons.org/indbun-339455404-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "cc0"
+ },
+ {
+  "name": "Killdeer",
+  "guide_url": "https://www.allaboutbirds.org/guide/Killdeer",
+  "ebird_code": "killde",
+  "photo_key": "280146909",
+  "photo_url": "https://static.avicommons.org/killde-280146909-480.jpg",
+  "photographer": "Andy Wilson",
+  "license_raw": "CC0 3.0"
+ },
+ {
+  "name": "Ladder-backed Woodpecker",
+  "guide_url": "https://www.allaboutbirds.org/guide/Ladder-backed_Woodpecker",
+  "ebird_code": "labwoo",
+  "photo_key": "339610434",
+  "photo_url": "https://static.avicommons.org/labwoo-339610434-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 3.0"
+ },
+ {
+  "name": "Lark Sparrow",
+  "guide_url": "https://www.allaboutbirds.org/guide/Lark_Sparrow",
+  "ebird_code": "larspa",
+  "photo_key": "94637053",
+  "photo_url": "https://static.avicommons.org/larspa-94637053-480.jpg",
+  "photographer": "guyincognito",
+  "license_raw": "CC BY-NC 3.0"
+ },
+ {
+  "name": "Lawrence's Goldfinch",
+  "guide_url": "https://www.allaboutbirds.org/guide/Lawrences_Goldfinch",
+  "ebird_code": "lawgol",
+  "photo_key": "339539173",
+  "photo_url": "https://static.avicommons.org/lawgol-339539173-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "cc0"
+ },
+ {
+  "name": "Lazuli Bunting",
+  "guide_url": "https://www.allaboutbirds.org/guide/Lazuli_Bunting",
+  "ebird_code": "lazbun",
+  "photo_key": "208893185",
+  "photo_url": "https://static.avicommons.org/lazbun-208893185-480.jpg",
+  "photographer": "Frank Lin",
+  "license_raw": "cc-by-nc"
+ },
+ {
+  "name": "Least Sandpiper",
+  "guide_url": "https://www.allaboutbirds.org/guide/Least_Sandpiper",
+  "ebird_code": "leasan",
+  "photo_key": "446142152",
+  "photo_url": "https://static.avicommons.org/leasan-446142152-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "cc0"
+ },
+ {
+  "name": "Least Tern",
+  "guide_url": "https://www.allaboutbirds.org/guide/Least_Tern",
+  "ebird_code": "leater1",
+  "photo_key": "287230752",
+  "photo_url": "https://static.avicommons.org/leater1-287230752-480.jpg",
+  "photographer": "Steve Lambert",
+  "license_raw": "CC BY-NC 3.0"
+ },
+ {
+  "name": "Lesser Scaup",
+  "guide_url": "https://www.allaboutbirds.org/guide/Lesser_Scaup",
+  "ebird_code": "lessca",
+  "photo_key": "264365398",
+  "photo_url": "https://static.avicommons.org/lessca-264365398-480.jpg",
+  "photographer": "brian stahls",
+  "license_raw": "CC BY-NC 3.0"
+ },
+ {
+  "name": "Lesser Yellowlegs",
+  "guide_url": "https://www.allaboutbirds.org/guide/Lesser_Yellowlegs",
+  "ebird_code": "lesyel",
+  "photo_key": "260886663",
+  "photo_url": "https://static.avicommons.org/lesyel-260886663-480.jpg",
+  "photographer": "Jonathan Irons",
+  "license_raw": "CC BY-NC 3.0"
+ },
+ {
+  "name": "Lincoln's Sparrow",
+  "guide_url": "https://www.allaboutbirds.org/guide/Lincolns_Sparrow",
+  "ebird_code": "linspa",
+  "photo_key": "339455606",
+  "photo_url": "https://static.avicommons.org/linspa-339455606-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 2.0"
+ },
+ {
+  "name": "Little Blue Heron",
+  "guide_url": "https://www.allaboutbirds.org/guide/Little_Blue_Heron",
+  "ebird_code": "libher",
+  "photo_key": "339534231",
+  "photo_url": "https://static.avicommons.org/libher-339534231-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 2.0"
+ },
+ {
+  "name": "Loggerhead Shrike",
+  "guide_url": "https://www.allaboutbirds.org/guide/Loggerhead_Shrike",
+  "ebird_code": "logshr",
+  "photo_key": "371045755",
+  "photo_url": "https://static.avicommons.org/logshr-371045755-480.jpg",
+  "photographer": "Ad Konings",
+  "license_raw": "CC BY-NC 2.0"
+ },
+ {
+  "name": "Long-billed Curlew",
+  "guide_url": "https://www.allaboutbirds.org/guide/Long-billed_Curlew",
+  "ebird_code": "lobcur",
+  "photo_key": "339534140",
+  "photo_url": "https://static.avicommons.org/lobcur-339534140-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 4.0"
+ },
+ {
+  "name": "Long-billed Dowitcher",
+  "guide_url": "https://www.allaboutbirds.org/guide/Long-billed_Dowitcher",
+  "ebird_code": "lobdow",
+  "photo_key": "73040184",
+  "photo_url": "https://static.avicommons.org/lobdow-73040184-480.jpg",
+  "photographer": "Blair Dudeck",
+  "license_raw": "CC BY 2.0"
+ },
+ {
+  "name": "Long-tailed Duck",
+  "guide_url": "https://www.allaboutbirds.org/guide/Long-tailed_Duck",
+  "ebird_code": "lotduc",
+  "photo_key": "H2sOgyHDD4tQ47p0",
+  "photo_url": "https://static.avicommons.org/lotduc-H2sOgyHDD4tQ47p0-480.jpg",
+  "photographer": "Wolfgang Wander",
+  "license_raw": "CC BY-SA 3.0"
+ },
+ {
+  "name": "MacGillivray's Warbler",
+  "guide_url": "https://www.allaboutbirds.org/guide/MacGillivrays_Warbler",
+  "ebird_code": "macwar",
+  "photo_key": "1UCiehEVvEUWrmZ3",
+  "photo_url": "https://static.avicommons.org/macwar-1UCiehEVvEUWrmZ3-480.jpg",
+  "photographer": "Dona Hilkey",
+  "license_raw": "cc0"
+ },
+ {
+  "name": "Magnolia Warbler",
+  "guide_url": "https://www.allaboutbirds.org/guide/Magnolia_Warbler",
+  "ebird_code": "magwar",
+  "photo_key": "76620557",
+  "photo_url": "https://static.avicommons.org/magwar-76620557-480.jpg",
+  "photographer": "David Lang",
+  "license_raw": "CC BY-NC 3.0"
+ },
+ {
+  "name": "Mallard",
+  "guide_url": "https://www.allaboutbirds.org/guide/Mallard",
+  "ebird_code": "mallar3",
+  "photo_key": "442898452",
+  "photo_url": "https://static.avicommons.org/mallar3-442898452-480.jpg",
+  "photographer": "David H. Gleit",
+  "license_raw": "CC BY-NC 2.5"
+ },
+ {
+  "name": "Marbled Godwit",
+  "guide_url": "https://www.allaboutbirds.org/guide/Marbled_Godwit",
+  "ebird_code": "margod",
+  "photo_key": "362386465",
+  "photo_url": "https://static.avicommons.org/margod-362386465-480.jpg",
+  "photographer": "fkf2h",
+  "license_raw": "CC BY-NC 2.5"
+ },
+ {
+  "name": "Merlin",
+  "guide_url": "https://www.allaboutbirds.org/guide/Merlin",
+  "ebird_code": "merlin",
+  "photo_key": "336198952",
+  "photo_url": "https://static.avicommons.org/merlin-336198952-480.jpg",
+  "photographer": "Max Roberts",
+  "license_raw": "CC BY-NC 2.0"
+ },
+ {
+  "name": "Mountain Chickadee",
+  "guide_url": "https://www.allaboutbirds.org/guide/Mountain_Chickadee",
+  "ebird_code": "mouchi",
+  "photo_key": "264443940",
+  "photo_url": "https://static.avicommons.org/mouchi-264443940-480.jpg",
+  "photographer": "Kristi DuBois",
+  "license_raw": "CC BY-NC 3.0"
+ },
+ {
+  "name": "Mountain Plover",
+  "guide_url": "https://www.allaboutbirds.org/guide/Mountain_Plover",
+  "ebird_code": "mouplo",
+  "photo_key": "pdI0EHlsKClkyiEE",
+  "photo_url": "https://static.avicommons.org/mouplo-pdI0EHlsKClkyiEE-480.jpg",
+  "photographer": "Bill Bouton",
+  "license_raw": "CC BY-SA 2.0"
+ },
+ {
+  "name": "Mountain Quail",
+  "guide_url": "https://www.allaboutbirds.org/guide/Mountain_Quail",
+  "ebird_code": "mouqua",
+  "photo_key": "32762909",
+  "photo_url": "https://static.avicommons.org/mouqua-32762909-480.jpg",
+  "photographer": "Kyle Nessen",
+  "license_raw": "CC0 2.0"
+ },
+ {
+  "name": "Nashville Warbler",
+  "guide_url": "https://www.allaboutbirds.org/guide/Nashville_Warbler",
+  "ebird_code": "naswar",
+  "photo_key": "37403566",
+  "photo_url": "https://static.avicommons.org/naswar-37403566-480.jpg",
+  "photographer": "susanaveloz",
+  "license_raw": "cc-by-nc"
+ },
+ {
+  "name": "Northern Flicker",
+  "guide_url": "https://www.allaboutbirds.org/guide/Northern_Flicker",
+  "ebird_code": "norfli",
+  "photo_key": "339621615",
+  "photo_url": "https://static.avicommons.org/norfli-339621615-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "cc0"
+ },
+ {
+  "name": "Northern Harrier",
+  "guide_url": "https://www.allaboutbirds.org/guide/Northern_Harrier",
+  "ebird_code": "norhar2",
+  "photo_key": "416811797",
+  "photo_url": "https://static.avicommons.org/norhar2-416811797-480.jpg",
+  "photographer": "Stanley Wood",
+  "license_raw": "CC BY-NC 2.0"
+ },
+ {
+  "name": "Northern Parula",
+  "guide_url": "https://www.allaboutbirds.org/guide/Northern_Parula",
+  "ebird_code": "norpar",
+  "photo_key": "113407360",
+  "photo_url": "https://static.avicommons.org/norpar-113407360-480.jpg",
+  "photographer": "Frode Jacobsen",
+  "license_raw": "cc-by-nc"
+ },
+ {
+  "name": "Northern Pintail",
+  "guide_url": "https://www.allaboutbirds.org/guide/Northern_Pintail",
+  "ebird_code": "norpin",
+  "photo_key": "43984369",
+  "photo_url": "https://static.avicommons.org/norpin-43984369-480.jpg",
+  "photographer": "Luigi Andena",
+  "license_raw": "CC BY-NC 3.0"
+ },
+ {
+  "name": "Northern Pygmy-Owl",
+  "guide_url": "https://www.allaboutbirds.org/guide/Northern_Pygmy-Owl",
+  "ebird_code": "nopowl",
+  "photo_key": "363312301",
+  "photo_url": "https://static.avicommons.org/nopowl-363312301-480.jpg",
+  "photographer": "Liam Hutcheson",
+  "license_raw": "CC BY-NC 2.0"
+ },
+ {
+  "name": "Northern Rough-winged Swallow",
+  "guide_url": "https://www.allaboutbirds.org/guide/Northern_Rough-winged_Swallow",
+  "ebird_code": "nrwswa",
+  "photo_key": "339603231",
+  "photo_url": "https://static.avicommons.org/nrwswa-339603231-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 3.0"
+ },
+ {
+  "name": "Northern Saw-whet Owl",
+  "guide_url": "https://www.allaboutbirds.org/guide/Northern_Saw-whet_Owl",
+  "ebird_code": "nswowl",
+  "photo_key": "52379975",
+  "photo_url": "https://static.avicommons.org/nswowl-52379975-480.jpg",
+  "photographer": "guyincognito",
+  "license_raw": "CC BY-NC 2.0"
+ },
+ {
+  "name": "Northern Shoveler",
+  "guide_url": "https://www.allaboutbirds.org/guide/Northern_Shoveler",
+  "ebird_code": "norsho",
+  "photo_key": "391449647",
+  "photo_url": "https://static.avicommons.org/norsho-391449647-480.jpg",
+  "photographer": "Ben Ackerley",
+  "license_raw": "cc-by-nc"
+ },
+ {
+  "name": "Northern Waterthrush",
+  "guide_url": "https://www.allaboutbirds.org/guide/Northern_Waterthrush",
+  "ebird_code": "norwat",
+  "photo_key": "447390743",
+  "photo_url": "https://static.avicommons.org/norwat-447390743-480.jpg",
+  "photographer": "Pedro Genaro Rodriguez",
+  "license_raw": "CC BY-NC 2.0"
+ },
+ {
+  "name": "Northern Yellow Warbler",
+  "guide_url": "https://www.allaboutbirds.org/guide/Northern_Yellow_Warbler",
+  "ebird_code": "yelwar1",
+  "photo_key": "481360240",
+  "photo_url": "https://static.avicommons.org/yelwar1-481360240-480.jpg",
+  "photographer": "Ian Campbell",
+  "license_raw": "cc-by-nc"
+ },
+ {
+  "name": "Nuttall's Woodpecker",
+  "guide_url": "https://www.allaboutbirds.org/guide/Nuttalls_Woodpecker",
+  "ebird_code": "nutwoo",
+  "photo_key": "254151073",
+  "photo_url": "https://static.avicommons.org/nutwoo-254151073-480.jpg",
+  "photographer": "guyincognito",
+  "license_raw": "CC BY-NC 2.0"
+ },
+ {
+  "name": "Oak Titmouse",
+  "guide_url": "https://www.allaboutbirds.org/guide/Oak_Titmouse",
+  "ebird_code": "oaktit",
+  "photo_key": "339448571",
+  "photo_url": "https://static.avicommons.org/oaktit-339448571-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 2.0"
+ },
+ {
+  "name": "Olive-sided Flycatcher",
+  "guide_url": "https://www.allaboutbirds.org/guide/Olive-sided_Flycatcher",
+  "ebird_code": "olsfly",
+  "photo_key": "433088027",
+  "photo_url": "https://static.avicommons.org/olsfly-433088027-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 2.0"
+ },
+ {
+  "name": "Orange-crowned Warbler",
+  "guide_url": "https://www.allaboutbirds.org/guide/Orange-crowned_Warbler",
+  "ebird_code": "orcwar",
+  "photo_key": "339595486",
+  "photo_url": "https://static.avicommons.org/orcwar-339595486-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "cc0"
+ },
+ {
+  "name": "Orchard Oriole",
+  "guide_url": "https://www.allaboutbirds.org/guide/Orchard_Oriole",
+  "ebird_code": "orcori",
+  "photo_key": "YIKDtIXTLY6GbYKY",
+  "photo_url": "https://static.avicommons.org/orcori-YIKDtIXTLY6GbYKY-480.jpg",
+  "photographer": "Dan Pancamo",
+  "license_raw": "CC BY-SA 2.0"
+ },
+ {
+  "name": "Osprey",
+  "guide_url": "https://www.allaboutbirds.org/guide/Osprey",
+  "ebird_code": "osprey",
+  "photo_key": "339534655",
+  "photo_url": "https://static.avicommons.org/osprey-339534655-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 3.0"
+ },
+ {
+  "name": "Ovenbird",
+  "guide_url": "https://www.allaboutbirds.org/guide/Ovenbird",
+  "ebird_code": "ovenbi1",
+  "photo_key": "370494089",
+  "photo_url": "https://static.avicommons.org/ovenbi1-370494089-480.jpg",
+  "photographer": "terence zahner",
+  "license_raw": "CC BY-NC 3.0"
+ },
+ {
+  "name": "Pacific Golden-Plover",
+  "guide_url": "https://www.allaboutbirds.org/guide/Pacific_Golden-Plover",
+  "ebird_code": "pagplo",
+  "photo_key": "351705609",
+  "photo_url": "https://static.avicommons.org/pagplo-351705609-480.jpg",
+  "photographer": "Yinan Li",
+  "license_raw": "CC BY-NC 2.0"
+ },
+ {
+  "name": "Pacific Loon",
+  "guide_url": "https://www.allaboutbirds.org/guide/Pacific_Loon",
+  "ebird_code": "pacloo",
+  "photo_key": "351531968",
+  "photo_url": "https://static.avicommons.org/pacloo-351531968-480.jpg",
+  "photographer": "Yinan Li",
+  "license_raw": "cc-by-nc"
+ },
+ {
+  "name": "Palm Warbler",
+  "guide_url": "https://www.allaboutbirds.org/guide/Palm_Warbler",
+  "ebird_code": "palwar",
+  "photo_key": "339621036",
+  "photo_url": "https://static.avicommons.org/palwar-339621036-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 3.0"
+ },
+ {
+  "name": "Pectoral Sandpiper",
+  "guide_url": "https://www.allaboutbirds.org/guide/Pectoral_Sandpiper",
+  "ebird_code": "pecsan",
+  "photo_key": "229203014",
+  "photo_url": "https://static.avicommons.org/pecsan-229203014-480.jpg",
+  "photographer": "brian stahls",
+  "license_raw": "CC BY-NC 2.5"
+ },
+ {
+  "name": "Peregrine Falcon",
+  "guide_url": "https://www.allaboutbirds.org/guide/Peregrine_Falcon",
+  "ebird_code": "perfal",
+  "photo_key": "339583213",
+  "photo_url": "https://static.avicommons.org/perfal-339583213-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 3.0"
+ },
+ {
+  "name": "Phainopepla",
+  "guide_url": "https://www.allaboutbirds.org/guide/Phainopepla",
+  "ebird_code": "phaino",
+  "photo_key": "339534343",
+  "photo_url": "https://static.avicommons.org/phaino-339534343-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 2.0"
+ },
+ {
+  "name": "Philadelphia Vireo",
+  "guide_url": "https://www.allaboutbirds.org/guide/Philadelphia_Vireo",
+  "ebird_code": "phivir",
+  "photo_key": "339618663",
+  "photo_url": "https://static.avicommons.org/phivir-339618663-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 2.0"
+ },
+ {
+  "name": "Pied-billed Grebe",
+  "guide_url": "https://www.allaboutbirds.org/guide/Pied-billed_Grebe",
+  "ebird_code": "pibgre",
+  "photo_key": "339534364",
+  "photo_url": "https://static.avicommons.org/pibgre-339534364-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 3.0"
+ },
+ {
+  "name": "Pine Siskin",
+  "guide_url": "https://www.allaboutbirds.org/guide/Pine_Siskin",
+  "ebird_code": "pinsis",
+  "photo_key": "107214108",
+  "photo_url": "https://static.avicommons.org/pinsis-107214108-480.jpg",
+  "photographer": "Ad Konings",
+  "license_raw": "CC BY-NC 3.0"
+ },
+ {
+  "name": "Pinyon Jay",
+  "guide_url": "https://www.allaboutbirds.org/guide/Pinyon_Jay",
+  "ebird_code": "pinjay",
+  "photo_key": "424596288",
+  "photo_url": "https://static.avicommons.org/pinjay-424596288-480.jpg",
+  "photographer": "JD Flores",
+  "license_raw": "cc0"
+ },
+ {
+  "name": "Pomarine Jaeger",
+  "guide_url": "https://www.allaboutbirds.org/guide/Pomarine_Jaeger",
+  "ebird_code": "pomjae",
+  "photo_key": "2950828",
+  "photo_url": "https://static.avicommons.org/pomjae-2950828-480.jpg",
+  "photographer": "Nigel Voaden",
+  "license_raw": "CC BY 2.5"
+ },
+ {
+  "name": "Prairie Falcon",
+  "guide_url": "https://www.allaboutbirds.org/guide/Prairie_Falcon",
+  "ebird_code": "prafal",
+  "photo_key": "283471532",
+  "photo_url": "https://static.avicommons.org/prafal-283471532-480.jpg",
+  "photographer": "James Bailey",
+  "license_raw": "cc-by-nc"
+ },
+ {
+  "name": "Prairie Warbler",
+  "guide_url": "https://www.allaboutbirds.org/guide/Prairie_Warbler",
+  "ebird_code": "prawar",
+  "photo_key": "339593137",
+  "photo_url": "https://static.avicommons.org/prawar-339593137-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 4.0"
+ },
+ {
+  "name": "Prairie Willet",
+  "guide_url": "https://www.allaboutbirds.org/guide/Prairie_Willet",
+  "ebird_code": "willet3",
+  "photo_key": "348917357",
+  "photo_url": "https://static.avicommons.org/willet3-348917357-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "cc0"
+ },
+ {
+  "name": "Purple Finch",
+  "guide_url": "https://www.allaboutbirds.org/guide/Purple_Finch",
+  "ebird_code": "purfin",
+  "photo_key": "cpoHBMM5kkCeDxYv",
+  "photo_url": "https://static.avicommons.org/purfin-cpoHBMM5kkCeDxYv-480.jpg",
+  "photographer": "Cephas",
+  "license_raw": "CC BY-SA 3.0"
+ },
+ {
+  "name": "Pygmy Nuthatch",
+  "guide_url": "https://www.allaboutbirds.org/guide/Pygmy_Nuthatch",
+  "ebird_code": "pygnut",
+  "photo_key": "247427502",
+  "photo_url": "https://static.avicommons.org/pygnut-247427502-480.jpg",
+  "photographer": "Donna Pomeroy",
+  "license_raw": "CC BY-NC 2.0"
+ },
+ {
+  "name": "Red Crossbill",
+  "guide_url": "https://www.allaboutbirds.org/guide/Red_Crossbill",
+  "ebird_code": "redcro",
+  "photo_key": "92108347",
+  "photo_url": "https://static.avicommons.org/redcro-92108347-480.jpg",
+  "photographer": "Christoph Moning",
+  "license_raw": "CC BY 3.0"
+ },
+ {
+  "name": "Red Phalarope",
+  "guide_url": "https://www.allaboutbirds.org/guide/Red_Phalarope",
+  "ebird_code": "redpha1",
+  "photo_key": "351680787",
+  "photo_url": "https://static.avicommons.org/redpha1-351680787-480.jpg",
+  "photographer": "Liam Hutcheson",
+  "license_raw": "CC BY-NC 2.0"
+ },
+ {
+  "name": "Red-breasted Merganser",
+  "guide_url": "https://www.allaboutbirds.org/guide/Red-breasted_Merganser",
+  "ebird_code": "rebmer",
+  "photo_key": "152321064",
+  "photo_url": "https://static.avicommons.org/rebmer-152321064-480.jpg",
+  "photographer": "Eric Benson",
+  "license_raw": "CC BY-NC 2.0"
+ },
+ {
+  "name": "Red-breasted Nuthatch",
+  "guide_url": "https://www.allaboutbirds.org/guide/Red-breasted_Nuthatch",
+  "ebird_code": "rebnut",
+  "photo_key": "339443031",
+  "photo_url": "https://static.avicommons.org/rebnut-339443031-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 3.0"
+ },
+ {
+  "name": "Red-breasted Sapsucker",
+  "guide_url": "https://www.allaboutbirds.org/guide/Red-breasted_Sapsucker",
+  "ebird_code": "rebsap",
+  "photo_key": "447955315",
+  "photo_url": "https://static.avicommons.org/rebsap-447955315-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 2.0"
+ },
+ {
+  "name": "Red-eyed Vireo",
+  "guide_url": "https://www.allaboutbirds.org/guide/Red-eyed_Vireo",
+  "ebird_code": "reevir1",
+  "photo_key": "xLqgVwf2ICMYfUIF",
+  "photo_url": "https://static.avicommons.org/reevir1-xLqgVwf2ICMYfUIF-480.jpg",
+  "photographer": "Rhododendrites",
+  "license_raw": "CC BY-SA 4.0"
+ },
+ {
+  "name": "Red-necked Phalarope",
+  "guide_url": "https://www.allaboutbirds.org/guide/Red-necked_Phalarope",
+  "ebird_code": "renpha",
+  "photo_key": "95285409",
+  "photo_url": "https://static.avicommons.org/renpha-95285409-480.jpg",
+  "photographer": "Laura Keene",
+  "license_raw": "CC BY-NC 2.5"
+ },
+ {
+  "name": "Red-shouldered Hawk",
+  "guide_url": "https://www.allaboutbirds.org/guide/Red-shouldered_Hawk",
+  "ebird_code": "reshaw",
+  "photo_key": "445856770",
+  "photo_url": "https://static.avicommons.org/reshaw-445856770-480.jpg",
+  "photographer": "Tom Murray",
+  "license_raw": "CC BY-NC 2.0"
+ },
+ {
+  "name": "Red-tailed Hawk",
+  "guide_url": "https://www.allaboutbirds.org/guide/Red-tailed_Hawk",
+  "ebird_code": "rethaw",
+  "photo_key": "446614530",
+  "photo_url": "https://static.avicommons.org/rethaw-446614530-480.jpg",
+  "photographer": "Bruce Taterka",
+  "license_raw": "CC BY-NC 2.0"
+ },
+ {
+  "name": "Red-throated Loon",
+  "guide_url": "https://www.allaboutbirds.org/guide/Red-throated_Loon",
+  "ebird_code": "retloo",
+  "photo_key": "zGzd7ayjYVCHTXLI",
+  "photo_url": "https://static.avicommons.org/retloo-zGzd7ayjYVCHTXLI-480.jpg",
+  "photographer": "David Karnå",
+  "license_raw": "CC BY 3.0"
+ },
+ {
+  "name": "Red-throated Pipit",
+  "guide_url": "https://www.allaboutbirds.org/guide/Red-throated_Pipit",
+  "ebird_code": "retpip",
+  "photo_key": "452516691",
+  "photo_url": "https://static.avicommons.org/retpip-452516691-480.jpg",
+  "photographer": "Евгений Гурьевских",
+  "license_raw": "CC BY-NC 2.5"
+ },
+ {
+  "name": "Reddish Egret",
+  "guide_url": "https://www.allaboutbirds.org/guide/Reddish_Egret",
+  "ebird_code": "redegr",
+  "photo_key": "343360384",
+  "photo_url": "https://static.avicommons.org/redegr-343360384-480.jpg",
+  "photographer": "Elias",
+  "license_raw": "CC BY-NC 3.0"
+ },
+ {
+  "name": "Redhead",
+  "guide_url": "https://www.allaboutbirds.org/guide/Redhead",
+  "ebird_code": "redhea",
+  "photo_key": "180996917",
+  "photo_url": "https://static.avicommons.org/redhea-180996917-480.jpg",
+  "photographer": "brian stahls",
+  "license_raw": "CC BY-NC 3.0"
+ },
+ {
+  "name": "Rhinoceros Auklet",
+  "guide_url": "https://www.allaboutbirds.org/guide/Rhinoceros_Auklet",
+  "ebird_code": "rhiauk",
+  "photo_key": "349106863",
+  "photo_url": "https://static.avicommons.org/rhiauk-349106863-480.jpg",
+  "photographer": "Viperidaeeee",
+  "license_raw": "cc-by-nc"
+ },
+ {
+  "name": "Ridgway's Rail",
+  "guide_url": "https://www.allaboutbirds.org/guide/Ridgways_Rail",
+  "ebird_code": "ridrai1",
+  "photo_key": "356168593",
+  "photo_url": "https://static.avicommons.org/ridrai1-356168593-480.jpg",
+  "photographer": "bunnysharky",
+  "license_raw": "CC BY-NC 2.0"
+ },
+ {
+  "name": "Ring-billed Gull",
+  "guide_url": "https://www.allaboutbirds.org/guide/Ring-billed_Gull",
+  "ebird_code": "ribgul",
+  "photo_key": "394305334",
+  "photo_url": "https://static.avicommons.org/ribgul-394305334-480.jpg",
+  "photographer": "natalia1704",
+  "license_raw": "CC BY-NC 3.0"
+ },
+ {
+  "name": "Ring-necked Duck",
+  "guide_url": "https://www.allaboutbirds.org/guide/Ring-necked_Duck",
+  "ebird_code": "rinduc",
+  "photo_key": "431257693",
+  "photo_url": "https://static.avicommons.org/rinduc-431257693-480.jpg",
+  "photographer": "JeffreyGammon",
+  "license_raw": "CC BY-NC 3.0"
+ },
+ {
+  "name": "Rose-breasted Grosbeak",
+  "guide_url": "https://www.allaboutbirds.org/guide/Rose-breasted_Grosbeak",
+  "ebird_code": "robgro",
+  "photo_key": "339609024",
+  "photo_url": "https://static.avicommons.org/robgro-339609024-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 3.0"
+ },
+ {
+  "name": "Ross's Goose",
+  "guide_url": "https://www.allaboutbirds.org/guide/Rosss_Goose",
+  "ebird_code": "rosgoo",
+  "photo_key": "339604557",
+  "photo_url": "https://static.avicommons.org/rosgoo-339604557-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "cc0"
+ },
+ {
+  "name": "Royal Tern",
+  "guide_url": "https://www.allaboutbirds.org/guide/Royal_Tern",
+  "ebird_code": "royter1",
+  "photo_key": "r9TSyig8W2V4a7nE",
+  "photo_url": "https://static.avicommons.org/royter1-r9TSyig8W2V4a7nE-480.jpg",
+  "photographer": "Charles Gates",
+  "license_raw": "CC BY 2.0"
+ },
+ {
+  "name": "Ruby-crowned Kinglet",
+  "guide_url": "https://www.allaboutbirds.org/guide/Ruby-crowned_Kinglet",
+  "ebird_code": "ruckin",
+  "photo_key": "448749998",
+  "photo_url": "https://static.avicommons.org/ruckin-448749998-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "cc0"
+ },
+ {
+  "name": "Ruddy Duck",
+  "guide_url": "https://www.allaboutbirds.org/guide/Ruddy_Duck",
+  "ebird_code": "rudduc",
+  "photo_key": "384435480",
+  "photo_url": "https://static.avicommons.org/rudduc-384435480-480.jpg",
+  "photographer": "Xiang Gao (zasdfgbnm)",
+  "license_raw": "CC BY-NC 3.0"
+ },
+ {
+  "name": "Ruddy Turnstone",
+  "guide_url": "https://www.allaboutbirds.org/guide/Ruddy_Turnstone",
+  "ebird_code": "rudtur",
+  "photo_key": "IJwX3kC3jF7r8lL0",
+  "photo_url": "https://static.avicommons.org/rudtur-IJwX3kC3jF7r8lL0-480.jpg",
+  "photographer": "Hans Hillewaert",
+  "license_raw": "CC BY-SA 4.0"
+ },
+ {
+  "name": "Ruff",
+  "guide_url": "https://www.allaboutbirds.org/guide/Ruff",
+  "ebird_code": "ruff",
+  "photo_key": "31660133",
+  "photo_url": "https://static.avicommons.org/ruff-31660133-480.jpg",
+  "photographer": "naturpel",
+  "license_raw": "CC BY-NC 2.0"
+ },
+ {
+  "name": "Rufous Hummingbird",
+  "guide_url": "https://www.allaboutbirds.org/guide/Rufous_Hummingbird",
+  "ebird_code": "rufhum",
+  "photo_key": "190172582",
+  "photo_url": "https://static.avicommons.org/rufhum-190172582-480.jpg",
+  "photographer": "Scott O'Donnell",
+  "license_raw": "cc-by-nc"
+ },
+ {
+  "name": "Rufous-crowned Sparrow",
+  "guide_url": "https://www.allaboutbirds.org/guide/Rufous-crowned_Sparrow",
+  "ebird_code": "rucspa",
+  "photo_key": "349756552",
+  "photo_url": "https://static.avicommons.org/rucspa-349756552-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 2.0"
+ },
+ {
+  "name": "Sage Thrasher",
+  "guide_url": "https://www.allaboutbirds.org/guide/Sage_Thrasher",
+  "ebird_code": "sagthr",
+  "photo_key": "28099949",
+  "photo_url": "https://static.avicommons.org/sagthr-28099949-480.jpg",
+  "photographer": "Roberto González",
+  "license_raw": "CC BY-NC 2.0"
+ },
+ {
+  "name": "Sanderling",
+  "guide_url": "https://www.allaboutbirds.org/guide/Sanderling",
+  "ebird_code": "sander",
+  "photo_key": "339539369",
+  "photo_url": "https://static.avicommons.org/sander-339539369-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 3.0"
+ },
+ {
+  "name": "Sandhill Crane",
+  "guide_url": "https://www.allaboutbirds.org/guide/Sandhill_Crane",
+  "ebird_code": "sancra",
+  "photo_key": "434178908",
+  "photo_url": "https://static.avicommons.org/sancra-434178908-480.jpg",
+  "photographer": "mtart",
+  "license_raw": "CC BY-NC 3.0"
+ },
+ {
+  "name": "Savannah Sparrow",
+  "guide_url": "https://www.allaboutbirds.org/guide/Savannah_Sparrow",
+  "ebird_code": "savspa",
+  "photo_key": "339592798",
+  "photo_url": "https://static.avicommons.org/savspa-339592798-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 3.0"
+ },
+ {
+  "name": "Say's Phoebe",
+  "guide_url": "https://www.allaboutbirds.org/guide/Says_Phoebe",
+  "ebird_code": "saypho",
+  "photo_key": "339581509",
+  "photo_url": "https://static.avicommons.org/saypho-339581509-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 2.0"
+ },
+ {
+  "name": "Scott's Oriole",
+  "guide_url": "https://www.allaboutbirds.org/guide/Scotts_Oriole",
+  "ebird_code": "scoori",
+  "photo_key": "389279599",
+  "photo_url": "https://static.avicommons.org/scoori-389279599-480.jpg",
+  "photographer": "Ian Becker",
+  "license_raw": "cc-by-nc"
+ },
+ {
+  "name": "Semipalmated Plover",
+  "guide_url": "https://www.allaboutbirds.org/guide/Semipalmated_Plover",
+  "ebird_code": "semplo",
+  "photo_key": "339592503",
+  "photo_url": "https://static.avicommons.org/semplo-339592503-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 3.0"
+ },
+ {
+  "name": "Semipalmated Sandpiper",
+  "guide_url": "https://www.allaboutbirds.org/guide/Semipalmated_Sandpiper",
+  "ebird_code": "semsan",
+  "photo_key": "9VChNjoIebIPt9iU",
+  "photo_url": "https://static.avicommons.org/semsan-9VChNjoIebIPt9iU-480.jpg",
+  "photographer": "Mdf",
+  "license_raw": "CC BY-SA 3.0"
+ },
+ {
+  "name": "Sharp-shinned Hawk",
+  "guide_url": "https://www.allaboutbirds.org/guide/Sharp-shinned_Hawk",
+  "ebird_code": "shshaw",
+  "photo_key": "112860673",
+  "photo_url": "https://static.avicommons.org/shshaw-112860673-480.jpg",
+  "photographer": "Troy B",
+  "license_raw": "cc-by"
+ },
+ {
+  "name": "Short-billed Dowitcher",
+  "guide_url": "https://www.allaboutbirds.org/guide/Short-billed_Dowitcher",
+  "ebird_code": "shbdow",
+  "photo_key": "295197907",
+  "photo_url": "https://static.avicommons.org/shbdow-295197907-480.jpg",
+  "photographer": "canuckamok",
+  "license_raw": "CC BY-NC 2.0"
+ },
+ {
+  "name": "Snow Goose",
+  "guide_url": "https://www.allaboutbirds.org/guide/Snow_Goose",
+  "ebird_code": "snogoo",
+  "photo_key": "437389217",
+  "photo_url": "https://static.avicommons.org/snogoo-437389217-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "cc0"
+ },
+ {
+  "name": "Snowy Egret",
+  "guide_url": "https://www.allaboutbirds.org/guide/Snowy_Egret",
+  "ebird_code": "snoegr",
+  "photo_key": "339620066",
+  "photo_url": "https://static.avicommons.org/snoegr-339620066-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 3.0"
+ },
+ {
+  "name": "Snowy Plover",
+  "guide_url": "https://www.allaboutbirds.org/guide/Snowy_Plover",
+  "ebird_code": "snoplo5",
+  "photo_key": "411682775",
+  "photo_url": "https://static.avicommons.org/snoplo5-411682775-480.jpg",
+  "photographer": "Grigory Heaton",
+  "license_raw": "CC BY-NC 2.0"
+ },
+ {
+  "name": "Solitary Sandpiper",
+  "guide_url": "https://www.allaboutbirds.org/guide/Solitary_Sandpiper",
+  "ebird_code": "solsan",
+  "photo_key": "339602231",
+  "photo_url": "https://static.avicommons.org/solsan-339602231-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "cc0"
+ },
+ {
+  "name": "Sora",
+  "guide_url": "https://www.allaboutbirds.org/guide/Sora",
+  "ebird_code": "sora",
+  "photo_key": "219812804",
+  "photo_url": "https://static.avicommons.org/sora-219812804-480.jpg",
+  "photographer": "mannac",
+  "license_raw": "CC BY-NC 2.5"
+ },
+ {
+  "name": "Spotted Owl",
+  "guide_url": "https://www.allaboutbirds.org/guide/Spotted_Owl",
+  "ebird_code": "spoowl",
+  "photo_key": "339612871",
+  "photo_url": "https://static.avicommons.org/spoowl-339612871-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "cc0"
+ },
+ {
+  "name": "Spotted Sandpiper",
+  "guide_url": "https://www.allaboutbirds.org/guide/Spotted_Sandpiper",
+  "ebird_code": "sposan",
+  "photo_key": "339592775",
+  "photo_url": "https://static.avicommons.org/sposan-339592775-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 3.0"
+ },
+ {
+  "name": "Spotted Towhee",
+  "guide_url": "https://www.allaboutbirds.org/guide/Spotted_Towhee",
+  "ebird_code": "spotow",
+  "photo_key": "Eo47PkhSAHiZyNOG",
+  "photo_url": "https://static.avicommons.org/spotow-Eo47PkhSAHiZyNOG-480.jpg",
+  "photographer": "Mick Thompson",
+  "license_raw": "CC BY-NC 2.0"
+ },
+ {
+  "name": "Steller's Jay",
+  "guide_url": "https://www.allaboutbirds.org/guide/Stellers_Jay",
+  "ebird_code": "stejay",
+  "photo_key": "172546683",
+  "photo_url": "https://static.avicommons.org/stejay-172546683-480.jpg",
+  "photographer": "Frank Lin",
+  "license_raw": "CC BY-NC 2.0"
+ },
+ {
+  "name": "Stilt Sandpiper",
+  "guide_url": "https://www.allaboutbirds.org/guide/Stilt_Sandpiper",
+  "ebird_code": "stisan",
+  "photo_key": "313991047",
+  "photo_url": "https://static.avicommons.org/stisan-313991047-480.jpg",
+  "photographer": "brian stahls",
+  "license_raw": "CC BY-NC 2.0"
+ },
+ {
+  "name": "Summer Tanager",
+  "guide_url": "https://www.allaboutbirds.org/guide/Summer_Tanager",
+  "ebird_code": "sumtan",
+  "photo_key": "339614377",
+  "photo_url": "https://static.avicommons.org/sumtan-339614377-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "cc0"
+ },
+ {
+  "name": "Surf Scoter",
+  "guide_url": "https://www.allaboutbirds.org/guide/Surf_Scoter",
+  "ebird_code": "sursco",
+  "photo_key": "IiiCLjaXD2YaDrvh",
+  "photo_url": "https://static.avicommons.org/sursco-IiiCLjaXD2YaDrvh-480.jpg",
+  "photographer": "Alan D. Wilson",
+  "license_raw": "CC BY-SA 2.5"
+ },
+ {
+  "name": "Swainson's Hawk",
+  "guide_url": "https://www.allaboutbirds.org/guide/Swainsons_Hawk",
+  "ebird_code": "swahaw",
+  "photo_key": "13361371",
+  "photo_url": "https://static.avicommons.org/swahaw-13361371-480.jpg",
+  "photographer": "Ricardo Arredondo T.",
+  "license_raw": "CC BY-NC 3.0"
+ },
+ {
+  "name": "Swainson's Thrush",
+  "guide_url": "https://www.allaboutbirds.org/guide/Swainsons_Thrush",
+  "ebird_code": "swathr",
+  "photo_key": "118229344",
+  "photo_url": "https://static.avicommons.org/swathr-118229344-480.jpg",
+  "photographer": "Eric Habisch",
+  "license_raw": "CC BY 2.0"
+ },
+ {
+  "name": "Tennessee Warbler",
+  "guide_url": "https://www.allaboutbirds.org/guide/Tennessee_Warbler",
+  "ebird_code": "tenwar",
+  "photo_key": "397063705",
+  "photo_url": "https://static.avicommons.org/tenwar-397063705-480.jpg",
+  "photographer": "trisha_s",
+  "license_raw": "CC BY-NC 2.0"
+ },
+ {
+  "name": "Townsend's Solitaire",
+  "guide_url": "https://www.allaboutbirds.org/guide/Townsends_Solitaire",
+  "ebird_code": "towsol",
+  "photo_key": "339621828",
+  "photo_url": "https://static.avicommons.org/towsol-339621828-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "cc0"
+ },
+ {
+  "name": "Townsend's Warbler",
+  "guide_url": "https://www.allaboutbirds.org/guide/Townsends_Warbler",
+  "ebird_code": "towwar",
+  "photo_key": "2633055",
+  "photo_url": "https://static.avicommons.org/towwar-2633055-480.jpg",
+  "photographer": "Donna Pomeroy",
+  "license_raw": "CC BY-NC 2.0"
+ },
+ {
+  "name": "Tree Swallow",
+  "guide_url": "https://www.allaboutbirds.org/guide/Tree_Swallow",
+  "ebird_code": "treswa",
+  "photo_key": "335549357",
+  "photo_url": "https://static.avicommons.org/treswa-335549357-480.jpg",
+  "photographer": "cjmatheson",
+  "license_raw": "CC BY-NC 4.0"
+ },
+ {
+  "name": "Tropical Kingbird",
+  "guide_url": "https://www.allaboutbirds.org/guide/Tropical_Kingbird",
+  "ebird_code": "trokin",
+  "photo_key": "342054300",
+  "photo_url": "https://static.avicommons.org/trokin-342054300-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 4.0"
+ },
+ {
+  "name": "Turkey Vulture",
+  "guide_url": "https://www.allaboutbirds.org/guide/Turkey_Vulture",
+  "ebird_code": "turvul",
+  "photo_key": "244377746",
+  "photo_url": "https://static.avicommons.org/turvul-244377746-480.jpg",
+  "photographer": "Knarr Gallery",
+  "license_raw": "CC BY-NC 2.0"
+ },
+ {
+  "name": "Vaux's Swift",
+  "guide_url": "https://www.allaboutbirds.org/guide/Vauxs_Swift",
+  "ebird_code": "vauswi",
+  "photo_key": "339623423",
+  "photo_url": "https://static.avicommons.org/vauswi-339623423-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 2.0"
+ },
+ {
+  "name": "Verdin",
+  "guide_url": "https://www.allaboutbirds.org/guide/Verdin",
+  "ebird_code": "verdin",
+  "photo_key": "339618387",
+  "photo_url": "https://static.avicommons.org/verdin-339618387-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 2.5"
+ },
+ {
+  "name": "Vermilion Flycatcher",
+  "guide_url": "https://www.allaboutbirds.org/guide/Vermilion_Flycatcher",
+  "ebird_code": "verfly",
+  "photo_key": "344403962",
+  "photo_url": "https://static.avicommons.org/verfly-344403962-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "cc0"
+ },
+ {
+  "name": "Violet-green Swallow",
+  "guide_url": "https://www.allaboutbirds.org/guide/Violet-green_Swallow",
+  "ebird_code": "vigswa",
+  "photo_key": "7s3GbzSIWsWmRath",
+  "photo_url": "https://static.avicommons.org/vigswa-7s3GbzSIWsWmRath-480.jpg",
+  "photographer": "Alan Vernon",
+  "license_raw": "CC BY 2.0"
+ },
+ {
+  "name": "Virginia Rail",
+  "guide_url": "https://www.allaboutbirds.org/guide/Virginia_Rail",
+  "ebird_code": "virrai",
+  "photo_key": "339592480",
+  "photo_url": "https://static.avicommons.org/virrai-339592480-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 2.0"
+ },
+ {
+  "name": "Western Bluebird",
+  "guide_url": "https://www.allaboutbirds.org/guide/Western_Bluebird",
+  "ebird_code": "wesblu",
+  "photo_key": "339448582",
+  "photo_url": "https://static.avicommons.org/wesblu-339448582-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "cc0"
+ },
+ {
+  "name": "Western Cattle-Egret",
+  "guide_url": "https://www.allaboutbirds.org/guide/Western_Cattle-Egret",
+  "ebird_code": "categr1",
+  "photo_key": "278764160",
+  "photo_url": "https://static.avicommons.org/categr1-278764160-480.jpg",
+  "photographer": "Алексей Сизов",
+  "license_raw": "CC BY-NC 3.0"
+ },
+ {
+  "name": "Western Flycatcher",
+  "guide_url": "https://www.allaboutbirds.org/guide/Western_Flycatcher",
+  "ebird_code": "wesfly",
+  "photo_key": "107471638",
+  "photo_url": "https://static.avicommons.org/wesfly-107471638-480.jpg",
+  "photographer": "Stephen John Davies",
+  "license_raw": "CC BY-NC 2.0"
+ },
+ {
+  "name": "Western Grebe",
+  "guide_url": "https://www.allaboutbirds.org/guide/Western_Grebe",
+  "ebird_code": "wesgre",
+  "photo_key": "ZHBE2IlxImi19IGU",
+  "photo_url": "https://static.avicommons.org/wesgre-ZHBE2IlxImi19IGU-480.jpg",
+  "photographer": "dominic sherony",
+  "license_raw": "CC BY-SA 2.0"
+ },
+ {
+  "name": "Western Gull",
+  "guide_url": "https://www.allaboutbirds.org/guide/Western_Gull",
+  "ebird_code": "wesgul",
+  "photo_key": "e7elrYi9lXcbl2pY",
+  "photo_url": "https://static.avicommons.org/wesgul-e7elrYi9lXcbl2pY-480.jpg",
+  "photographer": "Diliff",
+  "license_raw": "CC BY-SA 3.0"
+ },
+ {
+  "name": "Western Kingbird",
+  "guide_url": "https://www.allaboutbirds.org/guide/Western_Kingbird",
+  "ebird_code": "weskin",
+  "photo_key": "39671647",
+  "photo_url": "https://static.avicommons.org/weskin-39671647-480.jpg",
+  "photographer": "eslone",
+  "license_raw": "CC BY-NC 3.0"
+ },
+ {
+  "name": "Western Sandpiper",
+  "guide_url": "https://www.allaboutbirds.org/guide/Western_Sandpiper",
+  "ebird_code": "wessan",
+  "photo_key": "3256665",
+  "photo_url": "https://static.avicommons.org/wessan-3256665-480.jpg",
+  "photographer": "Greg Lasley",
+  "license_raw": "CC BY-NC 3.0"
+ },
+ {
+  "name": "Western Tanager",
+  "guide_url": "https://www.allaboutbirds.org/guide/Western_Tanager",
+  "ebird_code": "westan",
+  "photo_key": "289912656",
+  "photo_url": "https://static.avicommons.org/westan-289912656-480.jpg",
+  "photographer": "Jim Gain",
+  "license_raw": "CC BY-NC 3.0"
+ },
+ {
+  "name": "Western Warbling Vireo",
+  "guide_url": "https://www.allaboutbirds.org/guide/Western_Warbling_Vireo",
+  "ebird_code": "wewvir2",
+  "photo_key": "75838559",
+  "photo_url": "https://static.avicommons.org/wewvir2-75838559-480.jpg",
+  "photographer": "jayras",
+  "license_raw": "cc-by-nc"
+ },
+ {
+  "name": "Western Wood-Pewee",
+  "guide_url": "https://www.allaboutbirds.org/guide/Western_Wood-Pewee",
+  "ebird_code": "wewpew",
+  "photo_key": "95736689",
+  "photo_url": "https://static.avicommons.org/wewpew-95736689-480.jpg",
+  "photographer": "Ad Konings",
+  "license_raw": "CC BY-NC 3.0"
+ },
+ {
+  "name": "White-breasted Nuthatch",
+  "guide_url": "https://www.allaboutbirds.org/guide/White-breasted_Nuthatch",
+  "ebird_code": "whbnut",
+  "photo_key": "339456281",
+  "photo_url": "https://static.avicommons.org/whbnut-339456281-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 3.0"
+ },
+ {
+  "name": "White-crowned Sparrow",
+  "guide_url": "https://www.allaboutbirds.org/guide/White-crowned_Sparrow",
+  "ebird_code": "whcspa",
+  "photo_key": "383612839",
+  "photo_url": "https://static.avicommons.org/whcspa-383612839-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 3.0"
+ },
+ {
+  "name": "White-faced Ibis",
+  "guide_url": "https://www.allaboutbirds.org/guide/White-faced_Ibis",
+  "ebird_code": "whfibi",
+  "photo_key": "129688991",
+  "photo_url": "https://static.avicommons.org/whfibi-129688991-480.jpg",
+  "photographer": "Ad Konings",
+  "license_raw": "CC BY-NC 2.0"
+ },
+ {
+  "name": "White-headed Woodpecker",
+  "guide_url": "https://www.allaboutbirds.org/guide/White-headed_Woodpecker",
+  "ebird_code": "whhwoo",
+  "photo_key": "293008926",
+  "photo_url": "https://static.avicommons.org/whhwoo-293008926-480.jpg",
+  "photographer": "Sophie Cameron",
+  "license_raw": "cc-by-nc-sa"
+ },
+ {
+  "name": "White-throated Swift",
+  "guide_url": "https://www.allaboutbirds.org/guide/White-throated_Swift",
+  "ebird_code": "whtswi",
+  "photo_key": "339582605",
+  "photo_url": "https://static.avicommons.org/whtswi-339582605-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 2.0"
+ },
+ {
+  "name": "White-winged Dove",
+  "guide_url": "https://www.allaboutbirds.org/guide/White-winged_Dove",
+  "ebird_code": "whwdov",
+  "photo_key": "443010201",
+  "photo_url": "https://static.avicommons.org/whwdov-443010201-480.jpg",
+  "photographer": "dnvarga",
+  "license_raw": "CC BY-NC 2.0"
+ },
+ {
+  "name": "White-winged Scoter",
+  "guide_url": "https://www.allaboutbirds.org/guide/White-winged_Scoter",
+  "ebird_code": "whwsco2",
+  "photo_key": "428820827",
+  "photo_url": "https://static.avicommons.org/whwsco2-428820827-480.jpg",
+  "photographer": "jnate309",
+  "license_raw": "CC BY-NC 2.0"
+ },
+ {
+  "name": "Williamson's Sapsucker",
+  "guide_url": "https://www.allaboutbirds.org/guide/Williamsons_Sapsucker",
+  "ebird_code": "wilsap",
+  "photo_key": "207903479",
+  "photo_url": "https://static.avicommons.org/wilsap-207903479-480.jpg",
+  "photographer": "Dario Taraborelli",
+  "license_raw": "CC0 2.0"
+ },
+ {
+  "name": "Willow Flycatcher",
+  "guide_url": "https://www.allaboutbirds.org/guide/Willow_Flycatcher",
+  "ebird_code": "wilfly",
+  "photo_key": "26435499",
+  "photo_url": "https://static.avicommons.org/wilfly-26435499-480.jpg",
+  "photographer": "Owen Strickland",
+  "license_raw": "cc-by"
+ },
+ {
+  "name": "Wilson's Phalarope",
+  "guide_url": "https://www.allaboutbirds.org/guide/Wilsons_Phalarope",
+  "ebird_code": "wilpha",
+  "photo_key": "381136722",
+  "photo_url": "https://static.avicommons.org/wilpha-381136722-480.jpg",
+  "photographer": "Leo Weiskittel",
+  "license_raw": "CC BY-NC 2.0"
+ },
+ {
+  "name": "Wilson's Warbler",
+  "guide_url": "https://www.allaboutbirds.org/guide/Wilsons_Warbler",
+  "ebird_code": "wlswar",
+  "photo_key": "339618557",
+  "photo_url": "https://static.avicommons.org/wlswar-339618557-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 2.0"
+ },
+ {
+  "name": "Wood Duck",
+  "guide_url": "https://www.allaboutbirds.org/guide/Wood_Duck",
+  "ebird_code": "wooduc",
+  "photo_key": "442702061",
+  "photo_url": "https://static.avicommons.org/wooduc-442702061-480.jpg",
+  "photographer": "Robert Di Massa",
+  "license_raw": "CC BY-NC 2.0"
+ },
+ {
+  "name": "Wrentit",
+  "guide_url": "https://www.allaboutbirds.org/guide/Wrentit",
+  "ebird_code": "wrenti",
+  "photo_key": "165848723",
+  "photo_url": "https://static.avicommons.org/wrenti-165848723-480.jpg",
+  "photographer": "Jonathan Curley",
+  "license_raw": "CC BY 2.0"
+ },
+ {
+  "name": "Yellow-breasted Chat",
+  "guide_url": "https://www.allaboutbirds.org/guide/Yellow-breasted_Chat",
+  "ebird_code": "yebcha",
+  "photo_key": "421548126",
+  "photo_url": "https://static.avicommons.org/yebcha-421548126-480.jpg",
+  "photographer": "Jonathan Irons",
+  "license_raw": "cc-by-nc"
+ },
+ {
+  "name": "Yellow-crowned Night Heron",
+  "guide_url": "https://www.allaboutbirds.org/guide/Yellow-crowned_Night_Heron",
+  "ebird_code": "ycnher",
+  "photo_key": "443032190",
+  "photo_url": "https://static.avicommons.org/ycnher-443032190-480.jpg",
+  "photographer": "JeffreyGammon",
+  "license_raw": "CC BY-NC 3.0"
+ },
+ {
+  "name": "Yellow-rumped Warbler",
+  "guide_url": "https://www.allaboutbirds.org/guide/Yellow-rumped_Warbler",
+  "ebird_code": "yerwar",
+  "photo_key": "339456053",
+  "photo_url": "https://static.avicommons.org/yerwar-339456053-480.jpg",
+  "photographer": "Adam Jackson",
+  "license_raw": "CC0 3.0"
+ }
+]
