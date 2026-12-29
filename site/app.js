@@ -1,5 +1,10 @@
 import { MONTHS, monthFromUrl, urlForMonth, isPast } from './month.js';
+import { californiaMap, miniMap } from './map.js';
+import { animateAccordion } from './accordion.js';
+import { deviceKind, guideLink } from './guide-link.js';
 
+// Drive times are from downtown Los Angeles.
+const LONG_DRIVE = 75; // minutes
 const DISTANCES = ['Any distance', 'About an hour or less', 'Longer drives'];
 const $ = id => document.getElementById(id);
 const load = async path => {
@@ -14,6 +19,7 @@ let month = thisMonth;
 let distance = 0;
 let events = [];
 let rows = [];
+let setOpen = []; // one function per row
 let guide = new Map();
 
 // Seasons and best windows are [start, end] in months: 0 is January 1, 12 is December 31.
@@ -30,7 +36,9 @@ const escape = text => text.replace(/[&<>"]/g, c => `&#${c.charCodeAt(0)};`);
 // On phones, claim a small size so the 320 px file is used: sharp enough, and a third of the data.
 const SIZES = '(max-width: 479px) 100px, 210px';
 
-const tile = ({ name, guide_url, photographer, photo }) => `<li title="Photo: ${escape(photographer)}"><a href="${guide_url}">`
+const device = deviceKind(navigator);
+
+const tile = ({ name, photographer, photo, ...bird }) => `<li title="Photo: ${escape(photographer)}"><a href="${guideLink(bird, device)}">`
   + `<img src="/photos/${photo.file}-320.webp" srcset="/photos/${photo.file}-320.webp 320w, /photos/${photo.file}-640.webp 640w"`
   + ` sizes="${SIZES}" width="${photo.width}" height="${photo.height}" alt="" loading="lazy" decoding="async">`
   + `<span>${name}</span></a></li>`;
@@ -45,13 +53,21 @@ function fillGrids(row) {
     + '<p class="credit"><a href="/credits">Photo credits</a></p>';
 }
 
+// A place with a "query" is searched by name. One with a "zoom" shows the whole area.
+const mapsUrl = ({ query, zoom }, { lat, lon }) => 'https://www.google.com/maps/' + (query
+  ? `search/?api=1&query=${encodeURIComponent(query)}`
+  : `@?api=1&map_action=map&center=${lat}%2C${lon}&zoom=${zoom}`);
+
+const whereLine = e => `<p>Google Maps: ${e.places
+  .map(p => `<a href="${escape(mapsUrl(p, e.area))}">${p.label}</a>`).join('; ')}</p>`;
+
 const eventRow = e => {
   const when = e.until && isPast(e.until, today) ? e.whenAfter : e.when;
   const sources = e.sources.map(s => `<a href="${s.url}">${s.label}</a>`).join('; ');
-  return `<details><summary class="row"><span class="name">${e.name}<small>${when} · ${e.drive}</small></span>`
+  return `<details><summary class="row">${miniMap(e.area)}<span class="name">${e.name}<small>${when} · ${e.drive}</small></span>`
     + `<span class="track" aria-hidden="true">${bars(e.seasons, '')}${bars(e.best, 'p')}</span></summary>`
-    + `<div class="body"><p>${e.about}</p><p>${e.tip}</p><div class="grids"></div>`
-    + `${sources ? `<p>Source: ${sources}</p>` : ''}</div></details>`;
+    + `<div class="panel"><div class="body">${californiaMap(e.area)}<div class="intro"><p>${e.about}</p><p>${e.tip}</p>${whereLine(e)}</div><div class="grids"></div>`
+    + `${sources ? `<p class="source">Source: ${sources}</p>` : ''}</div></div></details>`;
 };
 
 function drawControls() {
@@ -68,7 +84,7 @@ function draw() {
   $('m' + month).checked = $('f' + distance).checked = true;
   $('list').style.setProperty('--m', month);
 
-  const shown = events.map(e => !distance || Number(e.longDrive) === distance - 1);
+  const shown = events.map(e => !distance || (e.driveMinutes > LONG_DRIVE) === (distance === 2));
   const on = events.filter((e, i) => shown[i] && inSeason(e, month));
   const best = on.filter(e => atBest(e, month));
 
@@ -76,12 +92,29 @@ function draw() {
     row.hidden = !shown[i];
     row.classList.toggle('on', inSeason(events[i], month));
   });
-  const rank = e => atBest(e, month) ? 0 : inSeason(e, month) ? 1 : 2;
+  // In season first. Events are already in order of distance, and sorting keeps that order.
+  const rank = e => inSeason(e, month) ? 0 : 1;
   $('list').append(...rows.map((row, i) => [row, rank(events[i])]).sort((a, b) => a[1] - b[1]).map(x => x[0]));
 
   $('h').textContent = `${MONTHS[month]}${month === thisMonth ? ', this month' : ''}: ${on.length || 'no'} ${on.length === 1 ? 'event' : 'events'} in season`;
   $('s').textContent = best.length ? `At their best: ${best.map(e => e.name).join('; ')}.`
     : on.length ? 'Nothing at its peak at this distance.' : 'Try a different distance or month.';
+}
+
+// Each month starts with only its nearest event at its best open.
+function resetOpen() {
+  const first = events.findIndex((e, i) => !rows[i].hidden && atBest(e, month));
+  setOpen.forEach((set, i) => set(i === first));
+}
+
+function changeMonth(index) {
+  month = index;
+  draw();
+  resetOpen();
+  // From deep inside a long event, go back up to the new month's heading.
+  const bar = document.querySelector('.pick').offsetHeight;
+  const top = document.querySelector('.now').getBoundingClientRect().top;
+  if (top < bar) scrollBy({ top: top - bar, behavior: 'instant' });
 }
 
 // Read the month from the address. Old #july links are rewritten to ?month=july.
@@ -101,12 +134,13 @@ function retireDatedLinks() {
 
 document.addEventListener('change', ({ target }) => {
   if (target.name === 'm') {
-    month = Number(target.value);
-    history.replaceState(null, '', urlForMonth(location, month));
+    const index = Number(target.value);
+    history.replaceState(null, '', urlForMonth(location, index));
+    changeMonth(index);
   } else if (target.name === 'f') {
     distance = Number(target.value);
-  } else return;
-  draw();
+    draw();
+  }
 });
 
 // A photo that fails to load leaves the name on the tile's solid color.
@@ -116,7 +150,7 @@ document.addEventListener('error', ({ target }) => {
 
 addEventListener('hashchange', () => {
   const index = readUrl();
-  if (index >= 0 && index !== month) { month = index; draw(); }
+  if (index >= 0 && index !== month) changeMonth(index);
 });
 
 async function start() {
@@ -126,7 +160,7 @@ async function start() {
   retireDatedLinks();
   try {
     const [eventData, birds] = await Promise.all([load('/data/events.json'), load('/data/birds.json')]);
-    events = eventData;
+    events = eventData.sort((a, b) => a.driveMinutes - b.driveMinutes);
     guide = new Map(birds.map(b => [b.name, b]));
     $('list').innerHTML = events.map(e => eventRow(e)).join('');
   } catch (err) {
@@ -136,12 +170,9 @@ async function start() {
     return;
   }
   rows = [...$('list').children];
+  setOpen = rows.map(row => animateAccordion(row, fillGrids));
   for (const row of rows) row.addEventListener('toggle', () => row.open && fillGrids(row));
   draw();
-  const first = events.findIndex(e => atBest(e, month));
-  if (first >= 0) {
-    fillGrids(rows[first]);
-    rows[first].open = true;
-  }
+  resetOpen();
 }
 start();

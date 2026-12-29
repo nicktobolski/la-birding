@@ -16,6 +16,10 @@ for (const e of events) {
   for (const [a, b] of [...e.seasons, ...e.best]) {
     if (!(a >= 0 && a < b && b <= 12)) problems.push(`${e.name}: bad window [${a}, ${b}]`);
   }
+  if (!e.places?.length || e.places.some(p => !p.label || !(p.query || p.zoom))) problems.push(`${e.name}: needs a place with a query or zoom`);
+  const { label, lat, lon, radiusKm } = e.area ?? {};
+  if (!label || !(lat > 32.4 && lat < 42.1 && lon > -124.6 && lon < -114) || !(radiusKm > 0)) problems.push(`${e.name}: area is missing or outside California`);
+  if (!(e.driveMinutes > 0)) problems.push(`${e.name}: needs driveMinutes`);
   if (!e.best.length) problems.push(`${e.name}: no best window`);
   for (const g of e.groups) for (const s of g.species) {
     if (!byName.has(s)) problems.push(`${e.name}: "${s}" is not in birds.json`);
@@ -23,6 +27,7 @@ for (const e of events) {
 }
 for (const b of birds) {
   if (!b.guide_url?.startsWith('https://www.allaboutbirds.org/guide/')) problems.push(`${b.name}: bad guide URL`);
+  if (!/^[a-z0-9]+$/.test(b.ebird_code ?? '')) problems.push(`${b.name}: no eBird code, needed for Merlin links`);
   if (!b.photographer) problems.push(`${b.name}: no photographer`);
   if (!photosBuilt) continue;
   if (!b.photo?.width || !b.photo?.height) problems.push(`${b.name}: no photo size`);

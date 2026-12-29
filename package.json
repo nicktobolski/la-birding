@@ -9,6 +9,8 @@
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.14.1",
-    "@playwright/test": "^1.66.1"
+    "@playwright/test": "^1.66.1",
+    "topojson-client": "^3.1.0",
+    "us-atlas": "^3.0.1"
   }
 }
