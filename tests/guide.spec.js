@@ -154,13 +154,19 @@ test('phones get Merlin links on the page', async ({ browser, baseURL }) => {
   await page.close();
 });
 
-test('closed events show a mini map, open ones the full map', async ({ page }) => {
+test('mini maps: a full-height strip on phones, a thumbnail on computers', async ({ page }) => {
   await openAt(page, '2027-01-10T12:00:00-08:00');
-  const row = page.locator('#list details:not([open])').first();
-  const name = await row.locator('.name').textContent();
+  const phone = page.viewportSize().width < 760;
+  const name = await page.locator('#list details:not([open]) .name').first().textContent();
   const event = page.locator('#list details', { hasText: name });
-  await expect(event.locator('.mini')).toBeVisible();
+  const box = part => event.locator(part).boundingBox();
+  const [mini, row, track] = [await box('.mini'), await box('summary'), await box('.track')];
+  if (phone) {
+    expect(Math.abs(mini.x - row.x)).toBeLessThanOrEqual(1);
+    expect(Math.abs(mini.height - row.height)).toBeLessThanOrEqual(1);
+    expect(track.x).toBeGreaterThan(mini.x + mini.width);
+  } else expect(mini.width).toBe(50);
   await event.locator('summary').click();
-  await expect(event.locator('.mini')).toBeHidden();
+  await expect(event.locator('.mini')).toBeVisible({ visible: phone });
   await expect(event.locator('.map')).toBeVisible();
 });

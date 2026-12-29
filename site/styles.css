@@ -61,7 +61,7 @@ footer{padding-block:28px 40px;font-size:15px;color:var(--soft)}footer p+p{margi
 .credits ul{list-style:none;margin:24px 0 0;padding:0;columns:20em;column-gap:32px;font-size:16px}
 .credits li{break-inside:avoid;padding-block:6px;overflow-wrap:anywhere}.credits strong{display:block}
 
-.name{position:relative;padding-right:92px;min-height:54px}
+.name{position:relative;padding-right:36px}
 .name::after{content:"";position:absolute;right:8px;top:calc(50% - 8px);width:10px;height:10px;border:solid var(--soft);border-width:0 3px 3px 0;transform:rotate(45deg);transition:transform .15s}
 details[open] .name::after{transform:translateY(5px) rotate(225deg)}
 @media(hover:hover){summary:hover .name::after{border-color:var(--hot)}}
@@ -71,7 +71,10 @@ details[open] .name::after{transform:translateY(5px) rotate(225deg)}
 .area{fill:var(--hot);fill-opacity:.45;stroke:var(--hot);stroke-width:1.8}
 .city{fill:var(--ink)}.map text{fill:var(--ink);font-size:18px;font-weight:500}
 @media(min-width:760px){.map text{font-size:12px}}
-.mini{position:absolute;right:34px;top:calc(50% - 25px);width:50px;height:50px;border-radius:6px;background:light-dark(#eef4f6,#0a161c)}
+/* Phones: a full-height strip on the left, kept when open so the timelines stay lined up. */
+summary{position:relative;padding-left:86px}
+.mini{position:absolute;inset:0 auto 0 0;width:74px;height:100%;background:light-dark(#eef4f6,#0a161c)}
 .mini .land{stroke-width:1.6}.mini .area{fill-opacity:.6;stroke-width:2.5}
 details:not(.on) .mini .area{fill:var(--soft);stroke:var(--soft)}
-details[open] .mini{display:none}
+@media(min-width:760px){summary{padding-left:0}.name{padding-right:92px;min-height:54px}
+.mini{inset:calc(50% - 25px) auto auto 226px;width:50px;height:50px;border-radius:6px}details[open] .mini{display:none}}
