@@ -18,4 +18,15 @@ Plain HTML, CSS and JavaScript in `site/`, with no build step. Vercel runs the v
 - `site/data/events.json`: events and their species. `seasons` and `best` are `[start, end]` in months, where 0 is January 1 and 12 is December 31. `until` and `whenAfter` replace the date text once a dated event has passed.
 - `site/data/birds.json`: one entry per species. Every species named in an event needs one.
 
+## Photos
+
+Most photos come from [Avicommons](https://avicommons.org). To add a species, add its entry to `birds.json`, then run:
+
+    pip install pillow
+    python scripts/fetch_photos.py       # download and resize
+    python scripts/resolve_licenses.py   # read each licence from the original photo
+    python scripts/build_credits.py      # rewrite the credits page
+
+Each photo keeps its own Creative Commons license, listed on the [credits page](https://birding.quixottica.com/credits). Many are non-commercial, so the site must stay free of ads and sales. Photos marked NoDerivatives can't be used, because these copies are cropped.
+
 Species lists are what you could plausibly see, not a guarantee. Corrections are welcome as issues.

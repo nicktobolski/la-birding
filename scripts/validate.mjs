@@ -30,6 +30,8 @@ for (const b of birds) {
     if (!existsSync(new URL(`photos/${b.photo?.file}-${w}.webp`, root))) problems.push(`${b.name}: missing ${w}px photo`);
   }
   if (!b.license?.name || !b.license?.url?.startsWith('https://creativecommons.org/')) problems.push(`${b.name}: no licence`);
+  if (/-ND/.test(b.license?.name)) problems.push(`${b.name}: licence does not allow cropped copies`);
+  if (!b.source_url) problems.push(`${b.name}: no link to the original photo`);
 }
 
 if (problems.length) {

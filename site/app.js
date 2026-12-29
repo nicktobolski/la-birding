@@ -14,6 +14,7 @@ let month = thisMonth;
 let distance = 0;
 let events = [];
 let rows = [];
+let guide = new Map();
 
 // Seasons and best windows are [start, end] in months: 0 is January 1, 12 is December 31.
 const covers = (windows, k) => windows.some(([a, b]) => a < k + 1 && b > k);
@@ -24,16 +25,31 @@ const bars = (windows, cls) => windows
   .map(([a, b]) => `<i class="${cls}" style="left:${a / 12 * 100}%;width:${(b - a) / 12 * 100}%"></i>`)
   .join('');
 
-const speciesList = (group, guide) => `<h3>${group.title}</h3><ul>${group.species
-  .map(name => `<li><a href="${guide.get(name).guide_url}">${name}</a></li>`)
-  .join('')}</ul>`;
+const escape = text => text.replace(/[&<>"]/g, c => `&#${c.charCodeAt(0)};`);
 
-const eventRow = (e, guide) => {
+// On phones, claim a small size so the 320 px file is used: sharp enough, and a third of the data.
+const SIZES = '(max-width: 479px) 100px, 210px';
+
+const tile = ({ name, guide_url, photographer, photo }) => `<li><a href="${guide_url}">`
+  + `<img src="/photos/${photo.file}-320.webp" srcset="/photos/${photo.file}-320.webp 320w, /photos/${photo.file}-640.webp 640w"`
+  + ` sizes="${SIZES}" width="${photo.width}" height="${photo.height}" alt="" loading="lazy" decoding="async">`
+  + `<span>${name}</span></a><small>Photo: ${escape(photographer)}</small></li>`;
+
+const photoGrid = group => `<h3>${group.title}</h3><ul class="birds">${group.species
+  .map(name => tile(guide.get(name))).join('')}</ul>`;
+
+// Photos are added the first time an event is opened.
+function fillGrids(row) {
+  const slot = row.querySelector('.grids');
+  if (!slot.hasChildNodes()) slot.innerHTML = events[rows.indexOf(row)].groups.map(photoGrid).join('');
+}
+
+const eventRow = e => {
   const when = e.until && isPast(e.until, today) ? e.whenAfter : e.when;
   const sources = e.sources.map(s => `<a href="${s.url}">${s.label}</a>`).join('; ');
   return `<details><summary class="row"><span class="name">${e.name}<small>${when} · ${e.drive}</small></span>`
     + `<span class="track" aria-hidden="true">${bars(e.seasons, '')}${bars(e.best, 'p')}</span></summary>`
-    + `<div class="body"><p>${e.about}</p><p>${e.tip}</p>${e.groups.map(g => speciesList(g, guide)).join('')}`
+    + `<div class="body"><p>${e.about}</p><p>${e.tip}</p><div class="grids"></div>`
     + `${sources ? `<p>Source: ${sources}</p>` : ''}</div></details>`;
 };
 
@@ -92,6 +108,11 @@ document.addEventListener('change', ({ target }) => {
   draw();
 });
 
+// A photo that fails to load leaves the name on the tile's solid color.
+document.addEventListener('error', ({ target }) => {
+  if (target.tagName === 'IMG') target.hidden = true;
+}, true);
+
 addEventListener('hashchange', () => {
   const index = readUrl();
   if (index >= 0 && index !== month) { month = index; draw(); }
@@ -105,8 +126,8 @@ async function start() {
   try {
     const [eventData, birds] = await Promise.all([load('/data/events.json'), load('/data/birds.json')]);
     events = eventData;
-    const guide = new Map(birds.map(b => [b.name, b]));
-    $('list').innerHTML = events.map(e => eventRow(e, guide)).join('');
+    guide = new Map(birds.map(b => [b.name, b]));
+    $('list').innerHTML = events.map(e => eventRow(e)).join('');
   } catch (err) {
     console.error(err);
     $('h').textContent = 'The events could not be loaded';
@@ -114,8 +135,12 @@ async function start() {
     return;
   }
   rows = [...$('list').children];
+  for (const row of rows) row.addEventListener('toggle', () => row.open && fillGrids(row));
   draw();
   const first = events.findIndex(e => atBest(e, month));
-  if (first >= 0) rows[first].open = true;
+  if (first >= 0) {
+    fillGrids(rows[first]);
+    rows[first].open = true;
+  }
 }
 start();
