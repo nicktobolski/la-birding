@@ -6,6 +6,7 @@ const CLOSE_MS = 200;
 
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 
+// Returns a function that opens or closes the event at once, dropping any animation in progress.
 export function animateAccordion(row, beforeOpen) {
   const panel = row.querySelector('.panel');
   let running = null;
@@ -48,4 +49,13 @@ export function animateAccordion(row, beforeOpen) {
       running = null;
     };
   });
+
+  return open => {
+    running?.cancel();
+    running = null;
+    row.classList.remove('closing');
+    panel.classList.remove('moving');
+    if (open) beforeOpen(row);
+    row.open = open;
+  };
 }

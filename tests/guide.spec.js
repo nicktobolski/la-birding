@@ -219,3 +219,26 @@ test('nearest events come first, with drive times from Los Angeles', async ({ pa
   expect(await names()).toEqual(['Shorebirds on the lower LA River', 'Terns and skimmers at Bolsa Chica',
     'Mountain birds in the San Gabriels', 'Phalaropes at Mono Lake']);
 });
+
+test('changing month resets which events are open', async ({ page }) => {
+  await openAt(page, '2027-01-10T12:00:00-08:00');
+  const open = () => page.locator('#list details[open] .name').evaluateAll(els => els.map(e => e.firstChild.textContent));
+  expect(await open()).toEqual(['Christmas Bird Count']);
+  const salton = page.locator('#list details', { hasText: 'Geese and cranes at the Salton Sea' });
+  await salton.locator('summary').click();
+  await salton.locator('.birds li').last().scrollIntoViewIfNeeded();
+  await page.locator('label:has(#m7)').click();
+  expect(await open()).toEqual(['Shorebirds on the lower LA River']);
+  await expect(heading(page)).toBeInViewport();
+  // Switching while an event is still closing must not undo the reset.
+  await page.locator('#list details[open] summary').evaluate(s => {
+    s.dispatchEvent(new MouseEvent('click', { bubbles: true, cancelable: true, detail: 1 }));
+    document.getElementById('m8').click();
+    document.getElementById('m7').click();
+  });
+  await page.waitForTimeout(400);
+  expect(await open()).toEqual(['Shorebirds on the lower LA River']);
+  // The distance filter leaves open events alone.
+  await page.locator('label:has(#f1)').click();
+  expect(await open()).toEqual(['Shorebirds on the lower LA River']);
+});

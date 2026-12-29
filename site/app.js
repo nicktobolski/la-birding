@@ -19,6 +19,7 @@ let month = thisMonth;
 let distance = 0;
 let events = [];
 let rows = [];
+let setOpen = []; // one function per row
 let guide = new Map();
 
 // Seasons and best windows are [start, end] in months: 0 is January 1, 12 is December 31.
@@ -100,6 +101,22 @@ function draw() {
     : on.length ? 'Nothing at its peak at this distance.' : 'Try a different distance or month.';
 }
 
+// Each month starts with only its nearest event at its best open.
+function resetOpen() {
+  const first = events.findIndex((e, i) => !rows[i].hidden && atBest(e, month));
+  setOpen.forEach((set, i) => set(i === first));
+}
+
+function changeMonth(index) {
+  month = index;
+  draw();
+  resetOpen();
+  // From deep inside a long event, go back up to the new month's heading.
+  const bar = document.querySelector('.pick').offsetHeight;
+  const top = document.querySelector('.now').getBoundingClientRect().top;
+  if (top < bar) scrollBy({ top: top - bar, behavior: 'instant' });
+}
+
 // Read the month from the address. Old #july links are rewritten to ?month=july.
 function readUrl() {
   const { index, legacy } = monthFromUrl(location);
@@ -117,12 +134,13 @@ function retireDatedLinks() {
 
 document.addEventListener('change', ({ target }) => {
   if (target.name === 'm') {
-    month = Number(target.value);
-    history.replaceState(null, '', urlForMonth(location, month));
+    const index = Number(target.value);
+    history.replaceState(null, '', urlForMonth(location, index));
+    changeMonth(index);
   } else if (target.name === 'f') {
     distance = Number(target.value);
-  } else return;
-  draw();
+    draw();
+  }
 });
 
 // A photo that fails to load leaves the name on the tile's solid color.
@@ -132,7 +150,7 @@ document.addEventListener('error', ({ target }) => {
 
 addEventListener('hashchange', () => {
   const index = readUrl();
-  if (index >= 0 && index !== month) { month = index; draw(); }
+  if (index >= 0 && index !== month) changeMonth(index);
 });
 
 async function start() {
@@ -152,15 +170,9 @@ async function start() {
     return;
   }
   rows = [...$('list').children];
-  for (const row of rows) {
-    animateAccordion(row, fillGrids);
-    row.addEventListener('toggle', () => row.open && fillGrids(row));
-  }
+  setOpen = rows.map(row => animateAccordion(row, fillGrids));
+  for (const row of rows) row.addEventListener('toggle', () => row.open && fillGrids(row));
   draw();
-  const first = events.findIndex(e => atBest(e, month));
-  if (first >= 0) {
-    fillGrids(rows[first]);
-    rows[first].open = true;
-  }
+  resetOpen();
 }
 start();
