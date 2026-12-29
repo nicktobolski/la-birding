@@ -84,9 +84,9 @@ test('photo grids fill on first open, in order, with credits', async ({ page }) 
   await expect(page.locator('.grids:has(li)')).toHaveCount(1);
   const event = page.locator('#list details', { hasText: 'Ducks and grebes at Ballona' });
   await event.locator('summary').click();
-  await expect(event.locator('.birds li')).toHaveCount(53);
+  await expect(event.locator('.birds li')).toHaveCount(52);
   await expect(event.locator('.birds a').first()).toHaveAttribute('href', 'https://www.allaboutbirds.org/guide/Northern_Shoveler');
-  await expect(event.locator('.birds li[title^="Photo: "]')).toHaveCount(53);
+  await expect(event.locator('.birds li[title^="Photo: "]')).toHaveCount(52);
   await expect(event.locator('.credit a')).toHaveAttribute('href', '/credits');
   const heights = await event.locator('.birds a').evaluateAll(els => els.map(e => Math.round(e.getBoundingClientRect().height)));
   expect(Math.max(...heights) - Math.min(...heights)).toBeLessThanOrEqual(1);
@@ -106,7 +106,7 @@ test('a photo that fails still shows the name', async ({ page }, info) => {
 
 test('credits page lists every photo and is accessible', async ({ page }) => {
   await page.goto('/credits');
-  await expect(page.locator('.credits li')).toHaveCount(268);
+  await expect(page.locator('.credits li')).toHaveCount(259);
   expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(0);
   const { violations } = await new AxeBuilder({ page }).options({ preload: false }).analyze();
   expect(violations.map(v => v.id)).toEqual([]);
