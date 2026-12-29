@@ -30,10 +30,10 @@ const escape = text => text.replace(/[&<>"]/g, c => `&#${c.charCodeAt(0)};`);
 // On phones, claim a small size so the 320 px file is used: sharp enough, and a third of the data.
 const SIZES = '(max-width: 479px) 100px, 210px';
 
-const tile = ({ name, guide_url, photographer, photo }) => `<li><a href="${guide_url}">`
+const tile = ({ name, guide_url, photographer, photo }) => `<li title="Photo: ${escape(photographer)}"><a href="${guide_url}">`
   + `<img src="/photos/${photo.file}-320.webp" srcset="/photos/${photo.file}-320.webp 320w, /photos/${photo.file}-640.webp 640w"`
   + ` sizes="${SIZES}" width="${photo.width}" height="${photo.height}" alt="" loading="lazy" decoding="async">`
-  + `<span>${name}</span></a><small>Photo: ${escape(photographer)}</small></li>`;
+  + `<span>${name}</span></a></li>`;
 
 const photoGrid = group => `<h3>${group.title}</h3><ul class="birds">${group.species
   .map(name => tile(guide.get(name))).join('')}</ul>`;
@@ -41,7 +41,8 @@ const photoGrid = group => `<h3>${group.title}</h3><ul class="birds">${group.spe
 // Photos are added the first time an event is opened.
 function fillGrids(row) {
   const slot = row.querySelector('.grids');
-  if (!slot.hasChildNodes()) slot.innerHTML = events[rows.indexOf(row)].groups.map(photoGrid).join('');
+  if (!slot.hasChildNodes()) slot.innerHTML = events[rows.indexOf(row)].groups.map(photoGrid).join('')
+    + '<p class="credit"><a href="/credits">Photo credits</a></p>';
 }
 
 const eventRow = e => {

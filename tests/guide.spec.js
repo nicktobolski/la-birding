@@ -85,7 +85,8 @@ test('photo grids fill on first open, in order, with credits', async ({ page }) 
   await event.locator('summary').click();
   await expect(event.locator('.birds li')).toHaveCount(53);
   await expect(event.locator('.birds a').first()).toHaveAttribute('href', 'https://www.allaboutbirds.org/guide/Northern_Shoveler');
-  await expect(event.locator('.birds small').first()).toHaveText(/^Photo: \S/);
+  await expect(event.locator('.birds li[title^="Photo: "]')).toHaveCount(53);
+  await expect(event.locator('.credit a')).toHaveAttribute('href', '/credits');
   const heights = await event.locator('.birds a').evaluateAll(els => els.map(e => Math.round(e.getBoundingClientRect().height)));
   expect(Math.max(...heights) - Math.min(...heights)).toBeLessThanOrEqual(1);
   await event.locator('.birds img').first().scrollIntoViewIfNeeded();
